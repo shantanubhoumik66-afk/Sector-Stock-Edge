@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T16:48:32.542450Z",
+ "updated": "2026-12-04T22:07:56.752887Z",
  "note": "Power score = momentum ranked within sector (up to 50) + latest results (up to 20) + valuation (up to 15) + bias (up to 15), minus 5 if overbought. Rule-based, not advice.",
  "top": [
   {
@@ -19,48 +19,32 @@
    ]
   },
   {
-   "symbol": "BANKBARODA",
-   "name": "Bank of Baroda",
-   "sector": "Banks - Regional",
-   "fno": true,
+   "symbol": "PVRINOX",
+   "name": "PVR INOX Ltd.",
+   "sector": "Entertainment",
+   "fno": false,
    "score": 99.1,
    "bias": "UPSIDE",
    "val": "LOW",
    "results": "GOOD",
    "why": [
-    "Momentum in top 2% of Banks - Regional",
+    "Momentum in top 2% of Entertainment",
     "Latest results: GOOD",
     "Valuation: LOW",
     "Bias: UPSIDE"
    ]
   },
   {
-   "symbol": "PVRINOX",
-   "name": "PVR INOX Ltd.",
-   "sector": "Entertainment",
-   "fno": false,
-   "score": 98.1,
-   "bias": "UPSIDE",
-   "val": "LOW",
-   "results": "GOOD",
-   "why": [
-    "Momentum in top 4% of Entertainment",
-    "Latest results: GOOD",
-    "Valuation: LOW",
-    "Bias: UPSIDE"
-   ]
-  },
-  {
-   "symbol": "JSWSTEEL",
-   "name": "JSW Steel Ltd.",
-   "sector": "Steel",
+   "symbol": "BANKBARODA",
+   "name": "Bank of Baroda",
+   "sector": "Banks - Regional",
    "fno": true,
-   "score": 96.9,
+   "score": 93.5,
    "bias": "UPSIDE",
    "val": "LOW",
    "results": "GOOD",
    "why": [
-    "Momentum in top 6% of Steel",
+    "Momentum in top 13% of Banks - Regional",
     "Latest results: GOOD",
     "Valuation: LOW",
     "Bias: UPSIDE"
@@ -71,30 +55,14 @@
    "name": "Bank of India",
    "sector": "Banks - Regional",
    "fno": true,
-   "score": 94.4,
+   "score": 93.5,
    "bias": "UPSIDE",
    "val": "LOW",
    "results": "GOOD",
    "why": [
-    "Momentum in top 11% of Banks - Regional",
+    "Momentum in top 13% of Banks - Regional",
     "Latest results: GOOD",
     "Valuation: LOW",
-    "Bias: UPSIDE"
-   ]
-  },
-  {
-   "symbol": "PETRONET",
-   "name": "Petronet LNG Ltd.",
-   "sector": "Oil & Gas Refining & Marketing",
-   "fno": true,
-   "score": 93.0,
-   "bias": "UPSIDE",
-   "val": "OK",
-   "results": "GOOD",
-   "why": [
-    "Momentum in top 1% of Oil & Gas Refining & Marketing",
-    "Latest results: GOOD",
-    "Valuation: OK",
     "Bias: UPSIDE"
    ]
   },
@@ -115,16 +83,16 @@
    ]
   },
   {
-   "symbol": "SHYAMMETL",
-   "name": "Shyam Metalics and Energy Ltd.",
-   "sector": "Steel",
-   "fno": false,
+   "symbol": "MAHABANK",
+   "name": "Bank of Maharashtra",
+   "sector": "Banks - Regional",
+   "fno": true,
    "score": 93.0,
    "bias": "UPSIDE",
    "val": "OK",
    "results": "GOOD",
    "why": [
-    "Momentum in top 1% of Steel",
+    "Momentum in top 1% of Banks - Regional",
     "Latest results: GOOD",
     "Valuation: OK",
     "Bias: UPSIDE"
@@ -147,6 +115,38 @@
    ]
   },
   {
+   "symbol": "SHYAMMETL",
+   "name": "Shyam Metalics and Energy Ltd.",
+   "sector": "Steel",
+   "fno": false,
+   "score": 93.0,
+   "bias": "UPSIDE",
+   "val": "OK",
+   "results": "GOOD",
+   "why": [
+    "Momentum in top 1% of Steel",
+    "Latest results: GOOD",
+    "Valuation: OK",
+    "Bias: UPSIDE"
+   ]
+  },
+  {
+   "symbol": "PETRONET",
+   "name": "Petronet LNG Ltd.",
+   "sector": "Oil & Gas Refining & Marketing",
+   "fno": true,
+   "score": 93.0,
+   "bias": "UPSIDE",
+   "val": "OK",
+   "results": "GOOD",
+   "why": [
+    "Momentum in top 1% of Oil & Gas Refining & Marketing",
+    "Latest results: GOOD",
+    "Valuation: OK",
+    "Bias: UPSIDE"
+   ]
+  },
+  {
    "symbol": "HAL",
    "name": "Hindustan Aeronautics Ltd.",
    "sector": "Aerospace & Defense",
@@ -163,16 +163,16 @@
    ]
   },
   {
-   "symbol": "RKFORGE",
-   "name": "Ramkrishna Forgings Ltd.",
-   "sector": "Metal Fabrication",
+   "symbol": "ENGINERSIN",
+   "name": "Engineers India Ltd.",
+   "sector": "Engineering & Construction",
    "fno": false,
    "score": 93.0,
    "bias": "UPSIDE",
    "val": "OK",
    "results": "GOOD",
    "why": [
-    "Momentum in top 1% of Metal Fabrication",
+    "Momentum in top 1% of Engineering & Construction",
     "Latest results: GOOD",
     "Valuation: OK",
     "Bias: UPSIDE"
@@ -195,22 +195,6 @@
    ]
   },
   {
-   "symbol": "ENGINERSIN",
-   "name": "Engineers India Ltd.",
-   "sector": "Engineering & Construction",
-   "fno": false,
-   "score": 93.0,
-   "bias": "UPSIDE",
-   "val": "OK",
-   "results": "GOOD",
-   "why": [
-    "Momentum in top 1% of Engineering & Construction",
-    "Latest results: GOOD",
-    "Valuation: OK",
-    "Bias: UPSIDE"
-   ]
-  },
-  {
    "symbol": "BAJFINANCE",
    "name": "Bajaj Finance Ltd.",
    "sector": "Credit Services",
@@ -221,6 +205,22 @@
    "results": "GOOD",
    "why": [
     "Momentum in top 1% of Credit Services",
+    "Latest results: GOOD",
+    "Valuation: OK",
+    "Bias: UPSIDE"
+   ]
+  },
+  {
+   "symbol": "RKFORGE",
+   "name": "Ramkrishna Forgings Ltd.",
+   "sector": "Metal Fabrication",
+   "fno": false,
+   "score": 93.0,
+   "bias": "UPSIDE",
+   "val": "OK",
+   "results": "GOOD",
+   "why": [
+    "Momentum in top 1% of Metal Fabrication",
     "Latest results: GOOD",
     "Valuation: OK",
     "Bias: UPSIDE"
@@ -243,48 +243,16 @@
    ]
   },
   {
-   "symbol": "KOTAKBANK",
-   "name": "Kotak Mahindra Bank Ltd.",
-   "sector": "Banks - Regional",
-   "fno": true,
-   "score": 92.1,
-   "bias": "UPSIDE",
-   "val": "OK",
-   "results": "GOOD",
-   "why": [
-    "Momentum in top 2% of Banks - Regional",
-    "Latest results: GOOD",
-    "Valuation: OK",
-    "Bias: UPSIDE"
-   ]
-  },
-  {
    "symbol": "DEEPAKFERT",
    "name": "Deepak Fertilisers & Petrochemicals Corp. Ltd.",
    "sector": "Chemicals",
    "fno": false,
-   "score": 91.6,
+   "score": 92.9,
    "bias": "UPSIDE",
    "val": "LOW",
    "results": "GOOD",
    "why": [
-    "Momentum in top 17% of Chemicals",
-    "Latest results: GOOD",
-    "Valuation: LOW",
-    "Bias: UPSIDE"
-   ]
-  },
-  {
-   "symbol": "GAIL",
-   "name": "GAIL (India) Ltd.",
-   "sector": "Utilities - Regulated Gas",
-   "fno": true,
-   "score": 91.6,
-   "bias": "UPSIDE",
-   "val": "LOW",
-   "results": "GOOD",
-   "why": [
-    "Momentum in top 17% of Utilities - Regulated Gas",
+    "Momentum in top 14% of Chemicals",
     "Latest results: GOOD",
     "Valuation: LOW",
     "Bias: UPSIDE"
@@ -295,12 +263,12 @@
    "name": "Action Construction Equipment Ltd.",
    "sector": "Farm & Heavy Construction Machinery",
    "fno": false,
-   "score": 91.1,
+   "score": 92.1,
    "bias": "UPSIDE",
    "val": "OK",
    "results": "GOOD",
    "why": [
-    "Momentum in top 4% of Farm & Heavy Construction Machinery",
+    "Momentum in top 2% of Farm & Heavy Construction Machinery",
     "Latest results: GOOD",
     "Valuation: OK",
     "Bias: UPSIDE"
@@ -311,12 +279,44 @@
    "name": "Aegis Vopak Terminals Ltd.",
    "sector": "Oil & Gas Equipment & Services",
    "fno": false,
-   "score": 91.1,
+   "score": 92.1,
    "bias": "UPSIDE",
    "val": "OK",
    "results": "GOOD",
    "why": [
-    "Momentum in top 4% of Oil & Gas Equipment & Services",
+    "Momentum in top 2% of Oil & Gas Equipment & Services",
+    "Latest results: GOOD",
+    "Valuation: OK",
+    "Bias: UPSIDE"
+   ]
+  },
+  {
+   "symbol": "BSE",
+   "name": "BSE Ltd.",
+   "sector": "Financial Data & Stock Exchanges",
+   "fno": true,
+   "score": 92.1,
+   "bias": "UPSIDE",
+   "val": "OK",
+   "results": "GOOD",
+   "why": [
+    "Momentum in top 2% of Financial Data & Stock Exchanges",
+    "Latest results: GOOD",
+    "Valuation: OK",
+    "Bias: UPSIDE"
+   ]
+  },
+  {
+   "symbol": "MCX",
+   "name": "Multi Commodity Exchange of India Ltd.",
+   "sector": "Financial Data & Stock Exchanges",
+   "fno": true,
+   "score": 92.1,
+   "bias": "UPSIDE",
+   "val": "OK",
+   "results": "GOOD",
+   "why": [
+    "Momentum in top 2% of Financial Data & Stock Exchanges",
     "Latest results: GOOD",
     "Valuation: OK",
     "Bias: UPSIDE"
@@ -385,12 +385,12 @@
      "name": "Bank of Baroda",
      "sector": "Banks - Regional",
      "fno": true,
-     "score": 99.1,
+     "score": 93.5,
      "bias": "UPSIDE",
      "val": "LOW",
      "results": "GOOD",
      "why": [
-      "Momentum in top 2% of Banks - Regional",
+      "Momentum in top 13% of Banks - Regional",
       "Latest results: GOOD",
       "Valuation: LOW",
       "Bias: UPSIDE"
@@ -401,84 +401,31 @@
      "name": "Bank of India",
      "sector": "Banks - Regional",
      "fno": true,
-     "score": 94.4,
+     "score": 93.5,
      "bias": "UPSIDE",
      "val": "LOW",
      "results": "GOOD",
      "why": [
-      "Momentum in top 11% of Banks - Regional",
+      "Momentum in top 13% of Banks - Regional",
       "Latest results: GOOD",
       "Valuation: LOW",
       "Bias: UPSIDE"
      ]
     },
     {
-     "symbol": "KOTAKBANK",
-     "name": "Kotak Mahindra Bank Ltd.",
+     "symbol": "MAHABANK",
+     "name": "Bank of Maharashtra",
      "sector": "Banks - Regional",
      "fno": true,
-     "score": 92.1,
-     "bias": "UPSIDE",
-     "val": "OK",
-     "results": "GOOD",
-     "why": [
-      "Momentum in top 2% of Banks - Regional",
-      "Latest results: GOOD",
-      "Valuation: OK",
-      "Bias: UPSIDE"
-     ]
-    }
-   ]
-  },
-  {
-   "sector": "Steel",
-   "top": [
-    {
-     "symbol": "JSWSTEEL",
-     "name": "JSW Steel Ltd.",
-     "sector": "Steel",
-     "fno": true,
-     "score": 96.9,
-     "bias": "UPSIDE",
-     "val": "LOW",
-     "results": "GOOD",
-     "why": [
-      "Momentum in top 6% of Steel",
-      "Latest results: GOOD",
-      "Valuation: LOW",
-      "Bias: UPSIDE"
-     ]
-    },
-    {
-     "symbol": "SHYAMMETL",
-     "name": "Shyam Metalics and Energy Ltd.",
-     "sector": "Steel",
-     "fno": false,
      "score": 93.0,
      "bias": "UPSIDE",
      "val": "OK",
      "results": "GOOD",
      "why": [
-      "Momentum in top 1% of Steel",
+      "Momentum in top 1% of Banks - Regional",
       "Latest results: GOOD",
       "Valuation: OK",
       "Bias: UPSIDE"
-     ]
-    },
-    {
-     "symbol": "TATASTEEL",
-     "name": "Tata Steel Ltd.",
-     "sector": "Steel",
-     "fno": true,
-     "score": 58.4,
-     "bias": "DOWNSIDE",
-     "val": "LOW",
-     "results": "GOOD",
-     "why": [
-      "Momentum in top 53% of Steel",
-      "Latest results: GOOD",
-      "Valuation: LOW",
-      "Bias: DOWNSIDE"
      ]
     }
    ]
@@ -561,12 +508,12 @@
      "name": "Mahindra & Mahindra Ltd.",
      "sector": "Auto Manufacturers",
      "fno": true,
-     "score": 83.8,
+     "score": 81.7,
      "bias": "UPSIDE",
      "val": "LOW",
      "results": "NEUTRAL",
      "why": [
-      "Momentum in top 12% of Auto Manufacturers",
+      "Momentum in top 17% of Auto Manufacturers",
       "Latest results: NEUTRAL",
       "Valuation: LOW",
       "Bias: UPSIDE"
@@ -577,12 +524,12 @@
      "name": "Eicher Motors Ltd.",
      "sector": "Auto Manufacturers",
      "fno": true,
-     "score": 78.8,
+     "score": 76.7,
      "bias": "UPSIDE",
      "val": "HIGH",
      "results": "GOOD",
      "why": [
-      "Momentum in top 12% of Auto Manufacturers",
+      "Momentum in top 17% of Auto Manufacturers",
       "Latest results: GOOD",
       "Valuation: HIGH",
       "Bias: UPSIDE"
@@ -720,12 +667,12 @@
      "name": "Larsen & Toubro Ltd.",
      "sector": "Engineering & Construction",
      "fno": true,
-     "score": 86.8,
+     "score": 88.8,
      "bias": "UPSIDE",
      "val": "OK",
      "results": "GOOD",
      "why": [
-      "Momentum in top 12% of Engineering & Construction",
+      "Momentum in top 8% of Engineering & Construction",
       "Latest results: GOOD",
       "Valuation: OK",
       "Bias: UPSIDE"
@@ -736,15 +683,15 @@
      "name": "Techno Electric & Engineering Company Ltd.",
      "sector": "Engineering & Construction",
      "fno": false,
-     "score": 86.8,
-     "bias": "UPSIDE",
+     "score": 75.6,
+     "bias": "NEUTRAL",
      "val": "OK",
      "results": "GOOD",
      "why": [
-      "Momentum in top 12% of Engineering & Construction",
+      "Momentum in top 21% of Engineering & Construction",
       "Latest results: GOOD",
       "Valuation: OK",
-      "Bias: UPSIDE"
+      "Bias: NEUTRAL"
      ]
     }
    ]
@@ -852,6 +799,59 @@
       "Latest results: NEUTRAL",
       "Valuation: OK",
       "Bias: DOWNSIDE"
+     ]
+    }
+   ]
+  },
+  {
+   "sector": "Oil & Gas Refining & Marketing",
+   "top": [
+    {
+     "symbol": "PETRONET",
+     "name": "Petronet LNG Ltd.",
+     "sector": "Oil & Gas Refining & Marketing",
+     "fno": true,
+     "score": 93.0,
+     "bias": "UPSIDE",
+     "val": "OK",
+     "results": "GOOD",
+     "why": [
+      "Momentum in top 1% of Oil & Gas Refining & Marketing",
+      "Latest results: GOOD",
+      "Valuation: OK",
+      "Bias: UPSIDE"
+     ]
+    },
+    {
+     "symbol": "AEGISLOG",
+     "name": "Aegis Logistics Ltd.",
+     "sector": "Oil & Gas Refining & Marketing",
+     "fno": false,
+     "score": 77.4,
+     "bias": "UPSIDE",
+     "val": "OK",
+     "results": "NEUTRAL",
+     "why": [
+      "Momentum in top 11% of Oil & Gas Refining & Marketing",
+      "Latest results: NEUTRAL",
+      "Valuation: OK",
+      "Bias: UPSIDE"
+     ]
+    },
+    {
+     "symbol": "RELIANCE",
+     "name": "Reliance Industries Ltd.",
+     "sector": "Oil & Gas Refining & Marketing",
+     "fno": true,
+     "score": 69.1,
+     "bias": "UPSIDE",
+     "val": "OK",
+     "results": "NEUTRAL",
+     "why": [
+      "Momentum in top 28% of Oil & Gas Refining & Marketing",
+      "Latest results: NEUTRAL",
+      "Valuation: OK",
+      "Bias: UPSIDE"
      ]
     }
    ]
