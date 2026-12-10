@@ -1,7 +1,7 @@
 {
-"updated": "2026-12-09T17:19:21.782091Z",
+"updated": "2026-12-10T01:50:15.707114Z",
 "nifty": {
-"r1": 3.7,
+"r1": 5.7,
 "r3": 8.6,
 "up200": true
 },
@@ -9,13 +9,13 @@
 "top": [
 {
 "name": "Healthcare",
-"score": 4.5,
+"score": 3.5,
 "n": 44,
 "improving": true,
 "driver": "US generics pricing, domestic demand, approvals",
 "reasons": [
-"3M +7.3% vs Nifty +8.6%",
-"1M +8.0% vs Nifty +3.7%",
+"3M +6.5% vs Nifty +8.6%",
+"1M +7.1% vs Nifty +5.7%",
 "84% of stocks above 200-day average",
 "Momentum improving in the last month"
 ],
@@ -23,83 +23,83 @@
 {
 "symbol": "LAURUSLABS",
 "name": "Laurus Labs Ltd.",
-"price": 2715.5,
-"r1": 16.0,
-"r3": 47.6,
-"rs3": 39.0,
-"score": 53.6
+"price": 2750.0,
+"r1": 17.3,
+"r3": 47.2,
+"rs3": 38.6,
+"score": 52.7
 },
 {
 "symbol": "DIVISLAB",
 "name": "Divi's Laboratories Ltd.",
-"price": 12628.0,
-"r1": 22.4,
-"r3": 38.8,
-"rs3": 30.1,
-"score": 50.3
+"price": 12705.0,
+"r1": 25.3,
+"r3": 37.4,
+"rs3": 28.7,
+"score": 51.9
 },
 {
 "symbol": "SAILIFE",
 "name": "Sai Life Sciences Ltd.",
-"price": 2004.2,
-"r1": 12.3,
-"r3": 26.5,
-"rs3": 17.9,
-"score": 34.4
+"price": 2007.7,
+"r1": 25.9,
+"r3": 27.5,
+"rs3": 18.9,
+"score": 41.1
 }
 ]
 },
 {
 "name": "Information Technology",
-"score": 3.8,
+"score": 0.1,
 "n": 25,
 "improving": true,
 "driver": "US/Europe tech spending, rupee, deal wins",
 "reasons": [
-"3M +8.4% vs Nifty +8.6%",
-"1M +6.6% vs Nifty +3.7%",
-"84% of stocks above 200-day average",
+"3M +5.5% vs Nifty +8.6%",
+"1M +5.2% vs Nifty +5.7%",
+"76% of stocks above 200-day average",
 "Momentum improving in the last month"
 ],
 "stocks": [
 {
 "symbol": "CYIENT",
 "name": "Cyient Ltd.",
-"price": 1462.1,
-"r1": 31.9,
-"r3": 34.1,
-"rs3": 25.4,
-"score": 44.3
+"price": 1421.2,
+"r1": 25.9,
+"r3": 29.2,
+"rs3": 20.6,
+"score": 38.1
 },
 {
 "symbol": "BBOX",
 "name": "Black Box Ltd.",
-"price": 1117.5,
-"r1": 37.8,
-"r3": 56.9,
-"rs3": 48.2,
-"score": 39.2
+"price": 1073.8,
+"r1": 25.3,
+"r3": 49.0,
+"rs3": 40.3,
+"score": 28.8
 },
 {
-"symbol": "COFORGE",
-"name": "Coforge Ltd.",
-"price": 2278.0,
-"r1": 9.7,
-"r3": 15.5,
-"rs3": 6.8,
-"score": 29.0
+"symbol": "LTTS",
+"name": "L&T Technology Services Ltd.",
+"price": 4589.3,
+"r1": 8.6,
+"r3": 31.7,
+"rs3": 23.1,
+"score": 27.9
 }
 ]
 },
 {
 "name": "Consumer Services",
-"score": 1.1,
+"score": -1.4,
 "n": 23,
 "improving": true,
 "driver": "Discretionary spending, income growth",
 "reasons": [
-"3M -1.0% vs Nifty +8.6%",
-"1M +4.7% vs Nifty +3.7%",
+"3M -2.4% vs Nifty +8.6%",
+"1M +2.1% vs Nifty +5.7%",
 "65% of stocks above 200-day average",
 "Momentum improving in the last month"
 ],
@@ -107,76 +107,34 @@
 {
 "symbol": "MEESHO",
 "name": "Meesho Ltd.",
-"price": 274.1,
-"r1": 17.4,
-"r3": 31.2,
-"rs3": 22.5,
-"score": 38.4
+"price": 274.8,
+"r1": 17.7,
+"r3": 31.0,
+"rs3": 22.4,
+"score": 38.9
 },
 {
-"symbol": "ETERNAL",
-"name": "Eternal Ltd.",
-"price": 402.4,
-"r1": 10.8,
-"r3": 24.7,
-"rs3": 16.0,
-"score": 31.5
+"symbol": "URBANCO",
+"name": "Urban Company Ltd.",
+"price": 188.7,
+"r1": 19.0,
+"r3": 6.3,
+"rs3": -2.3,
+"score": 24.9
 },
 {
 "symbol": "ITCHOTELS",
 "name": "ITC Hotels Ltd.",
-"price": 199.6,
-"r1": 14.5,
-"r3": 23.8,
-"rs3": 15.2,
-"score": 25.4
+"price": 198.6,
+"r1": 12.5,
+"r3": 23.9,
+"rs3": 15.3,
+"score": 23.7
 }
 ]
 }
 ],
 "under": [
-{
-"name": "Power",
-"score": -22.8,
-"n": 18,
-"improving": false,
-"driver": "Power demand, capacity additions, renewables push",
-"reasons": [
-"3M -9.2% vs Nifty +8.6%",
-"1M -5.0% vs Nifty +3.7%",
-"11% of stocks above 200-day average",
-"Momentum slowing in the last month"
-],
-"stocks": [
-{
-"symbol": "NHPC",
-"name": "NHPC Ltd.",
-"price": 78.3,
-"r1": -4.6,
-"r3": 2.7,
-"rs3": -6.0,
-"score": 1.4
-},
-{
-"symbol": "ACMESOLAR",
-"name": "ACME Solar Holdings Ltd.",
-"price": 407.0,
-"r1": 3.1,
-"r3": -2.6,
-"rs3": -11.3,
-"score": 1.3
-},
-{
-"symbol": "POWERGRID",
-"name": "Power Grid Corporation of India Ltd.",
-"price": 269.0,
-"r1": 3.5,
-"r3": 2.3,
-"rs3": -6.3,
-"score": -5.0
-}
-]
-},
 {
 "name": "Metals & Mining",
 "score": -22.5,
@@ -184,8 +142,8 @@
 "improving": false,
 "driver": "Global commodity prices, China demand, infra demand",
 "reasons": [
-"3M -11.6% vs Nifty +8.6%",
-"1M -3.9% vs Nifty +3.7%",
+"3M -10.7% vs Nifty +8.6%",
+"1M -4.2% vs Nifty +5.7%",
 "11% of stocks above 200-day average",
 "Momentum slowing in the last month"
 ],
@@ -193,78 +151,120 @@
 {
 "symbol": "JSWSTEEL",
 "name": "JSW Steel Ltd.",
-"price": 1358.6,
-"r1": 0.1,
-"r3": 2.5,
-"rs3": -6.1,
-"score": 3.3
+"price": 1353.3,
+"r1": -0.2,
+"r3": 3.5,
+"rs3": -5.2,
+"score": 2.7
 },
 {
 "symbol": "JINDALSTEL",
 "name": "Jindal Steel Ltd.",
-"price": 1148.5,
-"r1": -1.4,
-"r3": -1.4,
-"rs3": -10.1,
-"score": -1.4
+"price": 1151.9,
+"r1": 0.2,
+"r3": 0.6,
+"rs3": -8.0,
+"score": -0.9
 },
 {
-"symbol": "HINDZINC",
-"name": "Hindustan Zinc Ltd.",
-"price": 556.0,
-"r1": -2.1,
-"r3": -7.5,
-"rs3": -16.1,
-"score": -8.9
+"symbol": "JSL",
+"name": "Jindal Stainless Ltd.",
+"price": 712.2,
+"r1": 3.8,
+"r3": -3.5,
+"rs3": -12.2,
+"score": -7.7
+}
+]
+},
+{
+"name": "Power",
+"score": -22.4,
+"n": 18,
+"improving": false,
+"driver": "Power demand, capacity additions, renewables push",
+"reasons": [
+"3M -7.6% vs Nifty +8.6%",
+"1M -5.0% vs Nifty +5.7%",
+"11% of stocks above 200-day average",
+"Momentum slowing in the last month"
+],
+"stocks": [
+{
+"symbol": "NHPC",
+"name": "NHPC Ltd.",
+"price": 79.6,
+"r1": -1.2,
+"r3": 4.1,
+"rs3": -4.5,
+"score": 2.8
+},
+{
+"symbol": "ACMESOLAR",
+"name": "ACME Solar Holdings Ltd.",
+"price": 402.5,
+"r1": -1.3,
+"r3": 0.1,
+"rs3": -8.5,
+"score": 0.1
+},
+{
+"symbol": "POWERGRID",
+"name": "Power Grid Corporation of India Ltd.",
+"price": 262.6,
+"r1": 1.7,
+"r3": 0.0,
+"rs3": -8.6,
+"score": -6.9
 }
 ]
 },
 {
 "name": "Construction",
-"score": -19.1,
+"score": -19.4,
 "n": 13,
-"improving": true,
+"improving": false,
 "driver": "Infra spending, housing demand, cement/steel costs",
 "reasons": [
-"3M -11.4% vs Nifty +8.6%",
-"1M -2.6% vs Nifty +3.7%",
+"3M -10.2% vs Nifty +8.6%",
+"1M -2.3% vs Nifty +5.7%",
 "31% of stocks above 200-day average",
-"Momentum improving in the last month"
+"Momentum slowing in the last month"
 ],
 "stocks": [
 {
 "symbol": "ENGINERSIN",
 "name": "Engineers India Ltd.",
-"price": 318.1,
-"r1": 8.7,
-"r3": 15.4,
-"rs3": 6.7,
-"score": 18.9
+"price": 302.9,
+"r1": 1.5,
+"r3": 8.8,
+"rs3": 0.2,
+"score": 12.2
 },
 {
 "symbol": "LT",
 "name": "Larsen & Toubro Ltd.",
-"price": 4137.5,
-"r1": 0.5,
-"r3": 4.4,
-"rs3": -4.3,
-"score": 3.7
+"price": 4160.0,
+"r1": 2.7,
+"r3": 4.7,
+"rs3": -4.0,
+"score": 3.8
 },
 {
 "symbol": "CEMPRO",
 "name": "Cemindia Projects Ltd.",
-"price": 1248.2,
-"r1": -5.7,
-"r3": -3.8,
-"rs3": -12.4,
-"score": -2.2
+"price": 1234.0,
+"r1": -4.1,
+"r3": -4.9,
+"rs3": -13.5,
+"score": -3.3
 }
 ]
 }
 ],
 "emerging": [
-"Automobile and Auto Components",
-"Realty"
+"Realty",
+"Fast Moving Consumer Goods"
 ]
 },
 "valuation": [
@@ -739,7 +739,7 @@
 "industry": "Services",
 "price": 1909.0,
 "pe": 32.12,
-"fpe": 23.93,
+"fpe": 23.95,
 "pb": 4.3,
 "ev": 20.19,
 "roe": 0.16,
@@ -2460,15 +2460,15 @@
 "name": "Bharti Airtel Ltd.",
 "industry": "Telecommunication",
 "price": 2030.9,
-"pe": 39.99,
-"fpe": 24.58,
+"pe": 40.4,
+"fpe": 24.46,
 "pb": 8.01,
 "ev": 12.15,
 "roe": 0.21,
 "eg": 0.26,
 "rg": 0.17,
 "de": 100.02,
-"peg": 1.54,
+"peg": 1.55,
 "mcap_cr": 1267169,
 "sector_med": {
 "pe": 35.8,
@@ -2477,9 +2477,9 @@
 },
 "verdict": "LOW",
 "why": [
-"PE 40.0 vs sector median 35.8",
+"PE 40.4 vs sector median 35.8",
 "EV/EBITDA 12.1 vs sector median 17.8",
-"PEG 1.54",
+"PEG 1.55",
 "ROE 21%"
 ]
 },
@@ -5639,7 +5639,7 @@
 "name": "HDFC Asset Management Company Ltd.",
 "industry": "Financial Services",
 "price": 2664.2,
-"pe": 38.48,
+"pe": 38.75,
 "fpe": 30.91,
 "pb": 13.26,
 "ev": 28.89,
@@ -5647,7 +5647,7 @@
 "eg": 0.04,
 "rg": 0.1,
 "de": null,
-"peg": 9.16,
+"peg": 9.23,
 "mcap_cr": 114362,
 "sector_med": {
 "pe": 19.8,
@@ -5656,9 +5656,9 @@
 },
 "verdict": "HIGH",
 "why": [
-"PE 38.5 vs sector median 19.8",
+"PE 38.8 vs sector median 19.8",
 "P/B 13.3 vs sector median 2.2",
-"PEG 9.16",
+"PEG 9.23",
 "ROE 36%"
 ]
 },
@@ -6223,15 +6223,15 @@
 "name": "ICICI Bank Ltd.",
 "industry": "Financial Services",
 "price": 1665.3,
-"pe": 20.45,
-"fpe": 16.95,
+"pe": 20.27,
+"fpe": 16.94,
 "pb": 3.06,
 "ev": null,
 "roe": 0.16,
 "eg": 0.22,
 "rg": 0.16,
 "de": null,
-"peg": 0.93,
+"peg": 0.92,
 "mcap_cr": 1196812,
 "sector_med": {
 "pe": 19.8,
@@ -6240,9 +6240,9 @@
 },
 "verdict": "OK",
 "why": [
-"PE 20.5 vs sector median 19.8",
+"PE 20.3 vs sector median 19.8",
 "P/B 3.1 vs sector median 2.2",
-"PEG 0.93",
+"PEG 0.92",
 "ROE 16%"
 ]
 },
@@ -6307,7 +6307,7 @@
 "name": "ICICI Prudential Asset Management Company Ltd.",
 "industry": "Financial Services",
 "price": 2869.6,
-"pe": 39.67,
+"pe": 40.18,
 "fpe": 32.07,
 "pb": 26.55,
 "ev": 28.51,
@@ -6315,7 +6315,7 @@
 "eg": 0.06,
 "rg": 0.12,
 "de": null,
-"peg": 6.5,
+"peg": 6.59,
 "mcap_cr": 141832,
 "sector_med": {
 "pe": 19.8,
@@ -6324,9 +6324,9 @@
 },
 "verdict": "HIGH",
 "why": [
-"PE 39.7 vs sector median 19.8",
+"PE 40.2 vs sector median 19.8",
 "P/B 26.6 vs sector median 2.2",
-"PEG 6.50",
+"PEG 6.59",
 "ROE 76%"
 ]
 },
@@ -6362,7 +6362,7 @@
 "industry": "Financial Services",
 "price": 83.45,
 "pe": 24.26,
-"fpe": 12.11,
+"fpe": 12.15,
 "pb": 1.45,
 "ev": null,
 "roe": 0.06,
@@ -6935,7 +6935,7 @@
 "name": "IndusInd Bank Ltd.",
 "industry": "Financial Services",
 "price": 978.0,
-"pe": 25.44,
+"pe": 25.28,
 "fpe": 11.69,
 "pb": 1.12,
 "ev": null,
@@ -6951,7 +6951,7 @@
 },
 "verdict": "OK",
 "why": [
-"PE 25.4 vs sector median 19.8",
+"PE 25.3 vs sector median 19.8",
 "P/B 1.1 vs sector median 2.2",
 "ROE 5%"
 ]
@@ -9000,7 +9000,7 @@
 "industry": "Information Technology",
 "price": 2523.9,
 "pe": 24.3,
-"fpe": 19.59,
+"fpe": 19.63,
 "pb": 4.46,
 "ev": 16.73,
 "roe": 0.2,
@@ -12352,7 +12352,7 @@
 "name": "Tata Technologies Ltd.",
 "industry": "Information Technology",
 "price": 709.45,
-"pe": 51.19,
+"pe": 51.04,
 "fpe": 30.61,
 "pb": 7.52,
 "ev": 32.18,
@@ -12360,7 +12360,7 @@
 "eg": 0.03,
 "rg": 0.28,
 "de": 28.96,
-"peg": 15.05,
+"peg": 15.01,
 "mcap_cr": 28807,
 "sector_med": {
 "pe": 29.7,
@@ -12369,9 +12369,9 @@
 },
 "verdict": "HIGH",
 "why": [
-"PE 51.2 vs sector median 29.7",
+"PE 51.0 vs sector median 29.7",
 "EV/EBITDA 32.2 vs sector median 18.1",
-"PEG 15.05",
+"PEG 15.01",
 "ROE 15%"
 ]
 },
@@ -12380,7 +12380,7 @@
 "name": "Tata Teleservices (Maharashtra) Ltd.",
 "industry": "Telecommunication",
 "price": 32.39,
-"pe": 21.17,
+"pe": 21.45,
 "fpe": null,
 "pb": -0.34,
 "ev": 42.42,
@@ -12396,7 +12396,7 @@
 },
 "verdict": "OK",
 "why": [
-"PE 21.2 vs sector median 35.8",
+"PE 21.5 vs sector median 35.8",
 "EV/EBITDA 42.4 vs sector median 17.8"
 ]
 },
