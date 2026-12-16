@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-15T10:44:36.633776Z",
+ "updated": "2026-12-16T06:28:18.645804Z",
  "flows": {
-  "date": "14-Dec-2026",
-  "fii_net": 1741.99,
-  "dii_net": 812.33,
-  "text": "Latest market-wide cash flow (14-Dec-2026): FII net \u20b91,742 cr, DII net \u20b9812 cr (NSE). Sector-level flows are not published free, so this is shown as market context, not scored."
+  "date": "15-Dec-2026",
+  "fii_net": 1068.2,
+  "dii_net": -2475.95,
+  "text": "Latest market-wide cash flow (15-Dec-2026): FII net \u20b91,068 cr, DII net \u20b9-2,476 cr (NSE). Sector-level flows are not published free, so this is shown as market context, not scored."
  },
  "weights": {
   "Technical setup": 35,
@@ -18,17 +18,17 @@
   {
    "name": "Auto Parts",
    "n": 24,
-   "score": 69.2,
+   "score": 66.9,
    "group": "TOP",
-   "tech_rs3": -1.4,
+   "tech_rs3": -1.3,
    "factors": [
     {
      "key": "tech",
      "label": "Technical setup",
      "weight": 35,
-     "pct": 94,
+     "pct": 87,
      "dir": "UP",
-     "text": "Median 3M return -1.4% vs Nifty; 75% of stocks above 200-day average",
+     "text": "Median 3M return -1.3% vs Nifty; 75% of stocks above 200-day average",
      "src": "Yahoo Finance prices"
     },
     {
@@ -64,7 +64,7 @@
      "weight": 15,
      "pct": 94,
      "dir": "UP",
-     "text": "Brent -22.2% and USD-INR -4.3% over 3 months; sector is hurt by rising crude",
+     "text": "Brent -21.6% and USD-INR -4.0% over 3 months; sector is hurt by rising crude",
      "src": "Yahoo Finance (Brent, USD-INR)"
     }
    ],
@@ -99,27 +99,27 @@
    ],
    "stocks": [
     {
-     "symbol": "SONACOMS",
-     "name": "Sona BLW Precision Forgings Ltd.",
-     "price": 999.0,
-     "rs3": 14.0,
-     "momentum": 92.5,
+     "symbol": "MSUMI",
+     "name": "Motherson Sumi Wiring India Ltd.",
+     "price": 42.53,
+     "rs3": 7.4,
+     "momentum": 97.5,
      "bias": "UPSIDE"
     },
     {
-     "symbol": "ASAHIINDIA",
-     "name": "Asahi India Glass Ltd.",
-     "price": 1224.9,
-     "rs3": 15.4,
+     "symbol": "SANSERA",
+     "name": "Sansera Engineering Ltd.",
+     "price": 5281.0,
+     "rs3": 18.2,
      "momentum": 90.0,
      "bias": "UPSIDE"
     },
     {
-     "symbol": "MSUMI",
-     "name": "Motherson Sumi Wiring India Ltd.",
-     "price": 42.86,
-     "rs3": 7.6,
-     "momentum": 87.5,
+     "symbol": "UNOMINDA",
+     "name": "UNO Minda Ltd.",
+     "price": 1441.2,
+     "rs3": 10.1,
+     "momentum": 90.0,
      "bias": "UPSIDE"
     }
    ]
@@ -129,7 +129,7 @@
    "n": 12,
    "score": 63.6,
    "group": "TOP",
-   "tech_rs3": -5.5,
+   "tech_rs3": -6.8,
    "factors": [
     {
      "key": "tech",
@@ -137,7 +137,7 @@
      "weight": 35,
      "pct": 74,
      "dir": "UP",
-     "text": "Median 3M return -5.5% vs Nifty; 67% of stocks above 200-day average",
+     "text": "Median 3M return -6.8% vs Nifty; 67% of stocks above 200-day average",
      "src": "Yahoo Finance prices"
     },
     {
@@ -173,7 +173,7 @@
      "weight": 15,
      "pct": 94,
      "dir": "UP",
-     "text": "Brent -22.2% and USD-INR -4.3% over 3 months; sector is hurt by rising crude",
+     "text": "Brent -21.6% and USD-INR -4.0% over 3 months; sector is hurt by rising crude",
      "src": "Yahoo Finance (Brent, USD-INR)"
     }
    ],
@@ -210,25 +210,126 @@
     {
      "symbol": "ATHERENERG",
      "name": "Ather Energy Ltd.",
-     "price": 2061.0,
-     "rs3": 14.0,
-     "momentum": 77.5,
-     "bias": "UPSIDE"
-    },
-    {
-     "symbol": "M&M",
-     "name": "Mahindra & Mahindra Ltd.",
-     "price": 3523.2,
-     "rs3": 2.5,
-     "momentum": 77.5,
+     "price": 2055.9,
+     "rs3": 14.3,
+     "momentum": 82.5,
      "bias": "UPSIDE"
     },
     {
      "symbol": "MARUTI",
      "name": "Maruti Suzuki India Ltd.",
-     "price": 13653.0,
-     "rs3": -1.9,
+     "price": 13615.0,
+     "rs3": -0.0,
      "momentum": 77.5,
+     "bias": "UPSIDE"
+    },
+    {
+     "symbol": "EICHERMOT",
+     "name": "Eicher Motors Ltd.",
+     "price": 8402.5,
+     "rs3": 1.8,
+     "momentum": 75.0,
+     "bias": "UPSIDE"
+    }
+   ]
+  },
+  {
+   "name": "Metal Fabrication",
+   "n": 5,
+   "score": 54.4,
+   "group": "TOP",
+   "tech_rs3": -9.1,
+   "factors": [
+    {
+     "key": "tech",
+     "label": "Technical setup",
+     "weight": 35,
+     "pct": 77,
+     "dir": "UP",
+     "text": "Median 3M return -9.1% vs Nifty; 60% of stocks above 200-day average",
+     "src": "Yahoo Finance prices"
+    },
+    {
+     "key": "earn",
+     "label": "Earnings growth",
+     "weight": 25,
+     "pct": 87,
+     "dir": "UP",
+     "text": "Median earnings growth +34% and revenue growth +38% across 5 stocks",
+     "src": "Yahoo Finance fundamentals"
+    },
+    {
+     "key": "qual",
+     "label": "Business quality",
+     "weight": 10,
+     "pct": 27,
+     "dir": "DOWN",
+     "text": "Median ROE 7% and debt/equity 0.33",
+     "src": "Yahoo Finance fundamentals"
+    },
+    {
+     "key": "policy",
+     "label": "Government / RBI policy",
+     "weight": 15,
+     "pct": 3,
+     "dir": "DOWN",
+     "text": "No matching official policy headlines this period",
+     "src": "RBI and PIB releases"
+    },
+    {
+     "key": "macro",
+     "label": "Cyclical macro (crude, INR)",
+     "weight": 15,
+     "pct": 16,
+     "dir": "DOWN",
+     "text": "Brent -21.6% and USD-INR -4.0% over 3 months; sector is not sensitive to these",
+     "src": "Yahoo Finance (Brent, USD-INR)"
+    }
+   ],
+   "headlines": [],
+   "drivers": [
+    {
+     "match": [
+      "steel",
+      "metal",
+      "mining",
+      "aluminium",
+      "aluminum",
+      "copper"
+     ],
+     "title": "Global commodity cycle and China demand",
+     "good_when": "China demand and global infrastructure spending rise, lifting metal prices.",
+     "bad_when": "Cheap imports or Chinese overcapacity push prices down, or import duty cuts open the market.",
+     "current_view": "",
+     "source": "Analyst framework: structural driver. Add an official source (RBI, NSE, company filing, government release) before relying on it.",
+     "url": "",
+     "date": "",
+     "added_by": "app"
+    }
+   ],
+   "stocks": [
+    {
+     "symbol": "RKFORGE",
+     "name": "Ramkrishna Forgings Ltd.",
+     "price": 901.15,
+     "rs3": 17.3,
+     "momentum": 82.5,
+     "bias": "UPSIDE"
+    },
+    {
+     "symbol": "PTCIL",
+     "name": "PTC Industries Ltd.",
+     "price": 25620.0,
+     "rs3": -1.4,
+     "momentum": 77.5,
+     "bias": "UPSIDE"
+    },
+    {
+     "symbol": "BHARATFORG",
+     "name": "Bharat Forge Ltd.",
+     "price": 1957.9,
+     "rs3": -9.1,
+     "momentum": 65.0,
      "bias": "UPSIDE"
     }
    ]
@@ -237,8 +338,8 @@
    "name": "Information Technology Services",
    "n": 19,
    "score": 54.0,
-   "group": "TOP",
-   "tech_rs3": 5.3,
+   "group": "MID",
+   "tech_rs3": 3.7,
    "factors": [
     {
      "key": "tech",
@@ -246,7 +347,7 @@
      "weight": 35,
      "pct": 100,
      "dir": "UP",
-     "text": "Median 3M return +5.3% vs Nifty; 89% of stocks above 200-day average",
+     "text": "Median 3M return +3.7% vs Nifty; 84% of stocks above 200-day average",
      "src": "Yahoo Finance prices"
     },
     {
@@ -282,7 +383,7 @@
      "weight": 15,
      "pct": 3,
      "dir": "DOWN",
-     "text": "Brent -22.2% and USD-INR -4.3% over 3 months; sector is helped by a weaker rupee (exporter)",
+     "text": "Brent -21.6% and USD-INR -4.0% over 3 months; sector is helped by a weaker rupee (exporter)",
      "src": "Yahoo Finance (Brent, USD-INR)"
     }
    ],
@@ -321,123 +422,27 @@
    ],
    "stocks": [
     {
-     "symbol": "TECHM",
-     "name": "Tech Mahindra Ltd.",
-     "price": 958.35,
-     "rs3": 16.3,
-     "momentum": 97.5,
-     "bias": "UPSIDE"
-    },
-    {
      "symbol": "COFORGE",
      "name": "Coforge Ltd.",
-     "price": 2286.5,
-     "rs3": 14.4,
+     "price": 2249.5,
+     "rs3": 12.0,
      "momentum": 90.0,
      "bias": "UPSIDE"
     },
     {
      "symbol": "HCLTECH",
      "name": "HCL Technologies Ltd.",
-     "price": 1528.8,
-     "rs3": 17.5,
-     "momentum": 90.0,
-     "bias": "UPSIDE"
-    }
-   ]
-  },
-  {
-   "name": "Specialty Chemicals",
-   "n": 16,
-   "score": 53.9,
-   "group": "MID",
-   "tech_rs3": -11.7,
-   "factors": [
-    {
-     "key": "tech",
-     "label": "Technical setup",
-     "weight": 35,
-     "pct": 55,
-     "dir": "NEUTRAL",
-     "text": "Median 3M return -11.7% vs Nifty; 50% of stocks above 200-day average",
-     "src": "Yahoo Finance prices"
-    },
-    {
-     "key": "earn",
-     "label": "Earnings growth",
-     "weight": 25,
-     "pct": 58,
-     "dir": "NEUTRAL",
-     "text": "Median earnings growth +25% and revenue growth +22% across 16 stocks",
-     "src": "Yahoo Finance fundamentals"
-    },
-    {
-     "key": "qual",
-     "label": "Business quality",
-     "weight": 10,
-     "pct": 57,
-     "dir": "NEUTRAL",
-     "text": "Median ROE 14% and debt/equity 0.23",
-     "src": "Yahoo Finance fundamentals"
-    },
-    {
-     "key": "policy",
-     "label": "Government / RBI policy",
-     "weight": 15,
-     "pct": 3,
-     "dir": "DOWN",
-     "text": "No matching official policy headlines this period",
-     "src": "RBI and PIB releases"
-    },
-    {
-     "key": "macro",
-     "label": "Cyclical macro (crude, INR)",
-     "weight": 15,
-     "pct": 94,
-     "dir": "UP",
-     "text": "Brent -22.2% and USD-INR -4.3% over 3 months; sector is hurt by rising crude",
-     "src": "Yahoo Finance (Brent, USD-INR)"
-    }
-   ],
-   "headlines": [],
-   "drivers": [
-    {
-     "match": [
-      "chemical"
-     ],
-     "title": "China competition and input costs",
-     "good_when": "Chinese supply is cut or global demand rises, and raw-material costs stay low.",
-     "bad_when": "Cheap Chinese imports push prices down, or raw-material costs spike.",
-     "current_view": "",
-     "source": "Analyst framework: structural driver. Add an official source (RBI, NSE, company filing, government release) before relying on it.",
-     "url": "",
-     "date": "",
-     "added_by": "app"
-    }
-   ],
-   "stocks": [
-    {
-     "symbol": "FLUOROCHEM",
-     "name": "Gujarat Fluorochemicals Ltd.",
-     "price": 5565.2,
-     "rs3": 6.0,
+     "price": 1473.1,
+     "rs3": 13.4,
      "momentum": 90.0,
      "bias": "UPSIDE"
     },
     {
-     "symbol": "ANURAS",
-     "name": "Anupam Rasayan India Ltd.",
-     "price": 1425.8,
-     "rs3": 5.6,
-     "momentum": 87.5,
-     "bias": "UPSIDE"
-    },
-    {
-     "symbol": "ACUTAAS",
-     "name": "Acutaas Chemicals Ltd.",
-     "price": 4189.7,
-     "rs3": 11.2,
-     "momentum": 82.5,
+     "symbol": "TCS",
+     "name": "Tata Consultancy Services Ltd.",
+     "price": 2585.4,
+     "rs3": 8.3,
+     "momentum": 90.0,
      "bias": "UPSIDE"
     }
    ]
@@ -445,17 +450,17 @@
   {
    "name": "Internet Retail",
    "n": 6,
-   "score": 52.9,
+   "score": 54.0,
    "group": "MID",
-   "tech_rs3": -8.3,
+   "tech_rs3": -7.9,
    "factors": [
     {
      "key": "tech",
      "label": "Technical setup",
      "weight": 35,
-     "pct": 61,
+     "pct": 65,
      "dir": "UP",
-     "text": "Median 3M return -8.3% vs Nifty; 50% of stocks above 200-day average",
+     "text": "Median 3M return -7.9% vs Nifty; 50% of stocks above 200-day average",
      "src": "Yahoo Finance prices"
     },
     {
@@ -491,7 +496,7 @@
      "weight": 15,
      "pct": 16,
      "dir": "DOWN",
-     "text": "Brent -22.2% and USD-INR -4.3% over 3 months; sector is not sensitive to these",
+     "text": "Brent -21.6% and USD-INR -4.0% over 3 months; sector is not sensitive to these",
      "src": "Yahoo Finance (Brent, USD-INR)"
     }
    ],
@@ -520,61 +525,61 @@
     {
      "symbol": "ETERNAL",
      "name": "Eternal Ltd.",
-     "price": 408.6,
-     "rs3": 16.5,
+     "price": 410.3,
+     "rs3": 17.0,
      "momentum": 85.0,
      "bias": "UPSIDE"
     },
     {
      "symbol": "MEESHO",
      "name": "Meesho Ltd.",
-     "price": 259.05,
-     "rs3": 8.6,
+     "price": 263.1,
+     "rs3": 11.4,
      "momentum": 82.5,
      "bias": "UPSIDE"
     },
     {
      "symbol": "NYKAA",
      "name": "FSN E-Commerce Ventures Ltd.",
-     "price": 376.8,
-     "rs3": -0.1,
+     "price": 375.15,
+     "rs3": -0.9,
      "momentum": 77.5,
      "bias": "UPSIDE"
     }
    ]
   },
   {
-   "name": "Insurance - Life",
-   "n": 7,
-   "score": 51.3,
+   "name": "Specialty Chemicals",
+   "n": 16,
+   "score": 52.8,
    "group": "MID",
-   "tech_rs3": -7.7,
+   "tech_rs3": -11.6,
    "factors": [
     {
      "key": "tech",
      "label": "Technical setup",
      "weight": 35,
+     "pct": 52,
+     "dir": "NEUTRAL",
+     "text": "Median 3M return -11.6% vs Nifty; 50% of stocks above 200-day average",
+     "src": "Yahoo Finance prices"
+    },
+    {
+     "key": "earn",
+     "label": "Earnings growth",
+     "weight": 25,
      "pct": 58,
      "dir": "NEUTRAL",
-     "text": "Median 3M return -7.7% vs Nifty; 43% of stocks above 200-day average",
-     "src": "Yahoo Finance prices"
-    },
-    {
-     "key": "earn",
-     "label": "Earnings growth",
-     "weight": 25,
-     "pct": 87,
-     "dir": "UP",
-     "text": "Median earnings growth +61% and revenue growth +11% across 7 stocks",
+     "text": "Median earnings growth +25% and revenue growth +22% across 16 stocks",
      "src": "Yahoo Finance fundamentals"
     },
     {
      "key": "qual",
      "label": "Business quality",
      "weight": 10,
-     "pct": 63,
-     "dir": "UP",
-     "text": "Median ROE 11% and debt/equity 0.16",
+     "pct": 57,
+     "dir": "NEUTRAL",
+     "text": "Median ROE 14% and debt/equity 0.23",
      "src": "Yahoo Finance fundamentals"
     },
     {
@@ -590,91 +595,9 @@
      "key": "macro",
      "label": "Cyclical macro (crude, INR)",
      "weight": 15,
-     "pct": 16,
-     "dir": "DOWN",
-     "text": "Brent -22.2% and USD-INR -4.3% over 3 months; sector is not sensitive to these",
-     "src": "Yahoo Finance (Brent, USD-INR)"
-    }
-   ],
-   "headlines": [],
-   "drivers": [],
-   "stocks": [
-    {
-     "symbol": "HDFCLIFE",
-     "name": "HDFC Life Insurance Company Ltd.",
-     "price": 609.3,
-     "rs3": 5.5,
-     "momentum": 82.5,
-     "bias": "UPSIDE"
-    },
-    {
-     "symbol": "STARHEALTH",
-     "name": "Star Health and Allied Insurance Company Ltd.",
-     "price": 614.4,
-     "rs3": -3.7,
-     "momentum": 77.5,
-     "bias": "UPSIDE"
-    },
-    {
-     "symbol": "SBILIFE",
-     "name": "SBI Life Insurance Company Ltd.",
-     "price": 1813.0,
-     "rs3": -3.7,
-     "momentum": 62.5,
-     "bias": "UPSIDE"
-    }
-   ]
-  },
-  {
-   "name": "Metal Fabrication",
-   "n": 5,
-   "score": 51.1,
-   "group": "MID",
-   "tech_rs3": -9.3,
-   "factors": [
-    {
-     "key": "tech",
-     "label": "Technical setup",
-     "weight": 35,
-     "pct": 68,
+     "pct": 94,
      "dir": "UP",
-     "text": "Median 3M return -9.3% vs Nifty; 60% of stocks above 200-day average",
-     "src": "Yahoo Finance prices"
-    },
-    {
-     "key": "earn",
-     "label": "Earnings growth",
-     "weight": 25,
-     "pct": 87,
-     "dir": "UP",
-     "text": "Median earnings growth +34% and revenue growth +38% across 5 stocks",
-     "src": "Yahoo Finance fundamentals"
-    },
-    {
-     "key": "qual",
-     "label": "Business quality",
-     "weight": 10,
-     "pct": 27,
-     "dir": "DOWN",
-     "text": "Median ROE 7% and debt/equity 0.33",
-     "src": "Yahoo Finance fundamentals"
-    },
-    {
-     "key": "policy",
-     "label": "Government / RBI policy",
-     "weight": 15,
-     "pct": 3,
-     "dir": "DOWN",
-     "text": "No matching official policy headlines this period",
-     "src": "RBI and PIB releases"
-    },
-    {
-     "key": "macro",
-     "label": "Cyclical macro (crude, INR)",
-     "weight": 15,
-     "pct": 16,
-     "dir": "DOWN",
-     "text": "Brent -22.2% and USD-INR -4.3% over 3 months; sector is not sensitive to these",
+     "text": "Brent -21.6% and USD-INR -4.0% over 3 months; sector is hurt by rising crude",
      "src": "Yahoo Finance (Brent, USD-INR)"
     }
    ],
@@ -682,16 +605,11 @@
    "drivers": [
     {
      "match": [
-      "steel",
-      "metal",
-      "mining",
-      "aluminium",
-      "aluminum",
-      "copper"
+      "chemical"
      ],
-     "title": "Global commodity cycle and China demand",
-     "good_when": "China demand and global infrastructure spending rise, lifting metal prices.",
-     "bad_when": "Cheap imports or Chinese overcapacity push prices down, or import duty cuts open the market.",
+     "title": "China competition and input costs",
+     "good_when": "Chinese supply is cut or global demand rises, and raw-material costs stay low.",
+     "bad_when": "Cheap Chinese imports push prices down, or raw-material costs spike.",
      "current_view": "",
      "source": "Analyst framework: structural driver. Add an official source (RBI, NSE, company filing, government release) before relying on it.",
      "url": "",
@@ -701,27 +619,27 @@
    ],
    "stocks": [
     {
-     "symbol": "RKFORGE",
-     "name": "Ramkrishna Forgings Ltd.",
-     "price": 913.7,
+     "symbol": "ACUTAAS",
+     "name": "Acutaas Chemicals Ltd.",
+     "price": 4242.5,
      "rs3": 15.7,
+     "momentum": 90.0,
+     "bias": "UPSIDE"
+    },
+    {
+     "symbol": "FLUOROCHEM",
+     "name": "Gujarat Fluorochemicals Ltd.",
+     "price": 5551.0,
+     "rs3": 6.2,
+     "momentum": 90.0,
+     "bias": "UPSIDE"
+    },
+    {
+     "symbol": "ANURAS",
+     "name": "Anupam Rasayan India Ltd.",
+     "price": 1431.2,
+     "rs3": 6.6,
      "momentum": 80.0,
-     "bias": "UPSIDE"
-    },
-    {
-     "symbol": "BHARATFORG",
-     "name": "Bharat Forge Ltd.",
-     "price": 1975.0,
-     "rs3": -9.3,
-     "momentum": 65.0,
-     "bias": "UPSIDE"
-    },
-    {
-     "symbol": "PTCIL",
-     "name": "PTC Industries Ltd.",
-     "price": 24875.0,
-     "rs3": 0.8,
-     "momentum": 65.0,
      "bias": "UPSIDE"
     }
    ]
@@ -729,17 +647,17 @@
   {
    "name": "Medical Care Facilities",
    "n": 8,
-   "score": 49.9,
+   "score": 51.0,
    "group": "MID",
-   "tech_rs3": -5.4,
+   "tech_rs3": -3.6,
    "factors": [
     {
      "key": "tech",
      "label": "Technical setup",
      "weight": 35,
-     "pct": 90,
+     "pct": 94,
      "dir": "UP",
-     "text": "Median 3M return -5.4% vs Nifty; 75% of stocks above 200-day average",
+     "text": "Median 3M return -3.6% vs Nifty; 88% of stocks above 200-day average",
      "src": "Yahoo Finance prices"
     },
     {
@@ -775,7 +693,7 @@
      "weight": 15,
      "pct": 16,
      "dir": "DOWN",
-     "text": "Brent -22.2% and USD-INR -4.3% over 3 months; sector is not sensitive to these",
+     "text": "Brent -21.6% and USD-INR -4.0% over 3 months; sector is not sensitive to these",
      "src": "Yahoo Finance (Brent, USD-INR)"
     }
    ],
@@ -783,26 +701,208 @@
    "drivers": [],
    "stocks": [
     {
-     "symbol": "APOLLOHOSP",
-     "name": "Apollo Hospitals Enterprise Ltd.",
-     "price": 9576.5,
-     "rs3": -2.7,
-     "momentum": 80.0,
-     "bias": "UPSIDE"
-    },
-    {
      "symbol": "ASTERDM",
      "name": "Aster DM Quality Care Ltd.",
-     "price": 856.1,
-     "rs3": 1.4,
-     "momentum": 80.0,
+     "price": 882.95,
+     "rs3": 5.9,
+     "momentum": 77.5,
      "bias": "UPSIDE"
     },
     {
      "symbol": "MAXHEALTH",
      "name": "Max Healthcare Institute Ltd.",
-     "price": 1096.4,
-     "rs3": -4.8,
+     "price": 1121.0,
+     "rs3": -1.9,
+     "momentum": 77.5,
+     "bias": "UPSIDE"
+    },
+    {
+     "symbol": "NH",
+     "name": "Narayana Hrudayalaya Ltd.",
+     "price": 2075.6,
+     "rs3": 1.2,
+     "momentum": 77.5,
+     "bias": "UPSIDE"
+    }
+   ]
+  },
+  {
+   "name": "Insurance - Life",
+   "n": 7,
+   "score": 50.2,
+   "group": "MID",
+   "tech_rs3": -7.0,
+   "factors": [
+    {
+     "key": "tech",
+     "label": "Technical setup",
+     "weight": 35,
+     "pct": 55,
+     "dir": "NEUTRAL",
+     "text": "Median 3M return -7.0% vs Nifty; 43% of stocks above 200-day average",
+     "src": "Yahoo Finance prices"
+    },
+    {
+     "key": "earn",
+     "label": "Earnings growth",
+     "weight": 25,
+     "pct": 87,
+     "dir": "UP",
+     "text": "Median earnings growth +61% and revenue growth +11% across 7 stocks",
+     "src": "Yahoo Finance fundamentals"
+    },
+    {
+     "key": "qual",
+     "label": "Business quality",
+     "weight": 10,
+     "pct": 63,
+     "dir": "UP",
+     "text": "Median ROE 11% and debt/equity 0.16",
+     "src": "Yahoo Finance fundamentals"
+    },
+    {
+     "key": "policy",
+     "label": "Government / RBI policy",
+     "weight": 15,
+     "pct": 3,
+     "dir": "DOWN",
+     "text": "No matching official policy headlines this period",
+     "src": "RBI and PIB releases"
+    },
+    {
+     "key": "macro",
+     "label": "Cyclical macro (crude, INR)",
+     "weight": 15,
+     "pct": 16,
+     "dir": "DOWN",
+     "text": "Brent -21.6% and USD-INR -4.0% over 3 months; sector is not sensitive to these",
+     "src": "Yahoo Finance (Brent, USD-INR)"
+    }
+   ],
+   "headlines": [],
+   "drivers": [],
+   "stocks": [
+    {
+     "symbol": "HDFCLIFE",
+     "name": "HDFC Life Insurance Company Ltd.",
+     "price": 609.0,
+     "rs3": 5.1,
+     "momentum": 80.0,
+     "bias": "UPSIDE"
+    },
+    {
+     "symbol": "STARHEALTH",
+     "name": "Star Health and Allied Insurance Company Ltd.",
+     "price": 610.55,
+     "rs3": -3.9,
+     "momentum": 77.5,
+     "bias": "UPSIDE"
+    },
+    {
+     "symbol": "SBILIFE",
+     "name": "SBI Life Insurance Company Ltd.",
+     "price": 1816.0,
+     "rs3": -3.0,
+     "momentum": 70.0,
+     "bias": "UPSIDE"
+    }
+   ]
+  },
+  {
+   "name": "Household & Personal Products",
+   "n": 9,
+   "score": 50.0,
+   "group": "MID",
+   "tech_rs3": 3.5,
+   "factors": [
+    {
+     "key": "tech",
+     "label": "Technical setup",
+     "weight": 35,
+     "pct": 90,
+     "dir": "UP",
+     "text": "Median 3M return +3.5% vs Nifty; 67% of stocks above 200-day average",
+     "src": "Yahoo Finance prices"
+    },
+    {
+     "key": "earn",
+     "label": "Earnings growth",
+     "weight": 25,
+     "pct": 26,
+     "dir": "DOWN",
+     "text": "Median earnings growth +11% and revenue growth +12% across 9 stocks",
+     "src": "Yahoo Finance fundamentals"
+    },
+    {
+     "key": "qual",
+     "label": "Business quality",
+     "weight": 10,
+     "pct": 90,
+     "dir": "UP",
+     "text": "Median ROE 26% and debt/equity 0.09",
+     "src": "Yahoo Finance fundamentals"
+    },
+    {
+     "key": "policy",
+     "label": "Government / RBI policy",
+     "weight": 15,
+     "pct": 3,
+     "dir": "DOWN",
+     "text": "No matching official policy headlines this period",
+     "src": "RBI and PIB releases"
+    },
+    {
+     "key": "macro",
+     "label": "Cyclical macro (crude, INR)",
+     "weight": 15,
+     "pct": 16,
+     "dir": "DOWN",
+     "text": "Brent -21.6% and USD-INR -4.0% over 3 months; sector is not sensitive to these",
+     "src": "Yahoo Finance (Brent, USD-INR)"
+    }
+   ],
+   "headlines": [],
+   "drivers": [
+    {
+     "match": [
+      "packaged",
+      "household",
+      "beverage",
+      "tobacco",
+      "food"
+     ],
+     "title": "Rural demand and input costs",
+     "good_when": "Rural demand recovers and input costs such as edible oil and packaging fall.",
+     "bad_when": "Monsoon is weak, or input cost inflation cuts volume and margins.",
+     "current_view": "",
+     "source": "Analyst framework: structural driver. Add an official source (RBI, NSE, company filing, government release) before relying on it.",
+     "url": "",
+     "date": "",
+     "added_by": "app"
+    }
+   ],
+   "stocks": [
+    {
+     "symbol": "MARICO",
+     "name": "Marico Ltd.",
+     "price": 952.1,
+     "rs3": 8.8,
+     "momentum": 97.5,
+     "bias": "UPSIDE"
+    },
+    {
+     "symbol": "CUPID",
+     "name": "Cupid Ltd.",
+     "price": 444.5,
+     "rs3": 48.9,
+     "momentum": 85.0,
+     "bias": "UPSIDE"
+    },
+    {
+     "symbol": "HINDUNILVR",
+     "name": "Hindustan Unilever Ltd.",
+     "price": 2174.2,
+     "rs3": 4.1,
      "momentum": 77.5,
      "bias": "UPSIDE"
     }
@@ -811,17 +911,17 @@
   {
    "name": "Banks - Regional",
    "n": 27,
-   "score": 49.8,
+   "score": 47.3,
    "group": "MID",
-   "tech_rs3": -8.9,
+   "tech_rs3": -9.2,
    "factors": [
     {
      "key": "tech",
      "label": "Technical setup",
      "weight": 35,
-     "pct": 77,
+     "pct": 71,
      "dir": "UP",
-     "text": "Median 3M return -8.9% vs Nifty; 70% of stocks above 200-day average",
+     "text": "Median 3M return -9.2% vs Nifty; 67% of stocks above 200-day average",
      "src": "Yahoo Finance prices"
     },
     {
@@ -857,7 +957,7 @@
      "weight": 15,
      "pct": 16,
      "dir": "DOWN",
-     "text": "Brent -22.2% and USD-INR -4.3% over 3 months; sector is not sensitive to these",
+     "text": "Brent -21.6% and USD-INR -4.0% over 3 months; sector is not sensitive to these",
      "src": "Yahoo Finance (Brent, USD-INR)"
     }
    ],
@@ -901,27 +1001,109 @@
    ],
    "stocks": [
     {
-     "symbol": "AXISBANK",
-     "name": "Axis Bank Ltd.",
-     "price": 1462.3,
-     "rs3": 7.0,
-     "momentum": 97.5,
-     "bias": "UPSIDE"
-    },
-    {
      "symbol": "BANKBARODA",
      "name": "Bank of Baroda",
-     "price": 296.45,
-     "rs3": 14.4,
+     "price": 288.75,
+     "rs3": 11.4,
      "momentum": 97.5,
      "bias": "UPSIDE"
     },
     {
-     "symbol": "HDFCBANK",
-     "name": "HDFC Bank Ltd.",
-     "price": 874.2,
-     "rs3": 15.7,
+     "symbol": "AXISBANK",
+     "name": "Axis Bank Ltd.",
+     "price": 1450.8,
+     "rs3": 6.6,
+     "momentum": 90.0,
+     "bias": "UPSIDE"
+    },
+    {
+     "symbol": "BANKINDIA",
+     "name": "Bank of India",
+     "price": 165.99,
+     "rs3": 7.9,
+     "momentum": 90.0,
+     "bias": "UPSIDE"
+    }
+   ]
+  },
+  {
+   "name": "Capital Markets",
+   "n": 8,
+   "score": 46.9,
+   "group": "MID",
+   "tech_rs3": -6.0,
+   "factors": [
+    {
+     "key": "tech",
+     "label": "Technical setup",
+     "weight": 35,
+     "pct": 81,
+     "dir": "UP",
+     "text": "Median 3M return -6.0% vs Nifty; 75% of stocks above 200-day average",
+     "src": "Yahoo Finance prices"
+    },
+    {
+     "key": "earn",
+     "label": "Earnings growth",
+     "weight": 25,
+     "pct": 48,
+     "dir": "NEUTRAL",
+     "text": "Median earnings growth +20% and revenue growth +19% across 8 stocks",
+     "src": "Yahoo Finance fundamentals"
+    },
+    {
+     "key": "qual",
+     "label": "Business quality",
+     "weight": 10,
+     "pct": 37,
+     "dir": "DOWN",
+     "text": "Median ROE 19% and debt/equity 0.40",
+     "src": "Yahoo Finance fundamentals"
+    },
+    {
+     "key": "policy",
+     "label": "Government / RBI policy",
+     "weight": 15,
+     "pct": 3,
+     "dir": "DOWN",
+     "text": "No matching official policy headlines this period",
+     "src": "RBI and PIB releases"
+    },
+    {
+     "key": "macro",
+     "label": "Cyclical macro (crude, INR)",
+     "weight": 15,
+     "pct": 16,
+     "dir": "DOWN",
+     "text": "Brent -21.6% and USD-INR -4.0% over 3 months; sector is not sensitive to these",
+     "src": "Yahoo Finance (Brent, USD-INR)"
+    }
+   ],
+   "headlines": [],
+   "drivers": [],
+   "stocks": [
+    {
+     "symbol": "GROWW",
+     "name": "Billionbrains Garage Ventures Ltd.",
+     "price": 237.76,
+     "rs3": 11.6,
      "momentum": 97.5,
+     "bias": "UPSIDE"
+    },
+    {
+     "symbol": "ANGELONE",
+     "name": "Angel One Ltd.",
+     "price": 394.9,
+     "rs3": 20.3,
+     "momentum": 90.0,
+     "bias": "UPSIDE"
+    },
+    {
+     "symbol": "MOTILALOFS",
+     "name": "Motilal Oswal Financial Services Ltd.",
+     "price": 1271.2,
+     "rs3": 15.4,
+     "momentum": 82.5,
      "bias": "UPSIDE"
     }
    ]
@@ -929,17 +1111,17 @@
   {
    "name": "Oil & Gas Refining & Marketing",
    "n": 9,
-   "score": 48.8,
+   "score": 46.5,
    "group": "MID",
-   "tech_rs3": -8.8,
+   "tech_rs3": -8.4,
    "factors": [
     {
      "key": "tech",
      "label": "Technical setup",
      "weight": 35,
-     "pct": 65,
-     "dir": "UP",
-     "text": "Median 3M return -8.8% vs Nifty; 56% of stocks above 200-day average",
+     "pct": 58,
+     "dir": "NEUTRAL",
+     "text": "Median 3M return -8.4% vs Nifty; 56% of stocks above 200-day average",
      "src": "Yahoo Finance prices"
     },
     {
@@ -975,7 +1157,7 @@
      "weight": 15,
      "pct": 0,
      "dir": "DOWN",
-     "text": "Brent -22.2% and USD-INR -4.3% over 3 months; sector is helped by rising crude",
+     "text": "Brent -21.6% and USD-INR -4.0% over 3 months; sector is helped by rising crude",
      "src": "Yahoo Finance (Brent, USD-INR)"
     }
    ],
@@ -1019,207 +1201,25 @@
     {
      "symbol": "PETRONET",
      "name": "Petronet LNG Ltd.",
-     "price": 330.9,
-     "rs3": 6.9,
+     "price": 330.7,
+     "rs3": 7.9,
      "momentum": 82.5,
      "bias": "UPSIDE"
     },
     {
      "symbol": "AEGISLOG",
      "name": "Aegis Logistics Ltd.",
-     "price": 1379.8,
-     "rs3": -4.8,
+     "price": 1376.8,
+     "rs3": -4.5,
      "momentum": 77.5,
      "bias": "UPSIDE"
     },
     {
      "symbol": "HINDPETRO",
      "name": "Hindustan Petroleum Corporation Ltd.",
-     "price": 394.45,
-     "rs3": 1.5,
-     "momentum": 70.0,
-     "bias": "UPSIDE"
-    }
-   ]
-  },
-  {
-   "name": "Household & Personal Products",
-   "n": 9,
-   "score": 47.7,
-   "group": "MID",
-   "tech_rs3": 0.1,
-   "factors": [
-    {
-     "key": "tech",
-     "label": "Technical setup",
-     "weight": 35,
-     "pct": 84,
-     "dir": "UP",
-     "text": "Median 3M return +0.1% vs Nifty; 56% of stocks above 200-day average",
-     "src": "Yahoo Finance prices"
-    },
-    {
-     "key": "earn",
-     "label": "Earnings growth",
-     "weight": 25,
-     "pct": 26,
-     "dir": "DOWN",
-     "text": "Median earnings growth +11% and revenue growth +12% across 9 stocks",
-     "src": "Yahoo Finance fundamentals"
-    },
-    {
-     "key": "qual",
-     "label": "Business quality",
-     "weight": 10,
-     "pct": 90,
-     "dir": "UP",
-     "text": "Median ROE 26% and debt/equity 0.09",
-     "src": "Yahoo Finance fundamentals"
-    },
-    {
-     "key": "policy",
-     "label": "Government / RBI policy",
-     "weight": 15,
-     "pct": 3,
-     "dir": "DOWN",
-     "text": "No matching official policy headlines this period",
-     "src": "RBI and PIB releases"
-    },
-    {
-     "key": "macro",
-     "label": "Cyclical macro (crude, INR)",
-     "weight": 15,
-     "pct": 16,
-     "dir": "DOWN",
-     "text": "Brent -22.2% and USD-INR -4.3% over 3 months; sector is not sensitive to these",
-     "src": "Yahoo Finance (Brent, USD-INR)"
-    }
-   ],
-   "headlines": [],
-   "drivers": [
-    {
-     "match": [
-      "packaged",
-      "household",
-      "beverage",
-      "tobacco",
-      "food"
-     ],
-     "title": "Rural demand and input costs",
-     "good_when": "Rural demand recovers and input costs such as edible oil and packaging fall.",
-     "bad_when": "Monsoon is weak, or input cost inflation cuts volume and margins.",
-     "current_view": "",
-     "source": "Analyst framework: structural driver. Add an official source (RBI, NSE, company filing, government release) before relying on it.",
-     "url": "",
-     "date": "",
-     "added_by": "app"
-    }
-   ],
-   "stocks": [
-    {
-     "symbol": "MARICO",
-     "name": "Marico Ltd.",
-     "price": 955.0,
-     "rs3": 8.6,
-     "momentum": 90.0,
-     "bias": "UPSIDE"
-    },
-    {
-     "symbol": "CUPID",
-     "name": "Cupid Ltd.",
-     "price": 442.25,
-     "rs3": 49.1,
-     "momentum": 85.0,
-     "bias": "UPSIDE"
-    },
-    {
-     "symbol": "HINDUNILVR",
-     "name": "Hindustan Unilever Ltd.",
-     "price": 2180.0,
+     "price": 397.0,
      "rs3": 3.0,
-     "momentum": 77.5,
-     "bias": "UPSIDE"
-    }
-   ]
-  },
-  {
-   "name": "Capital Markets",
-   "n": 8,
-   "score": 46.9,
-   "group": "MID",
-   "tech_rs3": -6.5,
-   "factors": [
-    {
-     "key": "tech",
-     "label": "Technical setup",
-     "weight": 35,
-     "pct": 81,
-     "dir": "UP",
-     "text": "Median 3M return -6.5% vs Nifty; 75% of stocks above 200-day average",
-     "src": "Yahoo Finance prices"
-    },
-    {
-     "key": "earn",
-     "label": "Earnings growth",
-     "weight": 25,
-     "pct": 48,
-     "dir": "NEUTRAL",
-     "text": "Median earnings growth +20% and revenue growth +19% across 8 stocks",
-     "src": "Yahoo Finance fundamentals"
-    },
-    {
-     "key": "qual",
-     "label": "Business quality",
-     "weight": 10,
-     "pct": 37,
-     "dir": "DOWN",
-     "text": "Median ROE 19% and debt/equity 0.40",
-     "src": "Yahoo Finance fundamentals"
-    },
-    {
-     "key": "policy",
-     "label": "Government / RBI policy",
-     "weight": 15,
-     "pct": 3,
-     "dir": "DOWN",
-     "text": "No matching official policy headlines this period",
-     "src": "RBI and PIB releases"
-    },
-    {
-     "key": "macro",
-     "label": "Cyclical macro (crude, INR)",
-     "weight": 15,
-     "pct": 16,
-     "dir": "DOWN",
-     "text": "Brent -22.2% and USD-INR -4.3% over 3 months; sector is not sensitive to these",
-     "src": "Yahoo Finance (Brent, USD-INR)"
-    }
-   ],
-   "headlines": [],
-   "drivers": [],
-   "stocks": [
-    {
-     "symbol": "ANGELONE",
-     "name": "Angel One Ltd.",
-     "price": 402.0,
-     "rs3": 25.5,
-     "momentum": 85.0,
-     "bias": "UPSIDE"
-    },
-    {
-     "symbol": "GROWW",
-     "name": "Billionbrains Garage Ventures Ltd.",
-     "price": 234.18,
-     "rs3": 9.3,
-     "momentum": 82.5,
-     "bias": "UPSIDE"
-    },
-    {
-     "symbol": "MOTILALOFS",
-     "name": "Motilal Oswal Financial Services Ltd.",
-     "price": 1304.8,
-     "rs3": 18.2,
-     "momentum": 80.0,
+     "momentum": 70.0,
      "bias": "UPSIDE"
     }
    ]
@@ -1229,7 +1229,7 @@
    "n": 24,
    "score": 45.5,
    "group": "MID",
-   "tech_rs3": 0.0,
+   "tech_rs3": 1.6,
    "factors": [
     {
      "key": "tech",
@@ -1237,7 +1237,7 @@
      "weight": 35,
      "pct": 97,
      "dir": "UP",
-     "text": "Median 3M return +0.0% vs Nifty; 83% of stocks above 200-day average",
+     "text": "Median 3M return +1.6% vs Nifty; 83% of stocks above 200-day average",
      "src": "Yahoo Finance prices"
     },
     {
@@ -1273,7 +1273,7 @@
      "weight": 15,
      "pct": 3,
      "dir": "DOWN",
-     "text": "Brent -22.2% and USD-INR -4.3% over 3 months; sector is helped by a weaker rupee (exporter)",
+     "text": "Brent -21.6% and USD-INR -4.0% over 3 months; sector is helped by a weaker rupee (exporter)",
      "src": "Yahoo Finance (Brent, USD-INR)"
     }
    ],
@@ -1313,26 +1313,26 @@
    ],
    "stocks": [
     {
+     "symbol": "DIVISLAB",
+     "name": "Divi's Laboratories Ltd.",
+     "price": 12861.0,
+     "rs3": 28.2,
+     "momentum": 92.5,
+     "bias": "UPSIDE"
+    },
+    {
+     "symbol": "MANKIND",
+     "name": "Mankind Pharma Ltd.",
+     "price": 2812.5,
+     "rs3": 13.5,
+     "momentum": 87.5,
+     "bias": "UPSIDE"
+    },
+    {
      "symbol": "COHANCE",
      "name": "Cohance Lifesciences Ltd.",
-     "price": 545.75,
-     "rs3": 12.2,
-     "momentum": 85.0,
-     "bias": "UPSIDE"
-    },
-    {
-     "symbol": "GLENMARK",
-     "name": "Glenmark Pharmaceuticals Ltd.",
-     "price": 3083.1,
-     "rs3": 17.3,
-     "momentum": 85.0,
-     "bias": "UPSIDE"
-    },
-    {
-     "symbol": "LAURUSLABS",
-     "name": "Laurus Labs Ltd.",
-     "price": 2826.5,
-     "rs3": 35.1,
+     "price": 544.25,
+     "rs3": 13.8,
      "momentum": 85.0,
      "bias": "UPSIDE"
     }
@@ -1341,17 +1341,17 @@
   {
    "name": "Building Products & Equipment",
    "n": 5,
-   "score": 44.0,
+   "score": 42.8,
    "group": "MID",
-   "tech_rs3": -19.7,
+   "tech_rs3": -19.9,
    "factors": [
     {
      "key": "tech",
      "label": "Technical setup",
      "weight": 35,
-     "pct": 35,
+     "pct": 32,
      "dir": "DOWN",
-     "text": "Median 3M return -19.7% vs Nifty; 40% of stocks above 200-day average",
+     "text": "Median 3M return -19.9% vs Nifty; 40% of stocks above 200-day average",
      "src": "Yahoo Finance prices"
     },
     {
@@ -1387,7 +1387,7 @@
      "weight": 15,
      "pct": 16,
      "dir": "DOWN",
-     "text": "Brent -22.2% and USD-INR -4.3% over 3 months; sector is not sensitive to these",
+     "text": "Brent -21.6% and USD-INR -4.0% over 3 months; sector is not sensitive to these",
      "src": "Yahoo Finance (Brent, USD-INR)"
     }
    ],
@@ -1397,24 +1397,24 @@
     {
      "symbol": "CPPLUS",
      "name": "Aditya Infotech Ltd.",
-     "price": 4428.0,
-     "rs3": 5.3,
+     "price": 4401.5,
+     "rs3": 5.1,
      "momentum": 90.0,
      "bias": "UPSIDE"
     },
     {
      "symbol": "BLUESTARCO",
      "name": "Blue Star Ltd.",
-     "price": 1738.0,
+     "price": 1730.8,
      "rs3": 4.5,
-     "momentum": 75.0,
+     "momentum": 72.5,
      "bias": "UPSIDE"
     },
     {
      "symbol": "ASTRAL",
      "name": "Astral Ltd.",
-     "price": 1227.0,
-     "rs3": -26.1,
+     "price": 1227.8,
+     "rs3": -25.6,
      "momentum": 17.5,
      "bias": "DOWNSIDE"
     }
@@ -1423,17 +1423,17 @@
   {
    "name": "Electrical Equipment & Parts",
    "n": 17,
-   "score": 39.2,
+   "score": 40.3,
    "group": "MID",
-   "tech_rs3": -20.9,
+   "tech_rs3": -18.8,
    "factors": [
     {
      "key": "tech",
      "label": "Technical setup",
      "weight": 35,
-     "pct": 26,
+     "pct": 29,
      "dir": "DOWN",
-     "text": "Median 3M return -20.9% vs Nifty; 29% of stocks above 200-day average",
+     "text": "Median 3M return -18.8% vs Nifty; 35% of stocks above 200-day average",
      "src": "Yahoo Finance prices"
     },
     {
@@ -1469,7 +1469,7 @@
      "weight": 15,
      "pct": 16,
      "dir": "DOWN",
-     "text": "Brent -22.2% and USD-INR -4.3% over 3 months; sector is not sensitive to these",
+     "text": "Brent -21.6% and USD-INR -4.0% over 3 months; sector is not sensitive to these",
      "src": "Yahoo Finance (Brent, USD-INR)"
     }
    ],
@@ -1528,43 +1528,43 @@
     {
      "symbol": "ENRIN",
      "name": "Siemens Energy India Ltd.",
-     "price": 3410.0,
-     "rs3": -3.1,
+     "price": 3420.0,
+     "rs3": -2.2,
      "momentum": 77.5,
      "bias": "UPSIDE"
     },
     {
      "symbol": "HEGAM",
      "name": "HEG Advanced Materials Ltd.",
-     "price": 336.6,
-     "rs3": 24.5,
+     "price": 343.25,
+     "rs3": 27.7,
      "momentum": 70.0,
      "bias": "UPSIDE"
     },
     {
      "symbol": "ABB",
      "name": "ABB India Ltd.",
-     "price": 7434.0,
-     "rs3": -8.9,
-     "momentum": 57.5,
-     "bias": "UPSIDE"
+     "price": 7427.5,
+     "rs3": -8.5,
+     "momentum": 55.0,
+     "bias": "NEUTRAL"
     }
    ]
   },
   {
    "name": "Real Estate - Development",
    "n": 8,
-   "score": 38.8,
+   "score": 37.7,
    "group": "MID",
-   "tech_rs3": -6.7,
+   "tech_rs3": -5.8,
    "factors": [
     {
      "key": "tech",
      "label": "Technical setup",
      "weight": 35,
-     "pct": 87,
+     "pct": 84,
      "dir": "UP",
-     "text": "Median 3M return -6.7% vs Nifty; 75% of stocks above 200-day average",
+     "text": "Median 3M return -5.8% vs Nifty; 75% of stocks above 200-day average",
      "src": "Yahoo Finance prices"
     },
     {
@@ -1600,7 +1600,7 @@
      "weight": 15,
      "pct": 16,
      "dir": "DOWN",
-     "text": "Brent -22.2% and USD-INR -4.3% over 3 months; sector is not sensitive to these",
+     "text": "Brent -21.6% and USD-INR -4.0% over 3 months; sector is not sensitive to these",
      "src": "Yahoo Finance (Brent, USD-INR)"
     }
    ],
@@ -1625,334 +1625,25 @@
     {
      "symbol": "DLF",
      "name": "DLF Ltd.",
-     "price": 810.25,
-     "rs3": 13.2,
-     "momentum": 97.5,
+     "price": 801.85,
+     "rs3": 14.6,
+     "momentum": 87.5,
      "bias": "UPSIDE"
     },
     {
      "symbol": "SIGNATURE",
      "name": "Signatureglobal (India) Ltd.",
-     "price": 836.75,
-     "rs3": -2.0,
+     "price": 836.0,
+     "rs3": -1.6,
      "momentum": 72.5,
      "bias": "UPSIDE"
     },
     {
      "symbol": "LODHA",
      "name": "Lodha Developers Ltd.",
-     "price": 1248.0,
-     "rs3": -3.0,
+     "price": 1246.5,
+     "rs3": 1.8,
      "momentum": 70.0,
-     "bias": "UPSIDE"
-    }
-   ]
-  },
-  {
-   "name": "Software - Application",
-   "n": 5,
-   "score": 38.6,
-   "group": "MID",
-   "tech_rs3": -0.9,
-   "factors": [
-    {
-     "key": "tech",
-     "label": "Technical setup",
-     "weight": 35,
-     "pct": 71,
-     "dir": "UP",
-     "text": "Median 3M return -0.9% vs Nifty; 40% of stocks above 200-day average",
-     "src": "Yahoo Finance prices"
-    },
-    {
-     "key": "earn",
-     "label": "Earnings growth",
-     "weight": 25,
-     "pct": 19,
-     "dir": "DOWN",
-     "text": "Median earnings growth +5% and revenue growth +15% across 5 stocks",
-     "src": "Yahoo Finance fundamentals"
-    },
-    {
-     "key": "qual",
-     "label": "Business quality",
-     "weight": 10,
-     "pct": 80,
-     "dir": "UP",
-     "text": "Median ROE 15% and debt/equity 0.05",
-     "src": "Yahoo Finance fundamentals"
-    },
-    {
-     "key": "policy",
-     "label": "Government / RBI policy",
-     "weight": 15,
-     "pct": 3,
-     "dir": "DOWN",
-     "text": "No matching official policy headlines this period",
-     "src": "RBI and PIB releases"
-    },
-    {
-     "key": "macro",
-     "label": "Cyclical macro (crude, INR)",
-     "weight": 15,
-     "pct": 3,
-     "dir": "DOWN",
-     "text": "Brent -22.2% and USD-INR -4.3% over 3 months; sector is helped by a weaker rupee (exporter)",
-     "src": "Yahoo Finance (Brent, USD-INR)"
-    }
-   ],
-   "headlines": [],
-   "drivers": [
-    {
-     "match": [
-      "software",
-      "information technology",
-      "it services"
-     ],
-     "title": "Global tech spending and deal wins",
-     "good_when": "US and European clients raise IT budgets, and large deal wins lift revenue visibility.",
-     "bad_when": "Clients cut discretionary spending, deal sizes shrink, or automation reduces billable work.",
-     "current_view": "",
-     "source": "Analyst framework: structural driver. Add an official source (RBI, NSE, company filing, government release) before relying on it.",
-     "url": "",
-     "date": "",
-     "added_by": "app"
-    },
-    {
-     "match": [
-      "software",
-      "information technology",
-      "it services"
-     ],
-     "title": "Rupee and dollar earnings",
-     "good_when": "A weaker rupee raises rupee value of dollar revenue, which lifts margins.",
-     "bad_when": "A sharply stronger rupee cuts rupee revenue for exporters.",
-     "current_view": "",
-     "source": "Analyst framework: structural driver. Add an official source (RBI, NSE, company filing, government release) before relying on it.",
-     "url": "",
-     "date": "",
-     "added_by": "app"
-    }
-   ],
-   "stocks": [
-    {
-     "symbol": "URBANCO",
-     "name": "Urban Company Ltd.",
-     "price": 193.82,
-     "rs3": 7.5,
-     "momentum": 85.0,
-     "bias": "UPSIDE"
-    },
-    {
-     "symbol": "KFINTECH",
-     "name": "Kfin Technologies Ltd.",
-     "price": 984.1,
-     "rs3": -0.9,
-     "momentum": 65.0,
-     "bias": "UPSIDE"
-    },
-    {
-     "symbol": "TATAELXSI",
-     "name": "Tata Elxsi Ltd.",
-     "price": 3779.8,
-     "rs3": 0.6,
-     "momentum": 37.5,
-     "bias": "DOWNSIDE"
-    }
-   ]
-  },
-  {
-   "name": "Utilities - Renewable",
-   "n": 6,
-   "score": 36.5,
-   "group": "MID",
-   "tech_rs3": -18.6,
-   "factors": [
-    {
-     "key": "tech",
-     "label": "Technical setup",
-     "weight": 35,
-     "pct": 23,
-     "dir": "DOWN",
-     "text": "Median 3M return -18.6% vs Nifty; 20% of stocks above 200-day average",
-     "src": "Yahoo Finance prices"
-    },
-    {
-     "key": "earn",
-     "label": "Earnings growth",
-     "weight": 25,
-     "pct": 100,
-     "dir": "UP",
-     "text": "Median earnings growth +80% and revenue growth +47% across 6 stocks",
-     "src": "Yahoo Finance fundamentals"
-    },
-    {
-     "key": "qual",
-     "label": "Business quality",
-     "weight": 10,
-     "pct": 7,
-     "dir": "DOWN",
-     "text": "Median ROE 7% and debt/equity 2.61",
-     "src": "Yahoo Finance fundamentals"
-    },
-    {
-     "key": "policy",
-     "label": "Government / RBI policy",
-     "weight": 15,
-     "pct": 3,
-     "dir": "DOWN",
-     "text": "No matching official policy headlines this period",
-     "src": "RBI and PIB releases"
-    },
-    {
-     "key": "macro",
-     "label": "Cyclical macro (crude, INR)",
-     "weight": 15,
-     "pct": 16,
-     "dir": "DOWN",
-     "text": "Brent -22.2% and USD-INR -4.3% over 3 months; sector is not sensitive to these",
-     "src": "Yahoo Finance (Brent, USD-INR)"
-    }
-   ],
-   "headlines": [],
-   "drivers": [
-    {
-     "match": [
-      "utilit",
-      "power",
-      "electric"
-     ],
-     "title": "Power demand and tariffs",
-     "good_when": "Power demand grows and tariffs are revised on time, so cash flows are predictable.",
-     "bad_when": "Distribution companies delay payments, or tariff revisions lag costs.",
-     "current_view": "",
-     "source": "Analyst framework: structural driver. Add an official source (RBI, NSE, company filing, government release) before relying on it.",
-     "url": "",
-     "date": "",
-     "added_by": "app"
-    },
-    {
-     "match": [
-      "utilit",
-      "power",
-      "renewable",
-      "electric"
-     ],
-     "title": "Renewable capacity and transmission",
-     "good_when": "Projects are commissioned on time and transmission lines connect them.",
-     "bad_when": "Transmission delays curtail output, or projects slip and cost more.",
-     "current_view": "",
-     "source": "Analyst framework: structural driver. Add an official source (RBI, NSE, company filing, government release) before relying on it.",
-     "url": "",
-     "date": "",
-     "added_by": "app"
-    }
-   ],
-   "stocks": [
-    {
-     "symbol": "SJVN",
-     "name": "SJVN Ltd.",
-     "price": 55.2,
-     "rs3": -28.2,
-     "momentum": 42.5,
-     "bias": "DOWNSIDE"
-    },
-    {
-     "symbol": "NHPC",
-     "name": "NHPC Ltd.",
-     "price": 76.21,
-     "rs3": -10.5,
-     "momentum": 37.5,
-     "bias": "DOWNSIDE"
-    },
-    {
-     "symbol": "ACMESOLAR",
-     "name": "ACME Solar Holdings Ltd.",
-     "price": 406.45,
-     "rs3": -8.0,
-     "momentum": 30.0,
-     "bias": "DOWNSIDE"
-    }
-   ]
-  },
-  {
-   "name": "Conglomerates",
-   "n": 9,
-   "score": 36.3,
-   "group": "MID",
-   "tech_rs3": -15.0,
-   "factors": [
-    {
-     "key": "tech",
-     "label": "Technical setup",
-     "weight": 35,
-     "pct": 45,
-     "dir": "NEUTRAL",
-     "text": "Median 3M return -15.0% vs Nifty; 44% of stocks above 200-day average",
-     "src": "Yahoo Finance prices"
-    },
-    {
-     "key": "earn",
-     "label": "Earnings growth",
-     "weight": 25,
-     "pct": 52,
-     "dir": "NEUTRAL",
-     "text": "Median earnings growth +16% and revenue growth +26% across 9 stocks",
-     "src": "Yahoo Finance fundamentals"
-    },
-    {
-     "key": "qual",
-     "label": "Business quality",
-     "weight": 10,
-     "pct": 47,
-     "dir": "NEUTRAL",
-     "text": "Median ROE 10% and debt/equity 0.26",
-     "src": "Yahoo Finance fundamentals"
-    },
-    {
-     "key": "policy",
-     "label": "Government / RBI policy",
-     "weight": 15,
-     "pct": 3,
-     "dir": "DOWN",
-     "text": "No matching official policy headlines this period",
-     "src": "RBI and PIB releases"
-    },
-    {
-     "key": "macro",
-     "label": "Cyclical macro (crude, INR)",
-     "weight": 15,
-     "pct": 16,
-     "dir": "DOWN",
-     "text": "Brent -22.2% and USD-INR -4.3% over 3 months; sector is not sensitive to these",
-     "src": "Yahoo Finance (Brent, USD-INR)"
-    }
-   ],
-   "headlines": [],
-   "drivers": [],
-   "stocks": [
-    {
-     "symbol": "CYIENT",
-     "name": "Cyient Ltd.",
-     "price": 1410.4,
-     "rs3": 22.1,
-     "momentum": 90.0,
-     "bias": "UPSIDE"
-    },
-    {
-     "symbol": "BEML",
-     "name": "BEML Ltd.",
-     "price": 2370.8,
-     "rs3": 7.2,
-     "momentum": 85.0,
-     "bias": "UPSIDE"
-    },
-    {
-     "symbol": "SRF",
-     "name": "SRF Ltd.",
-     "price": 2670.3,
-     "rs3": -4.3,
-     "momentum": 85.0,
      "bias": "UPSIDE"
     }
    ]
@@ -1960,17 +1651,17 @@
   {
    "name": "Other Industrial Metals & Mining",
    "n": 5,
-   "score": 34.2,
+   "score": 37.6,
    "group": "MID",
-   "tech_rs3": -19.9,
+   "tech_rs3": -16.4,
    "factors": [
     {
      "key": "tech",
      "label": "Technical setup",
      "weight": 35,
-     "pct": 3,
+     "pct": 13,
      "dir": "DOWN",
-     "text": "Median 3M return -19.9% vs Nifty; 0% of stocks above 200-day average",
+     "text": "Median 3M return -16.4% vs Nifty; 0% of stocks above 200-day average",
      "src": "Yahoo Finance prices"
     },
     {
@@ -2006,7 +1697,7 @@
      "weight": 15,
      "pct": 16,
      "dir": "DOWN",
-     "text": "Brent -22.2% and USD-INR -4.3% over 3 months; sector is not sensitive to these",
+     "text": "Brent -21.6% and USD-INR -4.0% over 3 months; sector is not sensitive to these",
      "src": "Yahoo Finance (Brent, USD-INR)"
     }
    ],
@@ -2052,43 +1743,238 @@
     {
      "symbol": "CMPDI",
      "name": "Central Mine Planning & Design Institute Ltd.",
-     "price": 208.23,
-     "rs3": -14.6,
-     "momentum": 57.5,
-     "bias": "UPSIDE"
+     "price": 207.38,
+     "rs3": -12.9,
+     "momentum": 50.0,
+     "bias": "NEUTRAL"
     },
     {
      "symbol": "JAINREC",
      "name": "Jain Resource Recycling Ltd.",
-     "price": 289.45,
-     "rs3": -11.0,
+     "price": 288.15,
+     "rs3": -8.6,
      "momentum": 37.5,
      "bias": "DOWNSIDE"
     },
     {
      "symbol": "VOGL",
      "name": "Vedanta Oil and Gas Ltd.",
-     "price": 29.15,
-     "rs3": -30.2,
+     "price": 29.26,
+     "rs3": -30.1,
      "momentum": 20.0,
      "bias": "DOWNSIDE"
     }
    ]
   },
   {
-   "name": "Aerospace & Defense",
-   "n": 8,
-   "score": 33.5,
+   "name": "Software - Application",
+   "n": 5,
+   "score": 37.5,
    "group": "MID",
-   "tech_rs3": -13.9,
+   "tech_rs3": -0.8,
    "factors": [
     {
      "key": "tech",
      "label": "Technical setup",
      "weight": 35,
+     "pct": 68,
+     "dir": "UP",
+     "text": "Median 3M return -0.8% vs Nifty; 40% of stocks above 200-day average",
+     "src": "Yahoo Finance prices"
+    },
+    {
+     "key": "earn",
+     "label": "Earnings growth",
+     "weight": 25,
+     "pct": 19,
+     "dir": "DOWN",
+     "text": "Median earnings growth +5% and revenue growth +15% across 5 stocks",
+     "src": "Yahoo Finance fundamentals"
+    },
+    {
+     "key": "qual",
+     "label": "Business quality",
+     "weight": 10,
+     "pct": 80,
+     "dir": "UP",
+     "text": "Median ROE 15% and debt/equity 0.05",
+     "src": "Yahoo Finance fundamentals"
+    },
+    {
+     "key": "policy",
+     "label": "Government / RBI policy",
+     "weight": 15,
+     "pct": 3,
+     "dir": "DOWN",
+     "text": "No matching official policy headlines this period",
+     "src": "RBI and PIB releases"
+    },
+    {
+     "key": "macro",
+     "label": "Cyclical macro (crude, INR)",
+     "weight": 15,
+     "pct": 3,
+     "dir": "DOWN",
+     "text": "Brent -21.6% and USD-INR -4.0% over 3 months; sector is helped by a weaker rupee (exporter)",
+     "src": "Yahoo Finance (Brent, USD-INR)"
+    }
+   ],
+   "headlines": [],
+   "drivers": [
+    {
+     "match": [
+      "software",
+      "information technology",
+      "it services"
+     ],
+     "title": "Global tech spending and deal wins",
+     "good_when": "US and European clients raise IT budgets, and large deal wins lift revenue visibility.",
+     "bad_when": "Clients cut discretionary spending, deal sizes shrink, or automation reduces billable work.",
+     "current_view": "",
+     "source": "Analyst framework: structural driver. Add an official source (RBI, NSE, company filing, government release) before relying on it.",
+     "url": "",
+     "date": "",
+     "added_by": "app"
+    },
+    {
+     "match": [
+      "software",
+      "information technology",
+      "it services"
+     ],
+     "title": "Rupee and dollar earnings",
+     "good_when": "A weaker rupee raises rupee value of dollar revenue, which lifts margins.",
+     "bad_when": "A sharply stronger rupee cuts rupee revenue for exporters.",
+     "current_view": "",
+     "source": "Analyst framework: structural driver. Add an official source (RBI, NSE, company filing, government release) before relying on it.",
+     "url": "",
+     "date": "",
+     "added_by": "app"
+    }
+   ],
+   "stocks": [
+    {
+     "symbol": "URBANCO",
+     "name": "Urban Company Ltd.",
+     "price": 195.25,
+     "rs3": 7.2,
+     "momentum": 90.0,
+     "bias": "UPSIDE"
+    },
+    {
+     "symbol": "KFINTECH",
+     "name": "Kfin Technologies Ltd.",
+     "price": 980.85,
+     "rs3": -0.7,
+     "momentum": 70.0,
+     "bias": "UPSIDE"
+    },
+    {
+     "symbol": "KPITTECH",
+     "name": "KPIT Technologies Ltd.",
+     "price": 539.4,
+     "rs3": -12.4,
+     "momentum": 32.5,
+     "bias": "DOWNSIDE"
+    }
+   ]
+  },
+  {
+   "name": "Conglomerates",
+   "n": 9,
+   "score": 37.4,
+   "group": "MID",
+   "tech_rs3": -15.1,
+   "factors": [
+    {
+     "key": "tech",
+     "label": "Technical setup",
+     "weight": 35,
+     "pct": 48,
+     "dir": "NEUTRAL",
+     "text": "Median 3M return -15.1% vs Nifty; 44% of stocks above 200-day average",
+     "src": "Yahoo Finance prices"
+    },
+    {
+     "key": "earn",
+     "label": "Earnings growth",
+     "weight": 25,
      "pct": 52,
      "dir": "NEUTRAL",
-     "text": "Median 3M return -13.9% vs Nifty; 50% of stocks above 200-day average",
+     "text": "Median earnings growth +16% and revenue growth +26% across 9 stocks",
+     "src": "Yahoo Finance fundamentals"
+    },
+    {
+     "key": "qual",
+     "label": "Business quality",
+     "weight": 10,
+     "pct": 47,
+     "dir": "NEUTRAL",
+     "text": "Median ROE 10% and debt/equity 0.26",
+     "src": "Yahoo Finance fundamentals"
+    },
+    {
+     "key": "policy",
+     "label": "Government / RBI policy",
+     "weight": 15,
+     "pct": 3,
+     "dir": "DOWN",
+     "text": "No matching official policy headlines this period",
+     "src": "RBI and PIB releases"
+    },
+    {
+     "key": "macro",
+     "label": "Cyclical macro (crude, INR)",
+     "weight": 15,
+     "pct": 16,
+     "dir": "DOWN",
+     "text": "Brent -21.6% and USD-INR -4.0% over 3 months; sector is not sensitive to these",
+     "src": "Yahoo Finance (Brent, USD-INR)"
+    }
+   ],
+   "headlines": [],
+   "drivers": [],
+   "stocks": [
+    {
+     "symbol": "CYIENT",
+     "name": "Cyient Ltd.",
+     "price": 1426.0,
+     "rs3": 26.2,
+     "momentum": 90.0,
+     "bias": "UPSIDE"
+    },
+    {
+     "symbol": "BEML",
+     "name": "BEML Ltd.",
+     "price": 2363.9,
+     "rs3": 7.7,
+     "momentum": 85.0,
+     "bias": "UPSIDE"
+    },
+    {
+     "symbol": "SRF",
+     "name": "SRF Ltd.",
+     "price": 2648.9,
+     "rs3": -3.1,
+     "momentum": 77.5,
+     "bias": "UPSIDE"
+    }
+   ]
+  },
+  {
+   "name": "Aerospace & Defense",
+   "n": 8,
+   "score": 36.9,
+   "group": "MID",
+   "tech_rs3": -9.9,
+   "factors": [
+    {
+     "key": "tech",
+     "label": "Technical setup",
+     "weight": 35,
+     "pct": 61,
+     "dir": "UP",
+     "text": "Median 3M return -9.9% vs Nifty; 50% of stocks above 200-day average",
      "src": "Yahoo Finance prices"
     },
     {
@@ -2124,7 +2010,7 @@
      "weight": 15,
      "pct": 16,
      "dir": "DOWN",
-     "text": "Brent -22.2% and USD-INR -4.3% over 3 months; sector is not sensitive to these",
+     "text": "Brent -21.6% and USD-INR -4.0% over 3 months; sector is not sensitive to these",
      "src": "Yahoo Finance (Brent, USD-INR)"
     }
    ],
@@ -2150,26 +2036,140 @@
     {
      "symbol": "BEL",
      "name": "Bharat Electronics Ltd.",
-     "price": 426.9,
-     "rs3": -4.9,
+     "price": 427.45,
+     "rs3": -4.1,
      "momentum": 77.5,
      "bias": "UPSIDE"
     },
     {
      "symbol": "HAL",
      "name": "Hindustan Aeronautics Ltd.",
-     "price": 5509.5,
-     "rs3": 1.0,
+     "price": 5519.5,
+     "rs3": 2.7,
      "momentum": 72.5,
      "bias": "UPSIDE"
     },
     {
      "symbol": "ZENTEC",
      "name": "Zen Technologies Ltd.",
-     "price": 1851.6,
-     "rs3": -4.5,
+     "price": 1874.2,
+     "rs3": -1.0,
      "momentum": 72.5,
      "bias": "UPSIDE"
+    }
+   ]
+  },
+  {
+   "name": "Utilities - Renewable",
+   "n": 6,
+   "score": 35.3,
+   "group": "MID",
+   "tech_rs3": -18.7,
+   "factors": [
+    {
+     "key": "tech",
+     "label": "Technical setup",
+     "weight": 35,
+     "pct": 19,
+     "dir": "DOWN",
+     "text": "Median 3M return -18.7% vs Nifty; 20% of stocks above 200-day average",
+     "src": "Yahoo Finance prices"
+    },
+    {
+     "key": "earn",
+     "label": "Earnings growth",
+     "weight": 25,
+     "pct": 100,
+     "dir": "UP",
+     "text": "Median earnings growth +80% and revenue growth +47% across 6 stocks",
+     "src": "Yahoo Finance fundamentals"
+    },
+    {
+     "key": "qual",
+     "label": "Business quality",
+     "weight": 10,
+     "pct": 7,
+     "dir": "DOWN",
+     "text": "Median ROE 7% and debt/equity 2.61",
+     "src": "Yahoo Finance fundamentals"
+    },
+    {
+     "key": "policy",
+     "label": "Government / RBI policy",
+     "weight": 15,
+     "pct": 3,
+     "dir": "DOWN",
+     "text": "No matching official policy headlines this period",
+     "src": "RBI and PIB releases"
+    },
+    {
+     "key": "macro",
+     "label": "Cyclical macro (crude, INR)",
+     "weight": 15,
+     "pct": 16,
+     "dir": "DOWN",
+     "text": "Brent -21.6% and USD-INR -4.0% over 3 months; sector is not sensitive to these",
+     "src": "Yahoo Finance (Brent, USD-INR)"
+    }
+   ],
+   "headlines": [],
+   "drivers": [
+    {
+     "match": [
+      "utilit",
+      "power",
+      "electric"
+     ],
+     "title": "Power demand and tariffs",
+     "good_when": "Power demand grows and tariffs are revised on time, so cash flows are predictable.",
+     "bad_when": "Distribution companies delay payments, or tariff revisions lag costs.",
+     "current_view": "",
+     "source": "Analyst framework: structural driver. Add an official source (RBI, NSE, company filing, government release) before relying on it.",
+     "url": "",
+     "date": "",
+     "added_by": "app"
+    },
+    {
+     "match": [
+      "utilit",
+      "power",
+      "renewable",
+      "electric"
+     ],
+     "title": "Renewable capacity and transmission",
+     "good_when": "Projects are commissioned on time and transmission lines connect them.",
+     "bad_when": "Transmission delays curtail output, or projects slip and cost more.",
+     "current_view": "",
+     "source": "Analyst framework: structural driver. Add an official source (RBI, NSE, company filing, government release) before relying on it.",
+     "url": "",
+     "date": "",
+     "added_by": "app"
+    }
+   ],
+   "stocks": [
+    {
+     "symbol": "NHPC",
+     "name": "NHPC Ltd.",
+     "price": 76.96,
+     "rs3": -9.0,
+     "momentum": 50.0,
+     "bias": "NEUTRAL"
+    },
+    {
+     "symbol": "ACMESOLAR",
+     "name": "ACME Solar Holdings Ltd.",
+     "price": 406.2,
+     "rs3": -8.8,
+     "momentum": 37.5,
+     "bias": "DOWNSIDE"
+    },
+    {
+     "symbol": "CLEANMAX",
+     "name": "Clean Max Enviro Energy Solutions Ltd.",
+     "price": 1268.3,
+     "rs3": -19.1,
+     "momentum": 30.0,
+     "bias": "DOWNSIDE"
     }
    ]
   },
@@ -2178,7 +2178,7 @@
    "n": 9,
    "score": 31.8,
    "group": "MID",
-   "tech_rs3": -13.3,
+   "tech_rs3": -12.6,
    "factors": [
     {
      "key": "tech",
@@ -2186,7 +2186,7 @@
      "weight": 35,
      "pct": 42,
      "dir": "NEUTRAL",
-     "text": "Median 3M return -13.3% vs Nifty; 22% of stocks above 200-day average",
+     "text": "Median 3M return -12.6% vs Nifty; 22% of stocks above 200-day average",
      "src": "Yahoo Finance prices"
     },
     {
@@ -2222,7 +2222,7 @@
      "weight": 15,
      "pct": 16,
      "dir": "DOWN",
-     "text": "Brent -22.2% and USD-INR -4.3% over 3 months; sector is not sensitive to these",
+     "text": "Brent -21.6% and USD-INR -4.0% over 3 months; sector is not sensitive to these",
      "src": "Yahoo Finance (Brent, USD-INR)"
     }
    ],
@@ -2250,25 +2250,25 @@
     {
      "symbol": "TATACONSUM",
      "name": "Tata Consumer Products Ltd.",
-     "price": 1144.4,
-     "rs3": 4.2,
-     "momentum": 85.0,
+     "price": 1147.8,
+     "rs3": 5.0,
+     "momentum": 97.5,
      "bias": "UPSIDE"
+    },
+    {
+     "symbol": "BRITANNIA",
+     "name": "Britannia Industries Ltd.",
+     "price": 4905.7,
+     "rs3": -11.9,
+     "momentum": 50.0,
+     "bias": "NEUTRAL"
     },
     {
      "symbol": "LTFOODS",
      "name": "LT Foods Ltd.",
-     "price": 431.55,
-     "rs3": -12.3,
-     "momentum": 55.0,
-     "bias": "NEUTRAL"
-    },
-    {
-     "symbol": "NESTLEIND",
-     "name": "Nestle India Ltd.",
-     "price": 1288.8,
-     "rs3": -17.3,
-     "momentum": 45.0,
+     "price": 431.4,
+     "rs3": -11.1,
+     "momentum": 50.0,
      "bias": "NEUTRAL"
     }
    ]
@@ -2276,17 +2276,17 @@
   {
    "name": "Asset Management",
    "n": 11,
-   "score": 31.1,
+   "score": 30.0,
    "group": "MID",
-   "tech_rs3": -14.4,
+   "tech_rs3": -14.8,
    "factors": [
     {
      "key": "tech",
      "label": "Technical setup",
      "weight": 35,
-     "pct": 48,
+     "pct": 45,
      "dir": "NEUTRAL",
-     "text": "Median 3M return -14.4% vs Nifty; 45% of stocks above 200-day average",
+     "text": "Median 3M return -14.8% vs Nifty; 45% of stocks above 200-day average",
      "src": "Yahoo Finance prices"
     },
     {
@@ -2322,7 +2322,7 @@
      "weight": 15,
      "pct": 16,
      "dir": "DOWN",
-     "text": "Brent -22.2% and USD-INR -4.3% over 3 months; sector is not sensitive to these",
+     "text": "Brent -21.6% and USD-INR -4.0% over 3 months; sector is not sensitive to these",
      "src": "Yahoo Finance (Brent, USD-INR)"
     }
    ],
@@ -2332,125 +2332,25 @@
     {
      "symbol": "360ONE",
      "name": "360 ONE WAM Ltd.",
-     "price": 1268.0,
-     "rs3": 6.3,
-     "momentum": 90.0,
-     "bias": "UPSIDE"
-    },
-    {
-     "symbol": "BAJAJHLDNG",
-     "name": "Bajaj Holdings & Investment Ltd.",
-     "price": 11972.0,
-     "rs3": -0.8,
-     "momentum": 75.0,
+     "price": 1247.7,
+     "rs3": 5.0,
+     "momentum": 85.0,
      "bias": "UPSIDE"
     },
     {
      "symbol": "ANANDRATHI",
      "name": "Anand Rathi Wealth Ltd.",
-     "price": 2414.4,
-     "rs3": -0.5,
+     "price": 2406.2,
+     "rs3": -0.4,
+     "momentum": 77.5,
+     "bias": "UPSIDE"
+    },
+    {
+     "symbol": "BAJAJHLDNG",
+     "name": "Bajaj Holdings & Investment Ltd.",
+     "price": 11707.0,
+     "rs3": -2.7,
      "momentum": 70.0,
-     "bias": "UPSIDE"
-    }
-   ]
-  },
-  {
-   "name": "Specialty Industrial Machinery",
-   "n": 19,
-   "score": 29.4,
-   "group": "MID",
-   "tech_rs3": -20.9,
-   "factors": [
-    {
-     "key": "tech",
-     "label": "Technical setup",
-     "weight": 35,
-     "pct": 39,
-     "dir": "DOWN",
-     "text": "Median 3M return -20.9% vs Nifty; 42% of stocks above 200-day average",
-     "src": "Yahoo Finance prices"
-    },
-    {
-     "key": "earn",
-     "label": "Earnings growth",
-     "weight": 25,
-     "pct": 23,
-     "dir": "DOWN",
-     "text": "Median earnings growth -1% and revenue growth +21% across 19 stocks",
-     "src": "Yahoo Finance fundamentals"
-    },
-    {
-     "key": "qual",
-     "label": "Business quality",
-     "weight": 10,
-     "pct": 73,
-     "dir": "UP",
-     "text": "Median ROE 16% and debt/equity 0.11",
-     "src": "Yahoo Finance fundamentals"
-    },
-    {
-     "key": "policy",
-     "label": "Government / RBI policy",
-     "weight": 15,
-     "pct": 3,
-     "dir": "DOWN",
-     "text": "No matching official policy headlines this period",
-     "src": "RBI and PIB releases"
-    },
-    {
-     "key": "macro",
-     "label": "Cyclical macro (crude, INR)",
-     "weight": 15,
-     "pct": 16,
-     "dir": "DOWN",
-     "text": "Brent -22.2% and USD-INR -4.3% over 3 months; sector is not sensitive to these",
-     "src": "Yahoo Finance (Brent, USD-INR)"
-    }
-   ],
-   "headlines": [],
-   "drivers": [
-    {
-     "match": [
-      "engineering",
-      "construction",
-      "machinery",
-      "electrical equipment",
-      "industrial"
-     ],
-     "title": "Government capex and order books",
-     "good_when": "Infrastructure orders keep flowing and projects are paid on time.",
-     "bad_when": "Order inflows slow, project delays build up, or client payments stretch.",
-     "current_view": "",
-     "source": "Analyst framework: structural driver. Add an official source (RBI, NSE, company filing, government release) before relying on it.",
-     "url": "",
-     "date": "",
-     "added_by": "app"
-    }
-   ],
-   "stocks": [
-    {
-     "symbol": "JYOTICNC",
-     "name": "Jyoti CNC Automation Ltd.",
-     "price": 1163.6,
-     "rs3": 5.6,
-     "momentum": 90.0,
-     "bias": "UPSIDE"
-    },
-    {
-     "symbol": "AZAD",
-     "name": "Azad Engineering Ltd.",
-     "price": 2709.6,
-     "rs3": -12.6,
-     "momentum": 65.0,
-     "bias": "UPSIDE"
-    },
-    {
-     "symbol": "INOXINDIA",
-     "name": "INOX India Ltd.",
-     "price": 2391.3,
-     "rs3": -6.2,
-     "momentum": 65.0,
      "bias": "UPSIDE"
     }
    ]
@@ -2458,17 +2358,17 @@
   {
    "name": "Telecom Services",
    "n": 7,
-   "score": 26.8,
+   "score": 29.1,
    "group": "MID",
-   "tech_rs3": -13.4,
+   "tech_rs3": -12.5,
    "factors": [
     {
      "key": "tech",
      "label": "Technical setup",
      "weight": 35,
-     "pct": 32,
+     "pct": 39,
      "dir": "DOWN",
-     "text": "Median 3M return -13.4% vs Nifty; 29% of stocks above 200-day average",
+     "text": "Median 3M return -12.5% vs Nifty; 29% of stocks above 200-day average",
      "src": "Yahoo Finance prices"
     },
     {
@@ -2504,7 +2404,7 @@
      "weight": 15,
      "pct": 16,
      "dir": "DOWN",
-     "text": "Brent -22.2% and USD-INR -4.3% over 3 months; sector is not sensitive to these",
+     "text": "Brent -21.6% and USD-INR -4.0% over 3 months; sector is not sensitive to these",
      "src": "Yahoo Finance (Brent, USD-INR)"
     }
    ],
@@ -2529,26 +2429,126 @@
     {
      "symbol": "BHARTIARTL",
      "name": "Bharti Airtel Ltd.",
-     "price": 2021.2,
-     "rs3": -0.4,
-     "momentum": 65.0,
-     "bias": "UPSIDE"
-    },
-    {
-     "symbol": "TATACOMM",
-     "name": "Tata Communications Ltd.",
-     "price": 1825.9,
-     "rs3": -6.8,
+     "price": 2018.2,
+     "rs3": 0.4,
      "momentum": 55.0,
      "bias": "NEUTRAL"
     },
     {
-     "symbol": "INDUSTOWER",
-     "name": "Indus Towers Ltd.",
-     "price": 381.15,
+     "symbol": "TATACOMM",
+     "name": "Tata Communications Ltd.",
+     "price": 1797.4,
      "rs3": -7.9,
-     "momentum": 20.0,
+     "momentum": 55.0,
+     "bias": "NEUTRAL"
+    },
+    {
+     "symbol": "BHARTIHEXA",
+     "name": "Bharti Hexacom Ltd.",
+     "price": 1498.0,
+     "rs3": -12.5,
+     "momentum": 17.5,
      "bias": "DOWNSIDE"
+    }
+   ]
+  },
+  {
+   "name": "Specialty Industrial Machinery",
+   "n": 19,
+   "score": 28.3,
+   "group": "MID",
+   "tech_rs3": -20.1,
+   "factors": [
+    {
+     "key": "tech",
+     "label": "Technical setup",
+     "weight": 35,
+     "pct": 35,
+     "dir": "DOWN",
+     "text": "Median 3M return -20.1% vs Nifty; 42% of stocks above 200-day average",
+     "src": "Yahoo Finance prices"
+    },
+    {
+     "key": "earn",
+     "label": "Earnings growth",
+     "weight": 25,
+     "pct": 23,
+     "dir": "DOWN",
+     "text": "Median earnings growth -1% and revenue growth +21% across 19 stocks",
+     "src": "Yahoo Finance fundamentals"
+    },
+    {
+     "key": "qual",
+     "label": "Business quality",
+     "weight": 10,
+     "pct": 73,
+     "dir": "UP",
+     "text": "Median ROE 16% and debt/equity 0.11",
+     "src": "Yahoo Finance fundamentals"
+    },
+    {
+     "key": "policy",
+     "label": "Government / RBI policy",
+     "weight": 15,
+     "pct": 3,
+     "dir": "DOWN",
+     "text": "No matching official policy headlines this period",
+     "src": "RBI and PIB releases"
+    },
+    {
+     "key": "macro",
+     "label": "Cyclical macro (crude, INR)",
+     "weight": 15,
+     "pct": 16,
+     "dir": "DOWN",
+     "text": "Brent -21.6% and USD-INR -4.0% over 3 months; sector is not sensitive to these",
+     "src": "Yahoo Finance (Brent, USD-INR)"
+    }
+   ],
+   "headlines": [],
+   "drivers": [
+    {
+     "match": [
+      "engineering",
+      "construction",
+      "machinery",
+      "electrical equipment",
+      "industrial"
+     ],
+     "title": "Government capex and order books",
+     "good_when": "Infrastructure orders keep flowing and projects are paid on time.",
+     "bad_when": "Order inflows slow, project delays build up, or client payments stretch.",
+     "current_view": "",
+     "source": "Analyst framework: structural driver. Add an official source (RBI, NSE, company filing, government release) before relying on it.",
+     "url": "",
+     "date": "",
+     "added_by": "app"
+    }
+   ],
+   "stocks": [
+    {
+     "symbol": "JYOTICNC",
+     "name": "Jyoti CNC Automation Ltd.",
+     "price": 1153.0,
+     "rs3": 7.2,
+     "momentum": 90.0,
+     "bias": "UPSIDE"
+    },
+    {
+     "symbol": "AZAD",
+     "name": "Azad Engineering Ltd.",
+     "price": 2670.6,
+     "rs3": -16.1,
+     "momentum": 65.0,
+     "bias": "UPSIDE"
+    },
+    {
+     "symbol": "INOXINDIA",
+     "name": "INOX India Ltd.",
+     "price": 2349.9,
+     "rs3": -7.5,
+     "momentum": 65.0,
+     "bias": "UPSIDE"
     }
    ]
   },
@@ -2557,7 +2557,7 @@
    "n": 8,
    "score": 23.3,
    "group": "MID",
-   "tech_rs3": -20.8,
+   "tech_rs3": -19.2,
    "factors": [
     {
      "key": "tech",
@@ -2565,7 +2565,7 @@
      "weight": 35,
      "pct": 0,
      "dir": "DOWN",
-     "text": "Median 3M return -20.8% vs Nifty; 0% of stocks above 200-day average",
+     "text": "Median 3M return -19.2% vs Nifty; 0% of stocks above 200-day average",
      "src": "Yahoo Finance prices"
     },
     {
@@ -2601,7 +2601,7 @@
      "weight": 15,
      "pct": 16,
      "dir": "DOWN",
-     "text": "Brent -22.2% and USD-INR -4.3% over 3 months; sector is not sensitive to these",
+     "text": "Brent -21.6% and USD-INR -4.0% over 3 months; sector is not sensitive to these",
      "src": "Yahoo Finance (Brent, USD-INR)"
     }
    ],
@@ -2643,25 +2643,25 @@
     {
      "symbol": "VEDPOWER",
      "name": "Vedanta Power Ltd.",
-     "price": 34.37,
-     "rs3": -9.1,
+     "price": 34.68,
+     "rs3": -6.7,
      "momentum": 42.5,
-     "bias": "DOWNSIDE"
-    },
-    {
-     "symbol": "JSWENERGY",
-     "name": "JSW Energy Ltd.",
-     "price": 495.5,
-     "rs3": -16.9,
-     "momentum": 32.5,
      "bias": "DOWNSIDE"
     },
     {
      "symbol": "TORNTPOWER",
      "name": "Torrent Power Ltd.",
-     "price": 1153.5,
-     "rs3": -21.3,
+     "price": 1145.0,
+     "rs3": -21.6,
      "momentum": 17.5,
+     "bias": "DOWNSIDE"
+    },
+    {
+     "symbol": "JSWENERGY",
+     "name": "JSW Energy Ltd.",
+     "price": 492.0,
+     "rs3": -16.4,
+     "momentum": 12.5,
      "bias": "DOWNSIDE"
     }
    ]
@@ -2671,7 +2671,7 @@
    "n": 24,
    "score": 22.1,
    "group": "MID",
-   "tech_rs3": -21.9,
+   "tech_rs3": -20.9,
    "factors": [
     {
      "key": "tech",
@@ -2679,7 +2679,7 @@
      "weight": 35,
      "pct": 10,
      "dir": "DOWN",
-     "text": "Median 3M return -21.9% vs Nifty; 21% of stocks above 200-day average",
+     "text": "Median 3M return -20.9% vs Nifty; 17% of stocks above 200-day average",
      "src": "Yahoo Finance prices"
     },
     {
@@ -2715,7 +2715,7 @@
      "weight": 15,
      "pct": 3,
      "dir": "DOWN",
-     "text": "Brent -22.2% and USD-INR -4.3% over 3 months; sector is helped by a weaker rupee (exporter)",
+     "text": "Brent -21.6% and USD-INR -4.0% over 3 months; sector is helped by a weaker rupee (exporter)",
      "src": "Yahoo Finance (Brent, USD-INR)"
     }
    ],
@@ -2784,24 +2784,24 @@
     {
      "symbol": "POONAWALLA",
      "name": "Poonawalla Fincorp Ltd.",
-     "price": 525.35,
-     "rs3": 6.6,
-     "momentum": 90.0,
+     "price": 524.0,
+     "rs3": 7.9,
+     "momentum": 87.5,
      "bias": "UPSIDE"
     },
     {
      "symbol": "BAJFINANCE",
      "name": "Bajaj Finance Ltd.",
-     "price": 1094.7,
-     "rs3": -5.4,
+     "price": 1085.6,
+     "rs3": -5.8,
      "momentum": 57.5,
      "bias": "UPSIDE"
     },
     {
      "symbol": "CGCL",
      "name": "Capri Global Capital Ltd.",
-     "price": 251.84,
-     "rs3": -17.8,
+     "price": 247.74,
+     "rs3": -18.8,
      "momentum": 52.5,
      "bias": "NEUTRAL"
     }
@@ -2812,7 +2812,7 @@
    "n": 12,
    "score": 19.9,
    "group": "MID",
-   "tech_rs3": -20.8,
+   "tech_rs3": -20.3,
    "factors": [
     {
      "key": "tech",
@@ -2820,7 +2820,7 @@
      "weight": 35,
      "pct": 16,
      "dir": "DOWN",
-     "text": "Median 3M return -20.8% vs Nifty; 25% of stocks above 200-day average",
+     "text": "Median 3M return -20.3% vs Nifty; 25% of stocks above 200-day average",
      "src": "Yahoo Finance prices"
     },
     {
@@ -2856,7 +2856,7 @@
      "weight": 15,
      "pct": 16,
      "dir": "DOWN",
-     "text": "Brent -22.2% and USD-INR -4.3% over 3 months; sector is not sensitive to these",
+     "text": "Brent -21.6% and USD-INR -4.0% over 3 months; sector is not sensitive to these",
      "src": "Yahoo Finance (Brent, USD-INR)"
     }
    ],
@@ -2882,27 +2882,27 @@
    ],
    "stocks": [
     {
-     "symbol": "LT",
-     "name": "Larsen & Toubro Ltd.",
-     "price": 4261.0,
-     "rs3": -2.6,
+     "symbol": "CEMPRO",
+     "name": "Cemindia Projects Ltd.",
+     "price": 1323.5,
+     "rs3": -4.1,
      "momentum": 77.5,
      "bias": "UPSIDE"
     },
     {
-     "symbol": "CEMPRO",
-     "name": "Cemindia Projects Ltd.",
-     "price": 1316.0,
-     "rs3": -5.2,
+     "symbol": "LT",
+     "name": "Larsen & Toubro Ltd.",
+     "price": 4353.0,
+     "rs3": 0.9,
      "momentum": 65.0,
      "bias": "UPSIDE"
     },
     {
      "symbol": "ENGINERSIN",
      "name": "Engineers India Ltd.",
-     "price": 299.75,
-     "rs3": 1.3,
-     "momentum": 57.5,
+     "price": 302.55,
+     "rs3": 2.9,
+     "momentum": 62.5,
      "bias": "UPSIDE"
     }
    ]
@@ -2910,17 +2910,17 @@
   {
    "name": "Steel",
    "n": 17,
-   "score": 19.6,
+   "score": 18.5,
    "group": "MID",
-   "tech_rs3": -24.7,
+   "tech_rs3": -22.8,
    "factors": [
     {
      "key": "tech",
      "label": "Technical setup",
      "weight": 35,
-     "pct": 6,
+     "pct": 3,
      "dir": "DOWN",
-     "text": "Median 3M return -24.7% vs Nifty; 19% of stocks above 200-day average",
+     "text": "Median 3M return -22.8% vs Nifty; 19% of stocks above 200-day average",
      "src": "Yahoo Finance prices"
     },
     {
@@ -2956,7 +2956,7 @@
      "weight": 15,
      "pct": 16,
      "dir": "DOWN",
-     "text": "Brent -22.2% and USD-INR -4.3% over 3 months; sector is not sensitive to these",
+     "text": "Brent -21.6% and USD-INR -4.0% over 3 months; sector is not sensitive to these",
      "src": "Yahoo Finance (Brent, USD-INR)"
     }
    ],
@@ -2985,122 +2985,24 @@
     {
      "symbol": "SHYAMMETL",
      "name": "Shyam Metalics and Energy Ltd.",
-     "price": 1288.0,
-     "rs3": 8.3,
-     "momentum": 77.5,
+     "price": 1310.8,
+     "rs3": 10.9,
+     "momentum": 90.0,
      "bias": "UPSIDE"
     },
     {
      "symbol": "JSWSTEEL",
      "name": "JSW Steel Ltd.",
-     "price": 1302.5,
-     "rs3": -10.4,
-     "momentum": 52.5,
+     "price": 1321.0,
+     "rs3": -5.4,
+     "momentum": 47.5,
      "bias": "NEUTRAL"
     },
     {
      "symbol": "GPIL",
      "name": "Godawari Power & Ispat Ltd.",
-     "price": 211.26,
-     "rs3": -26.6,
-     "momentum": 30.0,
-     "bias": "DOWNSIDE"
-    }
-   ]
-  },
-  {
-   "name": "Building Materials",
-   "n": 11,
-   "score": 15.9,
-   "group": "UNDER",
-   "tech_rs3": -15.6,
-   "factors": [
-    {
-     "key": "tech",
-     "label": "Technical setup",
-     "weight": 35,
-     "pct": 29,
-     "dir": "DOWN",
-     "text": "Median 3M return -15.6% vs Nifty; 27% of stocks above 200-day average",
-     "src": "Yahoo Finance prices"
-    },
-    {
-     "key": "earn",
-     "label": "Earnings growth",
-     "weight": 25,
-     "pct": 3,
-     "dir": "DOWN",
-     "text": "Median earnings growth -10% and revenue growth +14% across 11 stocks",
-     "src": "Yahoo Finance fundamentals"
-    },
-    {
-     "key": "qual",
-     "label": "Business quality",
-     "weight": 10,
-     "pct": 20,
-     "dir": "DOWN",
-     "text": "Median ROE 6% and debt/equity 0.49",
-     "src": "Yahoo Finance fundamentals"
-    },
-    {
-     "key": "policy",
-     "label": "Government / RBI policy",
-     "weight": 15,
-     "pct": 3,
-     "dir": "DOWN",
-     "text": "No matching official policy headlines this period",
-     "src": "RBI and PIB releases"
-    },
-    {
-     "key": "macro",
-     "label": "Cyclical macro (crude, INR)",
-     "weight": 15,
-     "pct": 16,
-     "dir": "DOWN",
-     "text": "Brent -22.2% and USD-INR -4.3% over 3 months; sector is not sensitive to these",
-     "src": "Yahoo Finance (Brent, USD-INR)"
-    }
-   ],
-   "headlines": [],
-   "drivers": [
-    {
-     "match": [
-      "building material",
-      "cement",
-      "construction material"
-     ],
-     "title": "Infra and housing demand",
-     "good_when": "Government capex and housing demand are strong, and coal or fuel costs are low.",
-     "bad_when": "Monsoon disrupts construction, or fuel and freight costs rise.",
-     "current_view": "",
-     "source": "Analyst framework: structural driver. Add an official source (RBI, NSE, company filing, government release) before relying on it.",
-     "url": "",
-     "date": "",
-     "added_by": "app"
-    }
-   ],
-   "stocks": [
-    {
-     "symbol": "ULTRACEMCO",
-     "name": "UltraTech Cement Ltd.",
-     "price": 12113.0,
-     "rs3": 0.0,
-     "momentum": 72.5,
-     "bias": "UPSIDE"
-    },
-    {
-     "symbol": "GRASIM",
-     "name": "Grasim Industries Ltd.",
-     "price": 3144.7,
-     "rs3": -15.6,
-     "momentum": 65.0,
-     "bias": "UPSIDE"
-    },
-    {
-     "symbol": "JSWCEMENT",
-     "name": "JSW Cement Ltd.",
-     "price": 122.86,
-     "rs3": -8.6,
+     "price": 211.82,
+     "rs3": -23.2,
      "momentum": 30.0,
      "bias": "DOWNSIDE"
     }
@@ -3109,17 +3011,17 @@
   {
    "name": "Agricultural Inputs",
    "n": 8,
-   "score": 15.7,
+   "score": 16.8,
    "group": "UNDER",
-   "tech_rs3": -21.8,
+   "tech_rs3": -20.4,
    "factors": [
     {
      "key": "tech",
      "label": "Technical setup",
      "weight": 35,
-     "pct": 19,
+     "pct": 23,
      "dir": "DOWN",
-     "text": "Median 3M return -21.8% vs Nifty; 25% of stocks above 200-day average",
+     "text": "Median 3M return -20.4% vs Nifty; 25% of stocks above 200-day average",
      "src": "Yahoo Finance prices"
     },
     {
@@ -3155,7 +3057,7 @@
      "weight": 15,
      "pct": 16,
      "dir": "DOWN",
-     "text": "Brent -22.2% and USD-INR -4.3% over 3 months; sector is not sensitive to these",
+     "text": "Brent -21.6% and USD-INR -4.0% over 3 months; sector is not sensitive to these",
      "src": "Yahoo Finance (Brent, USD-INR)"
     }
    ],
@@ -3199,25 +3101,123 @@
     {
      "symbol": "COROMANDEL",
      "name": "Coromandel International Ltd.",
-     "price": 2109.5,
-     "rs3": -2.8,
-     "momentum": 77.5,
+     "price": 2036.7,
+     "rs3": -4.2,
+     "momentum": 67.5,
      "bias": "UPSIDE"
     },
     {
      "symbol": "PARADEEP",
      "name": "Paradeep Phosphates Ltd.",
-     "price": 146.57,
-     "rs3": -17.0,
-     "momentum": 55.0,
-     "bias": "NEUTRAL"
+     "price": 151.17,
+     "rs3": -13.6,
+     "momentum": 57.5,
+     "bias": "UPSIDE"
     },
     {
      "symbol": "FACT",
      "name": "Fertilisers and Chemicals Travancore Ltd.",
-     "price": 803.65,
-     "rs3": -8.6,
+     "price": 797.7,
+     "rs3": -8.8,
      "momentum": 27.5,
+     "bias": "DOWNSIDE"
+    }
+   ]
+  },
+  {
+   "name": "Building Materials",
+   "n": 11,
+   "score": 14.7,
+   "group": "UNDER",
+   "tech_rs3": -15.0,
+   "factors": [
+    {
+     "key": "tech",
+     "label": "Technical setup",
+     "weight": 35,
+     "pct": 26,
+     "dir": "DOWN",
+     "text": "Median 3M return -15.0% vs Nifty; 27% of stocks above 200-day average",
+     "src": "Yahoo Finance prices"
+    },
+    {
+     "key": "earn",
+     "label": "Earnings growth",
+     "weight": 25,
+     "pct": 3,
+     "dir": "DOWN",
+     "text": "Median earnings growth -10% and revenue growth +14% across 11 stocks",
+     "src": "Yahoo Finance fundamentals"
+    },
+    {
+     "key": "qual",
+     "label": "Business quality",
+     "weight": 10,
+     "pct": 20,
+     "dir": "DOWN",
+     "text": "Median ROE 6% and debt/equity 0.49",
+     "src": "Yahoo Finance fundamentals"
+    },
+    {
+     "key": "policy",
+     "label": "Government / RBI policy",
+     "weight": 15,
+     "pct": 3,
+     "dir": "DOWN",
+     "text": "No matching official policy headlines this period",
+     "src": "RBI and PIB releases"
+    },
+    {
+     "key": "macro",
+     "label": "Cyclical macro (crude, INR)",
+     "weight": 15,
+     "pct": 16,
+     "dir": "DOWN",
+     "text": "Brent -21.6% and USD-INR -4.0% over 3 months; sector is not sensitive to these",
+     "src": "Yahoo Finance (Brent, USD-INR)"
+    }
+   ],
+   "headlines": [],
+   "drivers": [
+    {
+     "match": [
+      "building material",
+      "cement",
+      "construction material"
+     ],
+     "title": "Infra and housing demand",
+     "good_when": "Government capex and housing demand are strong, and coal or fuel costs are low.",
+     "bad_when": "Monsoon disrupts construction, or fuel and freight costs rise.",
+     "current_view": "",
+     "source": "Analyst framework: structural driver. Add an official source (RBI, NSE, company filing, government release) before relying on it.",
+     "url": "",
+     "date": "",
+     "added_by": "app"
+    }
+   ],
+   "stocks": [
+    {
+     "symbol": "GRASIM",
+     "name": "Grasim Industries Ltd.",
+     "price": 3145.6,
+     "rs3": -15.0,
+     "momentum": 55.0,
+     "bias": "NEUTRAL"
+    },
+    {
+     "symbol": "ULTRACEMCO",
+     "name": "UltraTech Cement Ltd.",
+     "price": 12125.0,
+     "rs3": 0.4,
+     "momentum": 55.0,
+     "bias": "NEUTRAL"
+    },
+    {
+     "symbol": "JSWCEMENT",
+     "name": "JSW Cement Ltd.",
+     "price": 122.02,
+     "rs3": -7.2,
+     "momentum": 25.0,
      "bias": "DOWNSIDE"
     }
    ]
@@ -3225,17 +3225,17 @@
   {
    "name": "Mortgage Finance",
    "n": 9,
-   "score": 15.0,
+   "score": 12.8,
    "group": "UNDER",
-   "tech_rs3": -22.3,
+   "tech_rs3": -23.6,
    "factors": [
     {
      "key": "tech",
      "label": "Technical setup",
      "weight": 35,
-     "pct": 13,
+     "pct": 6,
      "dir": "DOWN",
-     "text": "Median 3M return -22.3% vs Nifty; 22% of stocks above 200-day average",
+     "text": "Median 3M return -23.6% vs Nifty; 22% of stocks above 200-day average",
      "src": "Yahoo Finance prices"
     },
     {
@@ -3271,7 +3271,7 @@
      "weight": 15,
      "pct": 16,
      "dir": "DOWN",
-     "text": "Brent -22.2% and USD-INR -4.3% over 3 months; sector is not sensitive to these",
+     "text": "Brent -21.6% and USD-INR -4.0% over 3 months; sector is not sensitive to these",
      "src": "Yahoo Finance (Brent, USD-INR)"
     }
    ],
@@ -3279,27 +3279,27 @@
    "drivers": [],
    "stocks": [
     {
-     "symbol": "PNBHOUSING",
-     "name": "PNB Housing Finance Ltd.",
-     "price": 1122.5,
-     "rs3": -15.1,
-     "momentum": 45.0,
-     "bias": "NEUTRAL"
-    },
-    {
      "symbol": "LICHSGFIN",
      "name": "LIC Housing Finance Ltd.",
-     "price": 565.85,
-     "rs3": -7.9,
+     "price": 562.8,
+     "rs3": -9.8,
      "momentum": 40.0,
+     "bias": "DOWNSIDE"
+    },
+    {
+     "symbol": "PNBHOUSING",
+     "name": "PNB Housing Finance Ltd.",
+     "price": 1116.7,
+     "rs3": -15.1,
+     "momentum": 30.0,
      "bias": "DOWNSIDE"
     },
     {
      "symbol": "SAMMAANCAP",
      "name": "Sammaan Capital Ltd.",
-     "price": 130.54,
-     "rs3": -23.2,
-     "momentum": 32.5,
+     "price": 129.11,
+     "rs3": -23.6,
+     "momentum": 30.0,
      "bias": "DOWNSIDE"
     }
    ]
