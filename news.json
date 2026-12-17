@@ -1,7 +1,533 @@
 {
- "updated": "2026-12-17T13:08:14.024102",
+ "updated": "2026-12-17T19:01:25.989187",
  "days": 30,
  "stocks": {
+  "GABRIEL": {
+   "impact": "NEUTRAL",
+   "score": 0.0,
+   "impact_reason": "No strong positive or negative items in the last 30 days.",
+   "days": 30,
+   "items": [
+    {
+     "symbol": "GABRIEL",
+     "date": "17-Dec-202",
+     "type": "Corporate action",
+     "title": "Acquisition",
+     "text": "Gabriel India Limited has informed the Exchange regarding the infusion of the second tranche of Rs. 40 Crores in its Joint Venture Company, Faurecia Anand Seating India Private Limited.",
+     "source": "NSE corporate filing",
+     "link": "https://nsearchives.nseindia.in/corporate/GABRIEL_17122026221336_Stock_exchange_Final_signed.pdf",
+     "sentiment": "NEUTRAL",
+     "age": null
+    },
+    {
+     "symbol": "GABRIEL",
+     "date": "17-Dec-202",
+     "type": "Results",
+     "title": "Reply to Clarification- Financial results",
+     "text": "The Exchange had sought clarification from Gabriel India Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company ",
+     "source": "NSE corporate filing",
+     "link": "https://nsearchives.nseindia.in/corporate/GABRIEL_17122026115730_NSE_Merged_signed.pdf",
+     "sentiment": "NEUTRAL",
+     "age": null
+    },
+    {
+     "symbol": "GABRIEL",
+     "date": "09-Dec-202",
+     "type": "Results",
+     "title": "Clarification - Financial Results",
+     "text": "The Exchange has sought clarification from Gabriel India Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company ",
+     "source": "NSE corporate filing",
+     "link": "-",
+     "sentiment": "NEUTRAL",
+     "age": null
+    }
+   ]
+  },
+  "KEC": {
+   "impact": "POSITIVE",
+   "score": 1.5,
+   "impact_reason": "Main drivers: Bagging/Receiving of orders/contracts; Bagging/Receiving of orders/contracts.",
+   "days": 30,
+   "items": [
+    {
+     "symbol": "KEC",
+     "date": "28-Nov-202",
+     "type": "Order / contract",
+     "title": "Bagging/Receiving of orders/contracts",
+     "text": "KEC International wins New Orders of Rs. 1,407 crores",
+     "source": "NSE corporate filing",
+     "link": "https://nsearchives.nseindia.in/corporate/KEC_28112026071011_PressRelease.pdf",
+     "sentiment": "VERY POSITIVE",
+     "age": null
+    },
+    {
+     "symbol": "KEC",
+     "date": "17-Dec-202",
+     "type": "Order / contract",
+     "title": "Bagging/Receiving of orders/contracts",
+     "text": "KEC International wins New Orders of Rs. 2,135 crores",
+     "source": "NSE corporate filing",
+     "link": "https://nsearchives.nseindia.in/corporate/KEC_17122026213401_PressRelease.pdf",
+     "sentiment": "VERY POSITIVE",
+     "age": null
+    },
+    {
+     "symbol": "KEC",
+     "date": "08-Dec-202",
+     "type": "Governance / regulatory",
+     "title": "Copy of Newspaper Publication",
+     "text": "KEC International Limited has informed the Exchange about Notice to the Shareholders intimating proposed transfer of Equity Shares of the Company to the Investor Education and Protection Fund Account",
+     "source": "NSE corporate filing",
+     "link": "https://nsearchives.nseindia.in/corporate/KEC_08122026175838_SEIntimationNewspaper.pdf",
+     "sentiment": "NEGATIVE",
+     "age": null
+    },
+    {
+     "symbol": "KEC",
+     "date": "07-Dec-202",
+     "type": "Results",
+     "title": "Shareholders meeting",
+     "text": "Please find enclosed herewith the voting results of Postal Ballot and a copy of the Scrutinizer s report thereon.",
+     "source": "NSE corporate filing",
+     "link": "https://nsearchives.nseindia.in/corporate/KEC_07122026150159_SEIntimation_PostalBallot.pdf",
+     "sentiment": "NEUTRAL",
+     "age": null
+    }
+   ]
+  },
+  "GLAXO": {
+   "impact": "POSITIVE",
+   "score": 1.0,
+   "impact_reason": "Main drivers: Action(s) taken or orders passed; Shareholders meeting.",
+   "days": 30,
+   "items": [
+    {
+     "symbol": "GLAXO",
+     "date": "26-Nov-202",
+     "type": "Order / contract",
+     "title": "Action(s) taken or orders passed",
+     "text": "GlaxoSmithKline Pharmaceuticals Limited has informed the Exchange about Action(s) taken or orders passed",
+     "source": "NSE corporate filing",
+     "link": "https://nsearchives.nseindia.in/corporate/GLAXO1924_26112026153520_LODR_Disclosure_under_Regulation_30_-_Maharashtra_GST_refund_matter.pdf",
+     "sentiment": "POSITIVE",
+     "age": null
+    },
+    {
+     "symbol": "GLAXO",
+     "date": "17-Nov-202",
+     "type": "Governance / regulatory",
+     "title": "Shareholders meeting",
+     "text": "GlaxoSmithKline Pharmaceuticals Limited has informed the Exchange regarding Notice of Postal Ballot",
+     "source": "NSE corporate filing",
+     "link": "https://nsearchives.nseindia.in/corporate/GLAXO1924_17112026151952_PostalBallotNoticeRegulation.pdf",
+     "sentiment": "NEGATIVE",
+     "age": null
+    },
+    {
+     "symbol": "GLAXO",
+     "date": "17-Dec-202",
+     "type": "Results",
+     "title": "Shareholders meeting",
+     "text": "GlaxoSmithKline Pharmaceuticals Limited has informed the Exchange regarding Proceedings of Postal Ballot. Further, the company has submitted the Exchange a copy of Srutinizers report along with voting results.",
+     "source": "NSE corporate filing",
+     "link": "https://nsearchives.nseindia.in/corporate/GLAXO1924_17122026213303_Final_Outcome_of_Postal_Ballot.pdf",
+     "sentiment": "NEUTRAL",
+     "age": null
+    },
+    {
+     "symbol": "GLAXO",
+     "date": "15-Dec-202",
+     "type": "Order / contract",
+     "title": "Action(s) taken or orders passed",
+     "text": "GlaxoSmithKline Pharmaceuticals Limited has informed the Exchange about Action(s) taken or orders passed",
+     "source": "NSE corporate filing",
+     "link": "https://nsearchives.nseindia.in/corporate/GLAXO1924_15122026191933_Disclosure_under_Regualtion_30_-_Karnataka_FY_2022-23.pdf",
+     "sentiment": "POSITIVE",
+     "age": null
+    },
+    {
+     "symbol": "GLAXO",
+     "date": "01-Dec-202",
+     "type": "Order / contract",
+     "title": "Action(s) taken or orders passed",
+     "text": "GlaxoSmithKline Pharmaceuticals Limited has informed the Exchange about Action(s) taken or orders passed",
+     "source": "NSE corporate filing",
+     "link": "https://nsearchives.nseindia.in/corporate/GLAXO1924_01122026171511_Disclosure_under_Regulation_30.pdf",
+     "sentiment": "POSITIVE",
+     "age": null
+    }
+   ]
+  },
+  "PAYTM": {
+   "impact": "NEUTRAL",
+   "score": 0.5,
+   "impact_reason": "Main drivers: General Updates.",
+   "days": 30,
+   "items": [
+    {
+     "symbol": "PAYTM",
+     "date": "19-Nov-202",
+     "type": "Corporate action",
+     "title": "Acquisition",
+     "text": "One 97 Communications Limited has informed the Exchange about the update on completion of additional investments.",
+     "source": "NSE corporate filing",
+     "link": "https://nsearchives.nseindia.in/corporate/PAYTM_19112026185820_SEDisclosureInfusionoffundinFundingSocietiesbyPaytmSingaporesd.pdf",
+     "sentiment": "NEUTRAL",
+     "age": null
+    },
+    {
+     "symbol": "PAYTM",
+     "date": "19-Nov-202",
+     "type": "Corporate action",
+     "title": "Acquisition",
+     "text": "One 97 Communications Limited has informed the Exchange about the Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Paytm Singapore Board approves partnership with Funding Socie",
+     "source": "NSE corporate filing",
+     "link": "https://nsearchives.nseindia.in/corporate/PAYTM_19112026184707_SEDisclosureInfusionoffundinFundingSocietiesbyPaytmSingaporesd.pdf",
+     "sentiment": "NEUTRAL",
+     "age": null
+    },
+    {
+     "symbol": "PAYTM",
+     "date": "17-Dec-202",
+     "type": "Order / contract",
+     "title": "General Updates",
+     "text": "One 97 Communications Limited has informed the Exchange about Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure  Requirements) Regulations, 2015 ( SEBI Listing Regulations ) -Stay on GST demand order received by",
+     "source": "NSE corporate filing",
+     "link": "https://nsearchives.nseindia.in/corporate/PAYTM_17122026202534_SEDisclosureFGfilingStayonGSTDemandOrdersd.pdf",
+     "sentiment": "POSITIVE",
+     "age": null
+    },
+    {
+     "symbol": "PAYTM",
+     "date": "01-Dec-202",
+     "type": "Corporate action",
+     "title": "General Updates",
+     "text": "One 97 Communications Limited has informed the Exchange about Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015: Resilient to further reduce stake (held under OCD agreement with Antfi",
+     "source": "NSE corporate filing",
+     "link": "https://nsearchives.nseindia.in/corporate/PAYTM_01122026190445_SEDisclosureDecember2026.pdf",
+     "sentiment": "NEUTRAL",
+     "age": null
+    }
+   ]
+  },
+  "PFOCUS": {
+   "impact": "NEGATIVE",
+   "score": -1.5,
+   "impact_reason": "Main drivers: Shareholders meeting; Resignation of Director/KMP/SMP.",
+   "days": 30,
+   "items": [
+    {
+     "symbol": "PFOCUS",
+     "date": "17-Dec-202",
+     "type": "Governance / regulatory",
+     "title": "Shareholders meeting",
+     "text": "Prime Focus Limited has informed the Exchange regarding Notice of Extraordinary General Meeting to be held on January 08, 2027",
+     "source": "NSE corporate filing",
+     "link": "https://nsearchives.nseindia.in/corporate/PFOCUS_17122026202219_SE_EGM_Notice_Final.pdf",
+     "sentiment": "NEGATIVE",
+     "age": null
+    },
+    {
+     "symbol": "PFOCUS",
+     "date": "15-Dec-202",
+     "type": "Corporate action",
+     "title": "Acquisition",
+     "text": "Prime Focus Limited has informed the Exchange about Acquisition",
+     "source": "NSE corporate filing",
+     "link": "https://nsearchives.nseindia.in/corporate/PFOCUS_15122026191143_PFLReg30SPAclosingsigned.pdf",
+     "sentiment": "NEUTRAL",
+     "age": null
+    },
+    {
+     "symbol": "PFOCUS",
+     "date": "12-Dec-202",
+     "type": "Corporate action",
+     "title": "Acquisition",
+     "text": "Prime Focus Limited has informed the Exchange about Update under Regulation 30 -Multiples transaction and amendments to share purchase agreements for the transfer of shares .",
+     "source": "NSE corporate filing",
+     "link": "https://nsearchives.nseindia.in/corporate/PFOCUS_12122026204846_Brahma_AI_Disclosure.pdf",
+     "sentiment": "NEUTRAL",
+     "age": null
+    },
+    {
+     "symbol": "PFOCUS",
+     "date": "10-Dec-202",
+     "type": "Governance / regulatory",
+     "title": "Resignation of Director/KMP/SMP",
+     "text": "Prime Focus Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+     "source": "NSE corporate filing",
+     "link": "https://nsearchives.nseindia.in/corporate/PFOCUS_ROID_105789_KMP_Doc.zip",
+     "sentiment": "NEGATIVE",
+     "age": null
+    },
+    {
+     "symbol": "PFOCUS",
+     "date": "10-Dec-202",
+     "type": "Governance / regulatory",
+     "title": "Resignation",
+     "text": "Prime Focus Limited has informed the Exchange regarding resignation of Mr. Bjorgolfur Thor Bjorgolfsson as Non-Executive Director of the company w.e.f. December 09, 2026.",
+     "source": "NSE corporate filing",
+     "link": "https://nsearchives.nseindia.in/corporate/PFOCUS_10122026190302_IntimationOfResignationsigned.pdf",
+     "sentiment": "NEGATIVE",
+     "age": null
+    }
+   ]
+  },
+  "TATASTEEL": {
+   "impact": "NEUTRAL",
+   "score": 0.0,
+   "impact_reason": "Main drivers: Scheme of Arrangement; Amalgamation/Merger.",
+   "days": 30,
+   "items": [
+    {
+     "symbol": "TATASTEEL",
+     "date": "25-Nov-202",
+     "type": "Corporate action",
+     "title": "Updates",
+     "text": "Tata Steel Limited has Submitted to the Exchange a copy of Disclosure under Regulation 18 (6) of the Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011.",
+     "source": "NSE corporate filing",
+     "link": "https://nsearchives.nseindia.in/corporate/team_sandeshc_25112026114630_Tata.pdf",
+     "sentiment": "NEUTRAL",
+     "age": null
+    },
+    {
+     "symbol": "TATASTEEL",
+     "date": "23-Nov-202",
+     "type": "Corporate action",
+     "title": "Acquisition",
+     "text": "Tata Steel Limited has informed the Exchange about Acquisition of equity stake in APL Apollo Tubes Limited",
+     "source": "NSE corporate filing",
+     "link": "https://nsearchives.nseindia.in/corporate/NIDHIFADNAVIS_23112026201346_BSENSE_Reg30.pdf",
+     "sentiment": "NEUTRAL",
+     "age": null
+    },
+    {
+     "symbol": "TATASTEEL",
+     "date": "23-Nov-202",
+     "type": "Corporate action",
+     "title": "Acquisition",
+     "text": "Tata Steel Limited has informed the Exchange about acquisition of equity stake in APL Apollo Tubes Limited",
+     "source": "NSE corporate filing",
+     "link": "https://nsearchives.nseindia.in/corporate/NIDHIFADNAVIS_23112026073427_BSENSE.pdf",
+     "sentiment": "NEUTRAL",
+     "age": null
+    },
+    {
+     "symbol": "TATASTEEL",
+     "date": "22-Nov-202",
+     "type": "Corporate action",
+     "title": "Diversification/Disinvestment",
+     "text": "Tata Steel Limited has informed the Exchange about Divestment of entire equity stake in Tata Steel Colors Private Limited",
+     "source": "NSE corporate filing",
+     "link": "https://nsearchives.nseindia.in/corporate/NIDHIFADNAVIS_22112026190635_Board_Outcome_signed.pdf",
+     "sentiment": "NEUTRAL",
+     "age": null
+    },
+    {
+     "symbol": "TATASTEEL",
+     "date": "17-Dec-202",
+     "type": "Order / contract",
+     "title": "Scheme of Arrangement",
+     "text": "Copy of Order pronounced by the Hon ble National Company Law Tribunal, CuttackBench, approving and sanctioning the Scheme of Amalgamation amongst Tata Steel Limitedand Neelachal Ispat Nigam Limited and their respective shareholders",
+     "source": "NSE corporate filing",
+     "link": "https://nsearchives.nseindia.in/corporate/SAKSHIKAPUR_17122026195817_BSENSE.pdf",
+     "sentiment": "POSITIVE",
+     "age": null
+    },
+    {
+     "symbol": "TATASTEEL",
+     "date": "17-Dec-202",
+     "type": "Order / contract",
+     "title": "Amalgamation/Merger",
+     "text": "Copy of Order pronounced by the Hon ble National Company Law Tribunal, CuttackBench, approving and sanctioning the Scheme of Amalgamation amongst Tata Steel Limitedand Neelachal Ispat Nigam Limited and their respective shareholders",
+     "source": "NSE corporate filing",
+     "link": "https://nsearchives.nseindia.in/corporate/SAKSHIKAPUR_17122026195051_BSENSE.pdf",
+     "sentiment": "POSITIVE",
+     "age": null
+    },
+    {
+     "symbol": "TATASTEEL",
+     "date": "14-Dec-202",
+     "type": "Order / contract",
+     "title": "Amalgamation/Merger",
+     "text": "Tata Steel Limited has informed the Exchange about Pronouncement of Order by the Hon ble National Company Law Tribunal, Cuttack Bench, approving and sanctioning the Scheme of Amalgamation amongst Tata Steel Limited and Neelachal Ispat Nigam",
+     "source": "NSE corporate filing",
+     "link": "https://nsearchives.nseindia.in/corporate/NIDHIFADNAVIS_14122026212933_BSENSE.pdf",
+     "sentiment": "POSITIVE",
+     "age": null
+    },
+    {
+     "symbol": "TATASTEEL",
+     "date": "14-Dec-202",
+     "type": "Order / contract",
+     "title": "Scheme of Arrangement",
+     "text": "Tata Steel Limited has informed the Exchange about Pronouncement of Order by the Hon ble National Company Law Tribunal, Cuttack Bench, approving and sanctioning the Scheme of Amalgamation amongst Tata Steel Limited and Neelachal Ispat Nigam",
+     "source": "NSE corporate filing",
+     "link": "https://nsearchives.nseindia.in/corporate/NIDHIFADNAVIS_14122026212642_BSENSE.pdf",
+     "sentiment": "POSITIVE",
+     "age": null
+    },
+    {
+     "symbol": "TATASTEEL",
+     "date": "03-Dec-202",
+     "type": "Corporate action",
+     "title": "Acquisition",
+     "text": "Tata Steel Limited has informed the Exchange about disclosure under Regulations 30, 51, Schedule III and other applicable provisions of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations",
+     "source": "NSE corporate filing",
+     "link": "https://nsearchives.nseindia.in/corporate/NIDHIFADNAVIS_03122026213658_Reg_30_-_WOS_of_mjunction.pdf",
+     "sentiment": "NEUTRAL",
+     "age": null
+    },
+    {
+     "symbol": "TATASTEEL",
+     "date": "02-Dec-202",
+     "type": "Governance / regulatory",
+     "title": "Resignation of Director/KMP/SMP",
+     "text": "Tata Steel Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+     "source": "NSE corporate filing",
+     "link": "https://nsearchives.nseindia.in/corporate/TATASTEEL_ROID_105526_KMP_Doc.zip",
+     "sentiment": "NEGATIVE",
+     "age": null
+    },
+    {
+     "symbol": "TATASTEEL",
+     "date": "02-Dec-202",
+     "type": "Governance / regulatory",
+     "title": "Resignation of Director/KMP/SMP",
+     "text": "Tata Steel Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+     "source": "NSE corporate filing",
+     "link": "https://nsearchives.nseindia.in/corporate/TATASTEEL_ROID_105523_KMP_Doc.zip",
+     "sentiment": "NEGATIVE",
+     "age": null
+    },
+    {
+     "symbol": "TATASTEEL",
+     "date": "02-Dec-202",
+     "type": "Governance / regulatory",
+     "title": "Resignation of Director/KMP/SMP",
+     "text": "Tata Steel Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+     "source": "NSE corporate filing",
+     "link": "https://nsearchives.nseindia.in/corporate/TATASTEEL_ROID_105526_KMP_Doc.zip",
+     "sentiment": "NEGATIVE",
+     "age": null
+    },
+    {
+     "symbol": "TATASTEEL",
+     "date": "02-Dec-202",
+     "type": "Governance / regulatory",
+     "title": "Resignation of Director/KMP/SMP",
+     "text": "Tata Steel Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+     "source": "NSE corporate filing",
+     "link": "https://nsearchives.nseindia.in/corporate/TATASTEEL_ROID_105523_KMP_Doc.zip",
+     "sentiment": "NEGATIVE",
+     "age": null
+    },
+    {
+     "symbol": "TATASTEEL",
+     "date": "01-Dec-202",
+     "type": "Corporate action",
+     "title": "General Updates",
+     "text": "Tata Steel Limited has informed the Exchange about Termination of SPA entered on November 22, 2026 for sale of stake of Tata Steel Colors Private Limited to APL Apollo Tubes Limited",
+     "source": "NSE corporate filing",
+     "link": "https://nsearchives.nseindia.in/corporate/NIDHIFADNAVIS_01122026175644_OUTCOME_OF_BM_SIGNED.pdf",
+     "sentiment": "NEUTRAL",
+     "age": null
+    },
+    {
+     "symbol": "TATASTEEL",
+     "date": "01-Dec-202",
+     "type": "Corporate action",
+     "title": "Acquisition",
+     "text": "Tata Steel Limited has informed the Exchange about Amendment to SPA entered on November 23, 2026 executed between Tata Steel Limited, S Gupta Holding Private Limited and APL Apollo Tubes Limited",
+     "source": "NSE corporate filing",
+     "link": "https://nsearchives.nseindia.in/corporate/NIDHIFADNAVIS_01122026173747_OUTCOME_OF_BM_SIGNED.pdf",
+     "sentiment": "NEUTRAL",
+     "age": null
+    }
+   ]
+  },
+  "BOSCHLTD": {
+   "impact": "NEUTRAL",
+   "score": -0.5,
+   "impact_reason": "Main drivers: Record Date; Copy of Newspaper Publication.",
+   "days": 30,
+   "items": [
+    {
+     "symbol": "BOSCHLTD",
+     "date": "27-Nov-202",
+     "type": "Corporate action",
+     "title": "Record Date",
+     "text": "Bosch Limited has informed the Exchange that Record date for the purpose of Bonus & Split/Subdivision  is 23-Dec-2026.",
+     "source": "NSE corporate filing",
+     "link": "https://nsearchives.nseindia.in/corporate/BOSCHLTD2025_27112026124825_L2SErecorddateintimationupdated.pdf",
+     "sentiment": "POSITIVE",
+     "age": null
+    },
+    {
+     "symbol": "BOSCHLTD",
+     "date": "20-Nov-202",
+     "type": "Results",
+     "title": "Updates",
+     "text": "Bosch Limited has informed the Exchange regarding 'Updates/clarification on machine readable form/ legible copy of financial results'.",
+     "source": "NSE corporate filing",
+     "link": "https://nsearchives.nseindia.in/corporate/BOSCHLTD2025_20112026123004_replytonsesearchable201126.pdf",
+     "sentiment": "NEUTRAL",
+     "age": null
+    },
+    {
+     "symbol": "BOSCHLTD",
+     "date": "17-Nov-202",
+     "type": "Governance / regulatory",
+     "title": "Copy of Newspaper Publication",
+     "text": "Bosch Limited has informed the Exchange about Copy of Newspaper Publication of notice of postal ballot Nov 2026",
+     "source": "NSE corporate filing",
+     "link": "https://nsearchives.nseindia.in/corporate/BOSCHLTD2024_17112026161011_LettertoexchangenewspaperADNov26.pdf",
+     "sentiment": "NEGATIVE",
+     "age": null
+    },
+    {
+     "symbol": "BOSCHLTD",
+     "date": "17-Dec-202",
+     "type": "Results",
+     "title": "Shareholders meeting",
+     "text": "Bosch Limited has submitted the Exchange a copy Srutinizers report of  Postal Ballot. Further, the company has informed the Exchange regarding voting results.",
+     "source": "NSE corporate filing",
+     "link": "https://nsearchives.nseindia.in/corporate/BOSCHLTD2025_17122026190033_Letter2SEPBresults.pdf",
+     "sentiment": "NEUTRAL",
+     "age": null
+    },
+    {
+     "symbol": "BOSCHLTD",
+     "date": "04-Dec-202",
+     "type": "Governance / regulatory",
+     "title": "Updates",
+     "text": "Bosch Limited has informed the Exchange regarding 'Attached is the clarification letter submitted by the Company to BSE about the announcement of the Voting results of remote e-voting process of Postal Ballot Notice dated November 06, 2026'",
+     "source": "NSE corporate filing",
+     "link": "https://nsearchives.nseindia.in/corporate/BOSCHLTD2025_04122026144646_L2SEclarificationforannouncementofresults.pdf",
+     "sentiment": "NEGATIVE",
+     "age": null
+    }
+   ]
+  },
+  "SUNDARMFIN": {
+   "impact": "NEUTRAL",
+   "score": 0.0,
+   "impact_reason": "No strong positive or negative items in the last 30 days.",
+   "days": 30,
+   "items": [
+    {
+     "symbol": "SUNDARMFIN",
+     "date": "17-Dec-202",
+     "type": "Results",
+     "title": "Shareholders meeting",
+     "text": "Sundaram Finance Limited has informed the Exchange regarding the Postal Ballot voting results, along with copy of Scrutinizer's Report.",
+     "source": "NSE corporate filing",
+     "link": "https://nsearchives.nseindia.in/corporate/SUNDARMFIN_17122026185702_sd.pdf",
+     "sentiment": "NEUTRAL",
+     "age": null
+    }
+   ]
+  },
   "JIOFIN": {
    "impact": "NEUTRAL",
    "score": 0.0,
@@ -140,36 +666,6 @@
      "source": "NSE corporate filing",
      "link": "https://nsearchives.nseindia.in/corporate/IREDAEQ_17122026173241_SignedSEPostalBallotNotice.pdf",
      "sentiment": "NEGATIVE",
-     "age": null
-    }
-   ]
-  },
-  "GABRIEL": {
-   "impact": "NEUTRAL",
-   "score": 0.0,
-   "impact_reason": "No strong positive or negative items in the last 30 days.",
-   "days": 30,
-   "items": [
-    {
-     "symbol": "GABRIEL",
-     "date": "17-Dec-202",
-     "type": "Results",
-     "title": "Reply to Clarification- Financial results",
-     "text": "The Exchange had sought clarification from Gabriel India Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company ",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/GABRIEL_17122026115730_NSE_Merged_signed.pdf",
-     "sentiment": "NEUTRAL",
-     "age": null
-    },
-    {
-     "symbol": "GABRIEL",
-     "date": "09-Dec-202",
-     "type": "Results",
-     "title": "Clarification - Financial Results",
-     "text": "The Exchange has sought clarification from Gabriel India Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company ",
-     "source": "NSE corporate filing",
-     "link": "-",
-     "sentiment": "NEUTRAL",
      "age": null
     }
    ]
@@ -2502,58 +2998,6 @@
     }
    ]
   },
-  "GLAXO": {
-   "impact": "POSITIVE",
-   "score": 1.0,
-   "impact_reason": "Main drivers: Action(s) taken or orders passed; Shareholders meeting.",
-   "days": 30,
-   "items": [
-    {
-     "symbol": "GLAXO",
-     "date": "26-Nov-202",
-     "type": "Order / contract",
-     "title": "Action(s) taken or orders passed",
-     "text": "GlaxoSmithKline Pharmaceuticals Limited has informed the Exchange about Action(s) taken or orders passed",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/GLAXO1924_26112026153520_LODR_Disclosure_under_Regulation_30_-_Maharashtra_GST_refund_matter.pdf",
-     "sentiment": "POSITIVE",
-     "age": null
-    },
-    {
-     "symbol": "GLAXO",
-     "date": "17-Nov-202",
-     "type": "Governance / regulatory",
-     "title": "Shareholders meeting",
-     "text": "GlaxoSmithKline Pharmaceuticals Limited has informed the Exchange regarding Notice of Postal Ballot",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/GLAXO1924_17112026151952_PostalBallotNoticeRegulation.pdf",
-     "sentiment": "NEGATIVE",
-     "age": null
-    },
-    {
-     "symbol": "GLAXO",
-     "date": "15-Dec-202",
-     "type": "Order / contract",
-     "title": "Action(s) taken or orders passed",
-     "text": "GlaxoSmithKline Pharmaceuticals Limited has informed the Exchange about Action(s) taken or orders passed",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/GLAXO1924_15122026191933_Disclosure_under_Regualtion_30_-_Karnataka_FY_2022-23.pdf",
-     "sentiment": "POSITIVE",
-     "age": null
-    },
-    {
-     "symbol": "GLAXO",
-     "date": "01-Dec-202",
-     "type": "Order / contract",
-     "title": "Action(s) taken or orders passed",
-     "text": "GlaxoSmithKline Pharmaceuticals Limited has informed the Exchange about Action(s) taken or orders passed",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/GLAXO1924_01122026171511_Disclosure_under_Regulation_30.pdf",
-     "sentiment": "POSITIVE",
-     "age": null
-    }
-   ]
-  },
   "SBILIFE": {
    "impact": "NEUTRAL",
    "score": 0.0,
@@ -2591,58 +3035,6 @@
      "source": "NSE corporate filing",
      "link": "https://nsearchives.nseindia.in/corporate/SBILIFE_03122026193737_SE03122026signed.pdf",
      "sentiment": "NEUTRAL",
-     "age": null
-    }
-   ]
-  },
-  "PFOCUS": {
-   "impact": "NEGATIVE",
-   "score": -1.0,
-   "impact_reason": "Main drivers: Resignation of Director/KMP/SMP; Resignation.",
-   "days": 30,
-   "items": [
-    {
-     "symbol": "PFOCUS",
-     "date": "15-Dec-202",
-     "type": "Corporate action",
-     "title": "Acquisition",
-     "text": "Prime Focus Limited has informed the Exchange about Acquisition",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/PFOCUS_15122026191143_PFLReg30SPAclosingsigned.pdf",
-     "sentiment": "NEUTRAL",
-     "age": null
-    },
-    {
-     "symbol": "PFOCUS",
-     "date": "12-Dec-202",
-     "type": "Corporate action",
-     "title": "Acquisition",
-     "text": "Prime Focus Limited has informed the Exchange about Update under Regulation 30 -Multiples transaction and amendments to share purchase agreements for the transfer of shares .",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/PFOCUS_12122026204846_Brahma_AI_Disclosure.pdf",
-     "sentiment": "NEUTRAL",
-     "age": null
-    },
-    {
-     "symbol": "PFOCUS",
-     "date": "10-Dec-202",
-     "type": "Governance / regulatory",
-     "title": "Resignation of Director/KMP/SMP",
-     "text": "Prime Focus Limited has informed the Exchange about Resignation of Director/KMP/SMP",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/PFOCUS_ROID_105789_KMP_Doc.zip",
-     "sentiment": "NEGATIVE",
-     "age": null
-    },
-    {
-     "symbol": "PFOCUS",
-     "date": "10-Dec-202",
-     "type": "Governance / regulatory",
-     "title": "Resignation",
-     "text": "Prime Focus Limited has informed the Exchange regarding resignation of Mr. Bjorgolfur Thor Bjorgolfsson as Non-Executive Director of the company w.e.f. December 09, 2026.",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/PFOCUS_10122026190302_IntimationOfResignationsigned.pdf",
-     "sentiment": "NEGATIVE",
      "age": null
     }
    ]
@@ -2932,157 +3324,6 @@
      "source": "NSE corporate filing",
      "link": "https://nsearchives.nseindia.in/corporate/KALPATPOWR_10122026160653_SEintimation_Kuwait_10122026.pdf",
      "sentiment": "POSITIVE",
-     "age": null
-    }
-   ]
-  },
-  "TATASTEEL": {
-   "impact": "NEGATIVE",
-   "score": -1.0,
-   "impact_reason": "Main drivers: Amalgamation/Merger; Scheme of Arrangement.",
-   "days": 30,
-   "items": [
-    {
-     "symbol": "TATASTEEL",
-     "date": "25-Nov-202",
-     "type": "Corporate action",
-     "title": "Updates",
-     "text": "Tata Steel Limited has Submitted to the Exchange a copy of Disclosure under Regulation 18 (6) of the Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011.",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/team_sandeshc_25112026114630_Tata.pdf",
-     "sentiment": "NEUTRAL",
-     "age": null
-    },
-    {
-     "symbol": "TATASTEEL",
-     "date": "23-Nov-202",
-     "type": "Corporate action",
-     "title": "Acquisition",
-     "text": "Tata Steel Limited has informed the Exchange about Acquisition of equity stake in APL Apollo Tubes Limited",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/NIDHIFADNAVIS_23112026201346_BSENSE_Reg30.pdf",
-     "sentiment": "NEUTRAL",
-     "age": null
-    },
-    {
-     "symbol": "TATASTEEL",
-     "date": "23-Nov-202",
-     "type": "Corporate action",
-     "title": "Acquisition",
-     "text": "Tata Steel Limited has informed the Exchange about acquisition of equity stake in APL Apollo Tubes Limited",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/NIDHIFADNAVIS_23112026073427_BSENSE.pdf",
-     "sentiment": "NEUTRAL",
-     "age": null
-    },
-    {
-     "symbol": "TATASTEEL",
-     "date": "22-Nov-202",
-     "type": "Corporate action",
-     "title": "Diversification/Disinvestment",
-     "text": "Tata Steel Limited has informed the Exchange about Divestment of entire equity stake in Tata Steel Colors Private Limited",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/NIDHIFADNAVIS_22112026190635_Board_Outcome_signed.pdf",
-     "sentiment": "NEUTRAL",
-     "age": null
-    },
-    {
-     "symbol": "TATASTEEL",
-     "date": "14-Dec-202",
-     "type": "Order / contract",
-     "title": "Amalgamation/Merger",
-     "text": "Tata Steel Limited has informed the Exchange about Pronouncement of Order by the Hon ble National Company Law Tribunal, Cuttack Bench, approving and sanctioning the Scheme of Amalgamation amongst Tata Steel Limited and Neelachal Ispat Nigam",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/NIDHIFADNAVIS_14122026212933_BSENSE.pdf",
-     "sentiment": "POSITIVE",
-     "age": null
-    },
-    {
-     "symbol": "TATASTEEL",
-     "date": "14-Dec-202",
-     "type": "Order / contract",
-     "title": "Scheme of Arrangement",
-     "text": "Tata Steel Limited has informed the Exchange about Pronouncement of Order by the Hon ble National Company Law Tribunal, Cuttack Bench, approving and sanctioning the Scheme of Amalgamation amongst Tata Steel Limited and Neelachal Ispat Nigam",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/NIDHIFADNAVIS_14122026212642_BSENSE.pdf",
-     "sentiment": "POSITIVE",
-     "age": null
-    },
-    {
-     "symbol": "TATASTEEL",
-     "date": "03-Dec-202",
-     "type": "Corporate action",
-     "title": "Acquisition",
-     "text": "Tata Steel Limited has informed the Exchange about disclosure under Regulations 30, 51, Schedule III and other applicable provisions of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/NIDHIFADNAVIS_03122026213658_Reg_30_-_WOS_of_mjunction.pdf",
-     "sentiment": "NEUTRAL",
-     "age": null
-    },
-    {
-     "symbol": "TATASTEEL",
-     "date": "02-Dec-202",
-     "type": "Governance / regulatory",
-     "title": "Resignation of Director/KMP/SMP",
-     "text": "Tata Steel Limited has informed the Exchange about Resignation of Director/KMP/SMP",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/TATASTEEL_ROID_105526_KMP_Doc.zip",
-     "sentiment": "NEGATIVE",
-     "age": null
-    },
-    {
-     "symbol": "TATASTEEL",
-     "date": "02-Dec-202",
-     "type": "Governance / regulatory",
-     "title": "Resignation of Director/KMP/SMP",
-     "text": "Tata Steel Limited has informed the Exchange about Resignation of Director/KMP/SMP",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/TATASTEEL_ROID_105523_KMP_Doc.zip",
-     "sentiment": "NEGATIVE",
-     "age": null
-    },
-    {
-     "symbol": "TATASTEEL",
-     "date": "02-Dec-202",
-     "type": "Governance / regulatory",
-     "title": "Resignation of Director/KMP/SMP",
-     "text": "Tata Steel Limited has informed the Exchange about Resignation of Director/KMP/SMP",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/TATASTEEL_ROID_105526_KMP_Doc.zip",
-     "sentiment": "NEGATIVE",
-     "age": null
-    },
-    {
-     "symbol": "TATASTEEL",
-     "date": "02-Dec-202",
-     "type": "Governance / regulatory",
-     "title": "Resignation of Director/KMP/SMP",
-     "text": "Tata Steel Limited has informed the Exchange about Resignation of Director/KMP/SMP",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/TATASTEEL_ROID_105523_KMP_Doc.zip",
-     "sentiment": "NEGATIVE",
-     "age": null
-    },
-    {
-     "symbol": "TATASTEEL",
-     "date": "01-Dec-202",
-     "type": "Corporate action",
-     "title": "General Updates",
-     "text": "Tata Steel Limited has informed the Exchange about Termination of SPA entered on November 22, 2026 for sale of stake of Tata Steel Colors Private Limited to APL Apollo Tubes Limited",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/NIDHIFADNAVIS_01122026175644_OUTCOME_OF_BM_SIGNED.pdf",
-     "sentiment": "NEUTRAL",
-     "age": null
-    },
-    {
-     "symbol": "TATASTEEL",
-     "date": "01-Dec-202",
-     "type": "Corporate action",
-     "title": "Acquisition",
-     "text": "Tata Steel Limited has informed the Exchange about Amendment to SPA entered on November 23, 2026 executed between Tata Steel Limited, S Gupta Holding Private Limited and APL Apollo Tubes Limited",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/NIDHIFADNAVIS_01122026173747_OUTCOME_OF_BM_SIGNED.pdf",
-     "sentiment": "NEUTRAL",
      "age": null
     }
    ]
@@ -5586,47 +5827,6 @@
     }
    ]
   },
-  "KEC": {
-   "impact": "NEUTRAL",
-   "score": 0.5,
-   "impact_reason": "Main drivers: Bagging/Receiving of orders/contracts; Copy of Newspaper Publication.",
-   "days": 30,
-   "items": [
-    {
-     "symbol": "KEC",
-     "date": "28-Nov-202",
-     "type": "Order / contract",
-     "title": "Bagging/Receiving of orders/contracts",
-     "text": "KEC International wins New Orders of Rs. 1,407 crores",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/KEC_28112026071011_PressRelease.pdf",
-     "sentiment": "VERY POSITIVE",
-     "age": null
-    },
-    {
-     "symbol": "KEC",
-     "date": "08-Dec-202",
-     "type": "Governance / regulatory",
-     "title": "Copy of Newspaper Publication",
-     "text": "KEC International Limited has informed the Exchange about Notice to the Shareholders intimating proposed transfer of Equity Shares of the Company to the Investor Education and Protection Fund Account",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/KEC_08122026175838_SEIntimationNewspaper.pdf",
-     "sentiment": "NEGATIVE",
-     "age": null
-    },
-    {
-     "symbol": "KEC",
-     "date": "07-Dec-202",
-     "type": "Results",
-     "title": "Shareholders meeting",
-     "text": "Please find enclosed herewith the voting results of Postal Ballot and a copy of the Scrutinizer s report thereon.",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/KEC_07122026150159_SEIntimation_PostalBallot.pdf",
-     "sentiment": "NEUTRAL",
-     "age": null
-    }
-   ]
-  },
   "ADANIENT": {
    "impact": "NEUTRAL",
    "score": 0.0,
@@ -6589,58 +6789,6 @@
      "source": "NSE corporate filing",
      "link": "https://nsearchives.nseindia.in/corporate/HINDZINCNSE_04122026183023_SEintimation_-_Postal_Ballot_Results.pdf",
      "sentiment": "NEUTRAL",
-     "age": null
-    }
-   ]
-  },
-  "BOSCHLTD": {
-   "impact": "NEUTRAL",
-   "score": -0.5,
-   "impact_reason": "Main drivers: Record Date; Copy of Newspaper Publication.",
-   "days": 30,
-   "items": [
-    {
-     "symbol": "BOSCHLTD",
-     "date": "27-Nov-202",
-     "type": "Corporate action",
-     "title": "Record Date",
-     "text": "Bosch Limited has informed the Exchange that Record date for the purpose of Bonus & Split/Subdivision  is 23-Dec-2026.",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/BOSCHLTD2025_27112026124825_L2SErecorddateintimationupdated.pdf",
-     "sentiment": "POSITIVE",
-     "age": null
-    },
-    {
-     "symbol": "BOSCHLTD",
-     "date": "20-Nov-202",
-     "type": "Results",
-     "title": "Updates",
-     "text": "Bosch Limited has informed the Exchange regarding 'Updates/clarification on machine readable form/ legible copy of financial results'.",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/BOSCHLTD2025_20112026123004_replytonsesearchable201126.pdf",
-     "sentiment": "NEUTRAL",
-     "age": null
-    },
-    {
-     "symbol": "BOSCHLTD",
-     "date": "17-Nov-202",
-     "type": "Governance / regulatory",
-     "title": "Copy of Newspaper Publication",
-     "text": "Bosch Limited has informed the Exchange about Copy of Newspaper Publication of notice of postal ballot Nov 2026",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/BOSCHLTD2024_17112026161011_LettertoexchangenewspaperADNov26.pdf",
-     "sentiment": "NEGATIVE",
-     "age": null
-    },
-    {
-     "symbol": "BOSCHLTD",
-     "date": "04-Dec-202",
-     "type": "Governance / regulatory",
-     "title": "Updates",
-     "text": "Bosch Limited has informed the Exchange regarding 'Attached is the clarification letter submitted by the Company to BSE about the announcement of the Voting results of remote e-voting process of Postal Ballot Notice dated November 06, 2026'",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/BOSCHLTD2025_04122026144646_L2SEclarificationforannouncementofresults.pdf",
-     "sentiment": "NEGATIVE",
      "age": null
     }
    ]
@@ -7609,47 +7757,6 @@
      "text": "The Exchange has sought clarification from Transformers And Rectifiers (India) Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis",
      "source": "NSE corporate filing",
      "link": "-",
-     "sentiment": "NEUTRAL",
-     "age": null
-    }
-   ]
-  },
-  "PAYTM": {
-   "impact": "NEUTRAL",
-   "score": 0.0,
-   "impact_reason": "No strong positive or negative items in the last 30 days.",
-   "days": 30,
-   "items": [
-    {
-     "symbol": "PAYTM",
-     "date": "19-Nov-202",
-     "type": "Corporate action",
-     "title": "Acquisition",
-     "text": "One 97 Communications Limited has informed the Exchange about the update on completion of additional investments.",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/PAYTM_19112026185820_SEDisclosureInfusionoffundinFundingSocietiesbyPaytmSingaporesd.pdf",
-     "sentiment": "NEUTRAL",
-     "age": null
-    },
-    {
-     "symbol": "PAYTM",
-     "date": "19-Nov-202",
-     "type": "Corporate action",
-     "title": "Acquisition",
-     "text": "One 97 Communications Limited has informed the Exchange about the Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Paytm Singapore Board approves partnership with Funding Socie",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/PAYTM_19112026184707_SEDisclosureInfusionoffundinFundingSocietiesbyPaytmSingaporesd.pdf",
-     "sentiment": "NEUTRAL",
-     "age": null
-    },
-    {
-     "symbol": "PAYTM",
-     "date": "01-Dec-202",
-     "type": "Corporate action",
-     "title": "General Updates",
-     "text": "One 97 Communications Limited has informed the Exchange about Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015: Resilient to further reduce stake (held under OCD agreement with Antfi",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/PAYTM_01122026190445_SEDisclosureDecember2026.pdf",
      "sentiment": "NEUTRAL",
      "age": null
     }
