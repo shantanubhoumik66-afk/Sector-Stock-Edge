@@ -1,24 +1,32 @@
 {
- "updated": "2026-12-16T17:15:29.358466",
+ "updated": "2026-12-17T00:06:40.405453",
  "days": 30,
  "stocks": {
-  "KOTAKBANK": {
+  "HONASA": {
    "impact": "NEUTRAL",
-   "score": -0.5,
-   "impact_reason": "Main drivers: Shareholders meeting.",
+   "score": 0.0,
+   "impact_reason": "No strong positive or negative items in the last 30 days.",
    "days": 30,
    "items": [
     {
-     "symbol": "KOTAKBANK",
-     "date": "16-Nov-202",
-     "type": "Governance / regulatory",
-     "title": "Shareholders meeting",
-     "text": "Kotak Mahindra Bank Limited has informed the Exchange regarding Notice of Postal Ballot",
+     "symbol": "HONASA",
+     "date": "16-Dec-202",
+     "type": "Corporate action",
+     "title": "Acquisition",
+     "text": "Incorporation of a step-down wholly-owned subsidiary - Her Biology Health Private Limited",
      "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/KMBLOMKAR_16112026152623_PostalBallotNoticeSEIntimation16112026.pdf",
-     "sentiment": "NEGATIVE",
+     "link": "https://nsearchives.nseindia.in/corporate/HONASA16_16122026230215_STX_Intimation_Incorporation_of_Her_Biology_S.pdf",
+     "sentiment": "NEUTRAL",
      "age": null
-    },
+    }
+   ]
+  },
+  "KOTAKBANK": {
+   "impact": "NEUTRAL",
+   "score": 0.0,
+   "impact_reason": "No strong positive or negative items in the last 30 days.",
+   "days": 30,
+   "items": [
     {
      "symbol": "KOTAKBANK",
      "date": "16-Dec-202",
@@ -231,7 +239,7 @@
   },
   "PNB": {
    "impact": "NEUTRAL",
-   "score": 0.5,
+   "score": 0.0,
    "impact_reason": "Main drivers: Action(s) taken or orders passed; Action(s) taken or orders passed.",
    "days": 30,
    "items": [
@@ -267,12 +275,23 @@
      "link": "https://nsearchives.nseindia.in/corporate/pnb2_02122026173828_Intimation_Strike_02122026_DS.pdf",
      "sentiment": "NEGATIVE",
      "age": null
+    },
+    {
+     "symbol": "PNB",
+     "date": "02-Dec-202",
+     "type": "Governance / regulatory",
+     "title": "General Updates",
+     "text": "Punjab National Bank has informed the Exchange about Notice of Strike",
+     "source": "NSE corporate filing",
+     "link": "https://nsearchives.nseindia.in/corporate/pnb2_02122026173828_Intimation_Strike_02122026_DS.pdf",
+     "sentiment": "NEGATIVE",
+     "age": null
     }
    ]
   },
   "BHARTIARTL": {
-   "impact": "VERY POSITIVE",
-   "score": 2.0,
+   "impact": "POSITIVE",
+   "score": 1.5,
    "impact_reason": "Main drivers: Action(s) taken or orders passed; Action(s) taken or orders passed.",
    "days": 30,
    "items": [
@@ -295,17 +314,6 @@
      "text": "Bharti Airtel Limited has informed the Exchange about Action(s) taken or orders passed",
      "source": "NSE corporate filing",
      "link": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_24112026131238_BhartiAirtelSTXdisclosure.pdf",
-     "sentiment": "POSITIVE",
-     "age": null
-    },
-    {
-     "symbol": "BHARTIARTL",
-     "date": "16-Nov-202",
-     "type": "Order / contract",
-     "title": "Action(s) taken or orders passed",
-     "text": "Bharti Airtel Limited has informed the Exchange about Action(s) taken or orders passed",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_16112026190520_BhartiAirtelSTXdisclosure.pdf",
      "sentiment": "POSITIVE",
      "age": null
     },
@@ -356,9 +364,9 @@
    ]
   },
   "LUPIN": {
-   "impact": "NEGATIVE",
-   "score": -1.0,
-   "impact_reason": "Main drivers: Copy of Newspaper Publication; Shareholders meeting.",
+   "impact": "NEUTRAL",
+   "score": -0.5,
+   "impact_reason": "Main drivers: Copy of Newspaper Publication.",
    "days": 30,
    "items": [
     {
@@ -369,17 +377,6 @@
      "text": "Lupin Limited has informed the Exchange about Newspaper Publication regarding the Notice of Postal Ballot and Remote E-Voting.",
      "source": "NSE corporate filing",
      "link": "https://nsearchives.nseindia.in/corporate/Lupin2_17112026141227_SE_Intimation_Newspaper_Advt.pdf",
-     "sentiment": "NEGATIVE",
-     "age": null
-    },
-    {
-     "symbol": "LUPIN",
-     "date": "16-Nov-202",
-     "type": "Governance / regulatory",
-     "title": "Shareholders meeting",
-     "text": "Lupin Limited has informed the Exchange regarding Notice of Postal Ballot dated November 03, 2026, along with Explanatory Statement.",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/Lupin2_16112026125502_SE_Intimation_Postal_Ballot_Notice.pdf",
      "sentiment": "NEGATIVE",
      "age": null
     },
@@ -492,17 +489,6 @@
    "impact_reason": "No strong positive or negative items in the last 30 days.",
    "days": 30,
    "items": [
-    {
-     "symbol": "HFCL",
-     "date": "16-Nov-202",
-     "type": "Results",
-     "title": "Clarification - Financial Results",
-     "text": "The Exchange has sought clarification from HFCL Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is requir",
-     "source": "NSE corporate filing",
-     "link": "-",
-     "sentiment": "NEUTRAL",
-     "age": null
-    },
     {
      "symbol": "HFCL",
      "date": "16-Dec-202",
@@ -673,8 +659,8 @@
    ]
   },
   "INTELLECT": {
-   "impact": "VERY POSITIVE",
-   "score": 2.0,
+   "impact": "POSITIVE",
+   "score": 1.0,
    "impact_reason": "Main drivers: Press Release; Press Release.",
    "days": 30,
    "items": [
@@ -686,17 +672,6 @@
      "text": "Intellect Design Arena Limited has informed the Exchange regarding a press release dated November 20, 2026, titled \"Intellect Wins Two Awards at the Datos Insights Wealth Management Impact Awards 2026\".",
      "source": "NSE corporate filing",
      "link": "https://nsearchives.nseindia.in/corporate/INTELLECT_20112026120650_PressReleaseDated20112026Signed.pdf",
-     "sentiment": "POSITIVE",
-     "age": null
-    },
-    {
-     "symbol": "INTELLECT",
-     "date": "16-Nov-202",
-     "type": "Order / contract",
-     "title": "Press Release",
-     "text": "Intellect Design Arena Limited has informed the Exchange regarding a press release dated November 16, 2026, titled \"Intellect Wins Three  World s Best  Titles at the Euromoney Transaction Banking Awards 2026\".",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/INTELLECT_16112026105637_PRdated16112026.pdf",
      "sentiment": "POSITIVE",
      "age": null
     },
@@ -720,17 +695,6 @@
      "source": "NSE corporate filing",
      "link": "https://nsearchives.nseindia.in/corporate/INTELLECT_07122026130617_OBM30102026.pdf",
      "sentiment": "NEUTRAL",
-     "age": null
-    },
-    {
-     "symbol": "INTELLECT",
-     "date": "01-Dec-202",
-     "type": "Order / contract",
-     "title": "Press Release",
-     "text": "Intellect Design Arena Limited has informed the Exchange regarding a press release dated December 01, 2026, titled \"Intellect's PF Trade Wins Silver Medal at Datos Insights Commercial Banking Impact Awards 2026.\".",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/INTELLECT_01122026105955_PressRelease01122026Signed.pdf",
-     "sentiment": "POSITIVE",
      "age": null
     },
     {
@@ -970,17 +934,6 @@
     },
     {
      "symbol": "BAJAJ-AUTO",
-     "date": "16-Nov-202",
-     "type": "Results",
-     "title": "Updates",
-     "text": "Bajaj Auto Limited has informed the Exchange regarding 'Machine readable/legible copy of financial results'.",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/lkwalimbe_bajajauto_co_in_16112026135735_ResultsQ2FY27.pdf",
-     "sentiment": "NEUTRAL",
-     "age": null
-    },
-    {
-     "symbol": "BAJAJ-AUTO",
      "date": "16-Dec-202",
      "type": "Order / contract",
      "title": "Action(s) initiated or orders passed",
@@ -1165,8 +1118,8 @@
    ]
   },
   "NCC": {
-   "impact": "NEGATIVE",
-   "score": -1.0,
+   "impact": "VERY NEGATIVE",
+   "score": -2.0,
    "impact_reason": "Main drivers: Bagging/Receiving of orders/contracts; Shareholders meeting.",
    "days": 30,
    "items": [
@@ -1189,6 +1142,28 @@
      "text": "NCC Limited has informed the Exchange regarding Notice of Postal Ballot",
      "source": "NSE corporate filing",
      "link": "https://nsearchives.nseindia.in/corporate/NCC_16122026122835_Notice_of_the_Postal_Ballot.pdf",
+     "sentiment": "NEGATIVE",
+     "age": null
+    },
+    {
+     "symbol": "NCC",
+     "date": "02-Dec-202",
+     "type": "Governance / regulatory",
+     "title": "Change in Management",
+     "text": "NCC Limited has informed the Exchange about change in Management-Resignation of  Senior Management Personnel",
+     "source": "NSE corporate filing",
+     "link": "https://nsearchives.nseindia.in/corporate/NCC_02122026153034_Ltr_to_SE_2Nov26.pdf",
+     "sentiment": "NEGATIVE",
+     "age": null
+    },
+    {
+     "symbol": "NCC",
+     "date": "02-Dec-202",
+     "type": "Governance / regulatory",
+     "title": "Resignation of Director/KMP/SMP",
+     "text": "NCC Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+     "source": "NSE corporate filing",
+     "link": "https://nsearchives.nseindia.in/corporate/NCC_ROID_105494_KMP_Doc.zip",
      "sentiment": "NEGATIVE",
      "age": null
     },
@@ -1270,7 +1245,7 @@
   },
   "ICICIGI": {
    "impact": "POSITIVE",
-   "score": 1.0,
+   "score": 1.5,
    "impact_reason": "Main drivers: Action(s) taken or orders passed; Action(s) taken or orders passed.",
    "days": 30,
    "items": [
@@ -1282,6 +1257,17 @@
      "text": "ICICI Lombard General Insurance Company Limited has informed the Exchange about Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
      "source": "NSE corporate filing",
      "link": "https://nsearchives.nseindia.in/corporate/ICICIGI_16122026111944_SE_Intimation_West_Bengal_FY2022-23.pdf",
+     "sentiment": "POSITIVE",
+     "age": null
+    },
+    {
+     "symbol": "ICICIGI",
+     "date": "02-Dec-202",
+     "type": "Order / contract",
+     "title": "Action(s) taken or orders passed",
+     "text": "ICICI Lombard General Insurance Company Limited has informed the Exchange about Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+     "source": "NSE corporate filing",
+     "link": "https://nsearchives.nseindia.in/corporate/ICICIGI_02122026151254_SE_Intimation_Uttarakhand_FY_2022-23.pdf",
      "sentiment": "POSITIVE",
      "age": null
     },
@@ -1432,12 +1418,12 @@
     },
     {
      "symbol": "LT",
-     "date": "01-Dec-202",
+     "date": "02-Dec-202",
      "type": "Order / contract",
      "title": "Bagging/Receiving of orders/contracts",
      "text": "Larsen & Toubro Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
      "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/PAM_01122026104052_PressRelease01122026.pdf",
+     "link": "https://nsearchives.nseindia.in/corporate/PAM_02122026112330_PressRelease02122026-1.pdf",
      "sentiment": "POSITIVE",
      "age": null
     },
@@ -1498,6 +1484,17 @@
      "text": "FSN E Commerce Ventures Limited has informed the Exchange regarding a press release dated December 15, 2026, titled \"Press release issued by the Company titled \"Nykaa Expands House of Nykaa Portfolio with a majority stake in Deepika Padukon",
      "source": "NSE corporate filing",
      "link": "https://nsearchives.nseindia.in/corporate/NYKAA_15122026205313_NykaaPressRelease82E.pdf",
+     "sentiment": "NEUTRAL",
+     "age": null
+    },
+    {
+     "symbol": "NYKAA",
+     "date": "02-Dec-202",
+     "type": "Corporate action",
+     "title": "General Updates",
+     "text": "FSN E Commerce Ventures Limited has informed the Exchange about completion of transaction for acquisition of 82% shareholding on a fully diluted basis in Simply Nam Beauty Private Limited",
+     "source": "NSE corporate filing",
+     "link": "https://nsearchives.nseindia.in/corporate/NYKAA_02122026142900_IntimationToSESimplyNam.pdf",
      "sentiment": "NEUTRAL",
      "age": null
     },
@@ -1576,7 +1573,7 @@
   },
   "GLAXO": {
    "impact": "POSITIVE",
-   "score": 1.5,
+   "score": 1.0,
    "impact_reason": "Main drivers: Action(s) taken or orders passed; Shareholders meeting.",
    "days": 30,
    "items": [
@@ -1610,17 +1607,6 @@
      "text": "GlaxoSmithKline Pharmaceuticals Limited has informed the Exchange about Action(s) taken or orders passed",
      "source": "NSE corporate filing",
      "link": "https://nsearchives.nseindia.in/corporate/GLAXO1924_15122026191933_Disclosure_under_Regualtion_30_-_Karnataka_FY_2022-23.pdf",
-     "sentiment": "POSITIVE",
-     "age": null
-    },
-    {
-     "symbol": "GLAXO",
-     "date": "01-Dec-202",
-     "type": "Order / contract",
-     "title": "Action(s) taken or orders passed",
-     "text": "GlaxoSmithKline Pharmaceuticals Limited has informed the Exchange about Action(s) taken or orders passed",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/GLAXO1924_01122026171511_Disclosure_under_Regulation_30.pdf",
      "sentiment": "POSITIVE",
      "age": null
     },
@@ -1852,8 +1838,8 @@
   },
   "ZEEL": {
    "impact": "POSITIVE",
-   "score": 1.5,
-   "impact_reason": "Main drivers: General Updates; Public Announcement - Buyback of Shares.",
+   "score": 1.0,
+   "impact_reason": "Main drivers: General Updates; Post Buyback Public Announcement.",
    "days": 30,
    "items": [
     {
@@ -1864,17 +1850,6 @@
      "text": "Zee Entertainment Enterprises Limited has informed the Exchange about Clarification in respect of the Letter of Offer dated November 27, 2026 pertaining to the buyback of Equity Shares",
      "source": "NSE corporate filing",
      "link": "https://nsearchives.nseindia.in/corporate/ZEEL_30112026160545_ClarificationLetterSettlementDatesigned.pdf",
-     "sentiment": "POSITIVE",
-     "age": null
-    },
-    {
-     "symbol": "ZEEL",
-     "date": "16-Nov-202",
-     "type": "Corporate action",
-     "title": "Public Announcement - Buyback of Shares",
-     "text": "Zee Entertainment Enterprises Limited has informed the Exchange about Submission of Public Announcement for Buyback of equity shares",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/ZEEL_16112026171354_SEIntimationPA16NovBBsigned.pdf",
      "sentiment": "POSITIVE",
      "age": null
     },
@@ -2021,7 +1996,7 @@
   },
   "KPIL": {
    "impact": "VERY POSITIVE",
-   "score": 2.5,
+   "score": 2.0,
    "impact_reason": "Main drivers: Action(s) taken or orders passed; Bagging/Receiving of orders/contracts.",
    "days": 30,
    "items": [
@@ -2033,17 +2008,6 @@
      "text": "Kalpataru Projects International Limited has informed the Exchange about Action(s) taken or orders passed",
      "source": "NSE corporate filing",
      "link": "https://nsearchives.nseindia.in/corporate/KALPATPOWR_18112026114540_SEintimation_18112026.pdf",
-     "sentiment": "POSITIVE",
-     "age": null
-    },
-    {
-     "symbol": "KPIL",
-     "date": "16-Nov-202",
-     "type": "Order / contract",
-     "title": "Bagging/Receiving of orders/contracts",
-     "text": "Kalpataru Projects International Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/KALPATPOWR_16112026084614_SEIntimationPR16112026s.pdf",
      "sentiment": "POSITIVE",
      "age": null
     },
@@ -2083,8 +2047,8 @@
    ]
   },
   "TATASTEEL": {
-   "impact": "NEUTRAL",
-   "score": 0.0,
+   "impact": "NEGATIVE",
+   "score": -1.0,
    "impact_reason": "Main drivers: Amalgamation/Merger; Scheme of Arrangement.",
    "days": 30,
    "items": [
@@ -2189,24 +2153,24 @@
     },
     {
      "symbol": "TATASTEEL",
-     "date": "01-Dec-202",
-     "type": "Corporate action",
-     "title": "General Updates",
-     "text": "Tata Steel Limited has informed the Exchange about Termination of SPA entered on November 22, 2026 for sale of stake of Tata Steel Colors Private Limited to APL Apollo Tubes Limited",
+     "date": "02-Dec-202",
+     "type": "Governance / regulatory",
+     "title": "Resignation of Director/KMP/SMP",
+     "text": "Tata Steel Limited has informed the Exchange about Resignation of Director/KMP/SMP",
      "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/NIDHIFADNAVIS_01122026175644_OUTCOME_OF_BM_SIGNED.pdf",
-     "sentiment": "NEUTRAL",
+     "link": "https://nsearchives.nseindia.in/corporate/TATASTEEL_ROID_105526_KMP_Doc.zip",
+     "sentiment": "NEGATIVE",
      "age": null
     },
     {
      "symbol": "TATASTEEL",
-     "date": "01-Dec-202",
-     "type": "Corporate action",
-     "title": "Acquisition",
-     "text": "Tata Steel Limited has informed the Exchange about Amendment to SPA entered on November 23, 2026 executed between Tata Steel Limited, S Gupta Holding Private Limited and APL Apollo Tubes Limited",
+     "date": "02-Dec-202",
+     "type": "Governance / regulatory",
+     "title": "Resignation of Director/KMP/SMP",
+     "text": "Tata Steel Limited has informed the Exchange about Resignation of Director/KMP/SMP",
      "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/NIDHIFADNAVIS_01122026173747_OUTCOME_OF_BM_SIGNED.pdf",
-     "sentiment": "NEUTRAL",
+     "link": "https://nsearchives.nseindia.in/corporate/TATASTEEL_ROID_105523_KMP_Doc.zip",
+     "sentiment": "NEGATIVE",
      "age": null
     },
     {
@@ -2263,12 +2227,12 @@
     },
     {
      "symbol": "KIMS",
-     "date": "01-Dec-202",
+     "date": "02-Dec-202",
      "type": "Corporate action",
-     "title": "Amalgamation/Merger",
-     "text": "Krishna Institute of Medical Sciences Limited has informed the Exchange about Amalgamation/Merger",
+     "title": "General Updates",
+     "text": "Krishna Institute of Medical Sciences Limited has informed the Exchange about  Acquisition",
      "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/KIMS_01122026204420_Disclosure_on_Associate_Merger_with_Subsidiary__1_.pdf",
+     "link": "https://nsearchives.nseindia.in/corporate/KIMS_02122026235245_dis_new.pdf",
      "sentiment": "NEUTRAL",
      "age": null
     },
@@ -2416,28 +2380,6 @@
      "link": "https://nsearchives.nseindia.in/corporate/CHOICE_01122026193701_Upload.pdf",
      "sentiment": "NEUTRAL",
      "age": null
-    },
-    {
-     "symbol": "CHOICEIN",
-     "date": "01-Dec-202",
-     "type": "Corporate action",
-     "title": "Agreements",
-     "text": "Execution of Definitive Agreement for Acquisition of Orbis Financial Corporation Limited.",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/CHOICE_01122026193932_Upload.pdf",
-     "sentiment": "NEUTRAL",
-     "age": null
-    },
-    {
-     "symbol": "CHOICEIN",
-     "date": "01-Dec-202",
-     "type": "Corporate action",
-     "title": "General Updates",
-     "text": "Execution of Definitive Agreement for Acquisition of Orbis Financial Corporation Limited.",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/CHOICE_01122026193701_Upload.pdf",
-     "sentiment": "NEUTRAL",
-     "age": null
     }
    ]
   },
@@ -2496,28 +2438,6 @@
      "text": "Dabur India Limited has informed the Exchange about incorporation of wholly owned step-down subsidiary - Dabur Middle East",
      "source": "NSE corporate filing",
      "link": "https://nsearchives.nseindia.in/corporate/DABURA_14122026175722_Dabur_Middle_East.pdf",
-     "sentiment": "NEUTRAL",
-     "age": null
-    },
-    {
-     "symbol": "DABUR",
-     "date": "01-Dec-202",
-     "type": "Corporate action",
-     "title": "Acquisition",
-     "text": "Pursuant to the Scheme of Amalgamation between Sesa Care Private Limited (Transferor company) and Dabur India Limited (the Company), Sesa Care Bangladesh Private Limited, a wholly-owned subsidiary of the Transferor Company incorporated in B",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/DABURA_01122026122402_Bangladesh.pdf",
-     "sentiment": "NEUTRAL",
-     "age": null
-    },
-    {
-     "symbol": "DABUR",
-     "date": "01-Dec-202",
-     "type": "Corporate action",
-     "title": "Amalgamation/Merger",
-     "text": "Update on Effective Date of the Scheme of Amalgamation between Sesa Care Private Limited and Dabur India Limited",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/DABURA_01122026094837_Scan.pdf",
      "sentiment": "NEUTRAL",
      "age": null
     },
@@ -2937,17 +2857,6 @@
      "link": "https://nsearchives.nseindia.in/corporate/UPL_01122026100110_Hytech_Closing_Intimation.pdf",
      "sentiment": "NEUTRAL",
      "age": null
-    },
-    {
-     "symbol": "UPL",
-     "date": "01-Dec-202",
-     "type": "Corporate action",
-     "title": "General Updates",
-     "text": "Update on Acquisition of Misr Hytech Seed International S.A.E., an Egyptian entity by Advanta Holdings B.V",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/UPL_01122026100110_Hytech_Closing_Intimation.pdf",
-     "sentiment": "NEUTRAL",
-     "age": null
     }
    ]
   },
@@ -3015,9 +2924,9 @@
    ]
   },
   "SUNPHARMA": {
-   "impact": "NEGATIVE",
-   "score": -1.5,
-   "impact_reason": "Main drivers: Copy of Newspaper Publication; Resignation of Director/KMP/SMP.",
+   "impact": "NEUTRAL",
+   "score": 0.0,
+   "impact_reason": "Main drivers: Copy of Newspaper Publication; Copy of Newspaper Publication.",
    "days": 30,
    "items": [
     {
@@ -3029,6 +2938,17 @@
      "source": "NSE corporate filing",
      "link": "https://nsearchives.nseindia.in/corporate/SUNSEC_11122026191730_Sun_Organon_Completion_SE_Intimation.pdf",
      "sentiment": "NEUTRAL",
+     "age": null
+    },
+    {
+     "symbol": "SUNPHARMA",
+     "date": "02-Dec-202",
+     "type": "Corporate action",
+     "title": "Copy of Newspaper Publication",
+     "text": "Newspaper Advertisements about transfer of equity shares and unclaimed dividends to the Investor Education and Protection Fund (IEPF)",
+     "source": "NSE corporate filing",
+     "link": "https://nsearchives.nseindia.in/corporate/SUNSEC_02122026171444_SEIntimation_IEPF.pdf",
+     "sentiment": "POSITIVE",
      "age": null
     },
     {
@@ -3063,34 +2983,12 @@
      "link": "https://nsearchives.nseindia.in/corporate/SUNSEC_01122026154550_SEIntimationforresignationofSMP.pdf",
      "sentiment": "NEGATIVE",
      "age": null
-    },
-    {
-     "symbol": "SUNPHARMA",
-     "date": "01-Dec-202",
-     "type": "Governance / regulatory",
-     "title": "Resignation of Director/KMP/SMP",
-     "text": "Sun Pharmaceutical Industries Limited has informed the Exchange about Resignation of Director/KMP/SMP",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/SUNPHARMA_ROID_105447_KMP_Doc.zip",
-     "sentiment": "NEGATIVE",
-     "age": null
-    },
-    {
-     "symbol": "SUNPHARMA",
-     "date": "01-Dec-202",
-     "type": "Governance / regulatory",
-     "title": "Change in Management",
-     "text": "Resignation of Senior Management Personnel",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/SUNSEC_01122026154550_SEIntimationforresignationofSMP.pdf",
-     "sentiment": "NEGATIVE",
-     "age": null
     }
    ]
   },
   "CROMPTON": {
    "impact": "VERY POSITIVE",
-   "score": 4.5,
+   "score": 3.5,
    "impact_reason": "Main drivers: Action(s) taken or orders passed; Action(s) taken or orders passed.",
    "days": 30,
    "items": [
@@ -3195,13 +3093,13 @@
     },
     {
      "symbol": "CROMPTON",
-     "date": "01-Dec-202",
-     "type": "Order / contract",
-     "title": "Action(s) taken or orders passed",
-     "text": "Crompton Greaves Consumer Electricals Limited has informed the Exchange about Action(s) taken or orders passed",
+     "date": "02-Dec-202",
+     "type": "Governance / regulatory",
+     "title": "Resignation of Director/KMP/SMP",
+     "text": "Crompton Greaves Consumer Electricals Limited has informed the Exchange about Resignation of Director/KMP/SMP",
      "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/Crompton123_01122026183156_LODR-GST-Order.pdf",
-     "sentiment": "POSITIVE",
+     "link": "https://nsearchives.nseindia.in/corporate/CROMPTON_ROID_105525_KMP_Doc.zip",
+     "sentiment": "NEGATIVE",
      "age": null
     },
     {
@@ -3218,8 +3116,8 @@
    ]
   },
   "ITI": {
-   "impact": "POSITIVE",
-   "score": 1.5,
+   "impact": "VERY POSITIVE",
+   "score": 2.0,
    "impact_reason": "Main drivers: Spurt in Volume; Spurt in Volume.",
    "days": 30,
    "items": [
@@ -3254,6 +3152,17 @@
      "source": "NSE corporate filing",
      "link": "-",
      "sentiment": "NEUTRAL",
+     "age": null
+    },
+    {
+     "symbol": "ITI",
+     "date": "02-Dec-202",
+     "type": "Order / contract",
+     "title": "Press Release",
+     "text": "ITI Limited has informed the Exchange regarding a press release dated December 02, 2026, titled \"ITI Limited Wins Rs.284.93 Cr. Order from KPTCL\".",
+     "source": "NSE corporate filing",
+     "link": "https://nsearchives.nseindia.in/corporate/ITI_02122026153214_SE_Intimation_Press_Release_Signed.pdf",
+     "sentiment": "POSITIVE",
      "age": null
     },
     {
@@ -3792,7 +3701,7 @@
   },
   "RAMCOCEM": {
    "impact": "POSITIVE",
-   "score": 1.5,
+   "score": 1.0,
    "impact_reason": "Main drivers: Amalgamation/Merger; Amalgamation/Merger.",
    "days": 30,
    "items": [
@@ -3815,17 +3724,6 @@
      "text": "The Ramco Cements Limited has informed the Exchange about the receipt of certified true copy of the order from the Honourable National Company Law Tribunal, Chennai Bench in the matter of the Scheme of Amalgamation of Ramco Windfarms Limite",
      "source": "NSE corporate filing",
      "link": "https://nsearchives.nseindia.in/corporate/RAMCOCEM_08122026121053_sesctcrwf.pdf",
-     "sentiment": "POSITIVE",
-     "age": null
-    },
-    {
-     "symbol": "RAMCOCEM",
-     "date": "01-Dec-202",
-     "type": "Order / contract",
-     "title": "Amalgamation/Merger",
-     "text": "The Ramco Cements Limited has informed the Exchange about Pronouncement of order by the Honourable National Company Law Tribunal, Chennai Bench in the matter of Scheme of Amalgamation of Ramco Windfarms Limited with The Ramco Cements Limite",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/RAMCOCEM_01122026124255_secom.pdf",
      "sentiment": "POSITIVE",
      "age": null
     },
@@ -4183,12 +4081,12 @@
     },
     {
      "symbol": "CESC",
-     "date": "01-Dec-202",
+     "date": "02-Dec-202",
      "type": "Order / contract",
      "title": "Awarding of order(s)/contract(s)",
      "text": "CESC Limited has informed the Exchange about Awarding of order(s)/contract(s)",
      "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/CESC_01122026193054_1.pdf",
+     "link": "https://nsearchives.nseindia.in/corporate/CESC_02122026231430_1.pdf",
      "sentiment": "POSITIVE",
      "age": null
     },
@@ -4772,7 +4670,7 @@
   },
   "ACMESOLAR": {
    "impact": "NEUTRAL",
-   "score": 0.5,
+   "score": 0.0,
    "impact_reason": "Main drivers: Copy of Newspaper Publication; Shareholders meeting.",
    "days": 30,
    "items": [
@@ -4817,17 +4715,6 @@
      "text": "Acme Solar Holdings Limited has informed the Exchange about execution of Power Purchase Agreement. Press release is also enclosed",
      "source": "NSE corporate filing",
      "link": "https://nsearchives.nseindia.in/corporate/ACME122002_18112026084007_Intimation18112026.pdf",
-     "sentiment": "POSITIVE",
-     "age": null
-    },
-    {
-     "symbol": "ACMESOLAR",
-     "date": "16-Nov-202",
-     "type": "Order / contract",
-     "title": "Bagging/Receiving of orders/contracts",
-     "text": "Acme Solar Holdings Limited has informed the Exchange about Execution of Power Purchase Agreement",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/ACME122002_16112026223918_Intimation16112026.pdf",
      "sentiment": "POSITIVE",
      "age": null
     },
@@ -5149,7 +5036,7 @@
      "source": "NSE bulk deals file",
      "link": "https://nsearchives.nseindia.com/content/equities/bulk.csv",
      "sentiment": "VERY POSITIVE",
-     "age": 0
+     "age": 1
     },
     {
      "symbol": "APLAPOLLO",
@@ -5178,28 +5065,6 @@
      "text": "Brainbees Solutions Limited has informed the Exchange about completion of process of acquisition of Swara Corp.",
      "source": "NSE corporate filing",
      "link": "https://nsearchives.nseindia.in/corporate/BRAINBEES_17112026182535_DisclosureunderRegulation30_Update_SwaraCorp.pdf",
-     "sentiment": "NEUTRAL",
-     "age": null
-    },
-    {
-     "symbol": "FIRSTCRY",
-     "date": "16-Nov-202",
-     "type": "Results",
-     "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
-     "text": "Brainbees Solutions Limited has informed the Exchange about Audio-video recording of Earnings Call for the quarter and half year ended September 30, 2026 results",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/BRAINBEES_16112026233617_InvestorsMeetOutcome16112026.pdf",
-     "sentiment": "NEUTRAL",
-     "age": null
-    },
-    {
-     "symbol": "FIRSTCRY",
-     "date": "16-Nov-202",
-     "type": "Results",
-     "title": "Copy of Newspaper Publication",
-     "text": "Brainbees Solutions Limited has informed the Exchange about publication of un-audited Financial Results of Brainbees Solutions Limited for the quarter and half year ended September 30, 2026, in the newspapers",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/BRAINBEES_16112026154302_NewspaperAdvertisement.pdf",
      "sentiment": "NEUTRAL",
      "age": null
     },
@@ -5247,9 +5112,9 @@
    ]
   },
   "SIGNATURE": {
-   "impact": "NEGATIVE",
-   "score": -1.0,
-   "impact_reason": "Main drivers: Shareholders meeting; Shareholders meeting.",
+   "impact": "NEUTRAL",
+   "score": -0.5,
+   "impact_reason": "Main drivers: Shareholders meeting.",
    "days": 30,
    "items": [
     {
@@ -5272,17 +5137,6 @@
      "source": "NSE corporate filing",
      "link": "https://nsearchives.nseindia.in/corporate/SGLOBAL_04122026182354_reg30incorporationsigned.pdf",
      "sentiment": "NEUTRAL",
-     "age": null
-    },
-    {
-     "symbol": "SIGNATURE",
-     "date": "01-Dec-202",
-     "type": "Governance / regulatory",
-     "title": "Shareholders meeting",
-     "text": "Signatureglobal (India) Limited has informed the Exchange regarding Notice of Postal Ballot",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/SGLOBAL_01122026200030_covpbnoticesigned.pdf",
-     "sentiment": "NEGATIVE",
      "age": null
     },
     {
@@ -5364,17 +5218,6 @@
      "text": "Tata Capital Limited has submitted the Exchange a copy Srutinizers report of  Postal Ballot. Further, the company has informed the Exchange regarding voting results.",
      "source": "NSE corporate filing",
      "link": "https://nsearchives.nseindia.in/corporate/TATACAPITAL_07122026170818_PostalBallotvotingresultsDec2026Signed.pdf",
-     "sentiment": "NEUTRAL",
-     "age": null
-    },
-    {
-     "symbol": "TATACAP",
-     "date": "01-Dec-202",
-     "type": "Corporate action",
-     "title": "General Updates",
-     "text": "Tata Capital Limited has informed the Exchange regarding Disclosure under Regulation 30 of SEBI Listing Regulations with respect to acquisition.",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/TATACAPITAL_01122026185022_SEIntimationRBIApprovalSigned.pdf",
      "sentiment": "NEUTRAL",
      "age": null
     },
@@ -6038,8 +5881,8 @@
    ]
   },
   "BOSCHLTD": {
-   "impact": "NEGATIVE",
-   "score": -1.0,
+   "impact": "NEUTRAL",
+   "score": -0.5,
    "impact_reason": "Main drivers: Record Date; Copy of Newspaper Publication.",
    "days": 30,
    "items": [
@@ -6073,17 +5916,6 @@
      "text": "Bosch Limited has informed the Exchange about Copy of Newspaper Publication of notice of postal ballot Nov 2026",
      "source": "NSE corporate filing",
      "link": "https://nsearchives.nseindia.in/corporate/BOSCHLTD2024_17112026161011_LettertoexchangenewspaperADNov26.pdf",
-     "sentiment": "NEGATIVE",
-     "age": null
-    },
-    {
-     "symbol": "BOSCHLTD",
-     "date": "16-Nov-202",
-     "type": "Governance / regulatory",
-     "title": "Shareholders meeting",
-     "text": "Bosch Limited has informed the Exchange regarding Notice of Postal Ballot",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/BOSCHLTD2024_16112026110910_L2SEPostalballotNotice06112026.pdf",
      "sentiment": "NEGATIVE",
      "age": null
     },
@@ -6151,7 +5983,7 @@
   },
   "TECHM": {
    "impact": "POSITIVE",
-   "score": 1.5,
+   "score": 1.0,
    "impact_reason": "Main drivers: Record Date; Allotment of Securities.",
    "days": 30,
    "items": [
@@ -6197,17 +6029,6 @@
      "source": "NSE corporate filing",
      "link": "https://nsearchives.nseindia.in/corporate/Apekshakhemka_04122026102548_Stock_Exchange_Intimation-03122026F_S.pdf",
      "sentiment": "NEUTRAL",
-     "age": null
-    },
-    {
-     "symbol": "TECHM",
-     "date": "01-Dec-202",
-     "type": "Corporate action",
-     "title": "Allotment of Securities",
-     "text": "Tech Mahindra Limited has informed the Exchange regarding allotment of 980655356 securities pursuant to Bonus at its meeting held on 1 December 2026",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/Apekshakhemka_01122026172240_Intimation_allotmentofbonusequitysharesS.pdf",
-     "sentiment": "POSITIVE",
      "age": null
     },
     {
@@ -6394,7 +6215,7 @@
   },
   "TECHNOE": {
    "impact": "POSITIVE",
-   "score": 1.0,
+   "score": 1.5,
    "impact_reason": "Main drivers: Spurt in Volume; Spurt in Volume.",
    "days": 30,
    "items": [
@@ -6406,6 +6227,17 @@
      "text": "Significant increase in volume has been observed in Techno Electric & Engineering Company Limited. The Exchange, in order to ensure that investors have latest relevant information about the company and to inform the market place so that the",
      "source": "NSE corporate filing",
      "link": "https://nsearchives.nseindia.in/corporate/TECHNOE_03122026125038_Clarification03122026.pdf",
+     "sentiment": "POSITIVE",
+     "age": null
+    },
+    {
+     "symbol": "TECHNOE",
+     "date": "02-Dec-202",
+     "type": "Order / contract",
+     "title": "Spurt in Volume",
+     "text": "Significant increase in volume has been observed in Techno Electric & Engineering Company Limited. The Exchange, in order to ensure that investors have latest relevant information about the company and to inform the market place so that the",
+     "source": "NSE corporate filing",
+     "link": "-",
      "sentiment": "POSITIVE",
      "age": null
     },
@@ -6487,15 +6319,37 @@
      "link": "https://nsearchives.nseindia.in/corporate/PCBL_02122026184620_Votingresultsofpostalballot.pdf",
      "sentiment": "NEUTRAL",
      "age": null
+    },
+    {
+     "symbol": "PCBL",
+     "date": "02-Dec-202",
+     "type": "Results",
+     "title": "Shareholders meeting",
+     "text": "PCBL Chemical Limited has submitted the Exchange a copy of Srutinizers report of  Postal Ballot. Further, the company has informed the Exchange regarding voting results- Re-appointment of Mr. Tharavanat Chandrasekharan Suseelkumar (T. C. Su",
+     "source": "NSE corporate filing",
+     "link": "https://nsearchives.nseindia.in/corporate/PCBL_02122026184620_Votingresultsofpostalballot.pdf",
+     "sentiment": "NEUTRAL",
+     "age": null
     }
    ]
   },
   "INDIGO": {
-   "impact": "NEUTRAL",
-   "score": 0.5,
-   "impact_reason": "Main drivers: Action(s) taken or orders passed.",
+   "impact": "POSITIVE",
+   "score": 1.0,
+   "impact_reason": "Main drivers: Action(s) taken or orders passed; Action(s) taken or orders passed.",
    "days": 30,
    "items": [
+    {
+     "symbol": "INDIGO",
+     "date": "02-Dec-202",
+     "type": "Order / contract",
+     "title": "Action(s) taken or orders passed",
+     "text": "InterGlobe Aviation Limited has informed the Exchange about Action(s) taken or orders passed",
+     "source": "NSE corporate filing",
+     "link": "https://nsearchives.nseindia.in/corporate/Indigo1_02122026181502_Disclosure_DGCAorders.pdf",
+     "sentiment": "POSITIVE",
+     "age": null
+    },
     {
      "symbol": "INDIGO",
      "date": "02-Dec-202",
@@ -6510,11 +6364,33 @@
    ]
   },
   "AIAENG": {
-   "impact": "POSITIVE",
-   "score": 1.0,
+   "impact": "VERY POSITIVE",
+   "score": 2.0,
    "impact_reason": "Main drivers: Action(s) taken or orders passed; Action(s) initiated or orders passed.",
    "days": 30,
    "items": [
+    {
+     "symbol": "AIAENG",
+     "date": "02-Dec-202",
+     "type": "Order / contract",
+     "title": "Action(s) taken or orders passed",
+     "text": "AIA Engineering Limited has informed the Exchange about Action(s) taken or orders passed",
+     "source": "NSE corporate filing",
+     "link": "https://nsearchives.nseindia.in/corporate/AIAENG_02122026175102_IntimationtoSE.pdf",
+     "sentiment": "POSITIVE",
+     "age": null
+    },
+    {
+     "symbol": "AIAENG",
+     "date": "02-Dec-202",
+     "type": "Order / contract",
+     "title": "Action(s) initiated or orders passed",
+     "text": "AIA Engineering Limited has informed the Exchange about Action(s) initiated or orders passed",
+     "source": "NSE corporate filing",
+     "link": "https://nsearchives.nseindia.in/corporate/AIAENG_02122026174227_IntimationtoSE.pdf",
+     "sentiment": "POSITIVE",
+     "age": null
+    },
     {
      "symbol": "AIAENG",
      "date": "02-Dec-202",
@@ -6540,11 +6416,22 @@
    ]
   },
   "IDBI": {
-   "impact": "NEUTRAL",
-   "score": -0.5,
-   "impact_reason": "Main drivers: General Updates.",
+   "impact": "NEGATIVE",
+   "score": -1.0,
+   "impact_reason": "Main drivers: General Updates; General Updates.",
    "days": 30,
    "items": [
+    {
+     "symbol": "IDBI",
+     "date": "02-Dec-202",
+     "type": "Governance / regulatory",
+     "title": "General Updates",
+     "text": "IDBI Bank Limited has informed the Exchange about Notice of proposed Bank strike",
+     "source": "NSE corporate filing",
+     "link": "https://nsearchives.nseindia.in/corporate/MANESHJ_02122026173024_SE_NoticeofStrike_02122026.pdf",
+     "sentiment": "NEGATIVE",
+     "age": null
+    },
     {
      "symbol": "IDBI",
      "date": "02-Dec-202",
@@ -6560,7 +6447,7 @@
   },
   "BSE": {
    "impact": "NEUTRAL",
-   "score": -0.5,
+   "score": 0.0,
    "impact_reason": "Main drivers: Shareholders meeting; Updates.",
    "days": 30,
    "items": [
@@ -6577,12 +6464,12 @@
     },
     {
      "symbol": "BSE",
-     "date": "16-Nov-202",
+     "date": "02-Dec-202",
      "type": "Order / contract",
      "title": "Updates",
-     "text": "BSE Limited has informed the Exchange regarding 'BSE Media Release -  BSE s BANKEX becomes First Indian Sectoral Index Futures Contract Approved by US CFTC for offer and sale in the US'.",
+     "text": "BSE Limited has informed the Exchange regarding 'SEBI Approval for Launch of Derivative Contracts on MSCI BSE India Index'.",
      "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/BSE1_16112026184606_NSEintimation.pdf",
+     "link": "https://nsearchives.nseindia.in/corporate/BSE1_02122026172921_NSEIntimation.pdf",
      "sentiment": "POSITIVE",
      "age": null
     },
@@ -6607,24 +6494,13 @@
      "link": "https://nsearchives.nseindia.in/corporate/BSE1_01122026124142_NSEintimation.pdf",
      "sentiment": "NEGATIVE",
      "age": null
-    },
-    {
-     "symbol": "BSE",
-     "date": "01-Dec-202",
-     "type": "Governance / regulatory",
-     "title": "Change in Management",
-     "text": "BSE Limited has informed the Exchange about resignation and re-designation of Shri Vivek Jain (Key Management Personnel & Senior Management)",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/BSE1_01122026124142_NSEintimation.pdf",
-     "sentiment": "NEGATIVE",
-     "age": null
     }
    ]
   },
   "NH": {
-   "impact": "NEUTRAL",
-   "score": 0.5,
-   "impact_reason": "Main drivers: Amalgamation/Merger.",
+   "impact": "POSITIVE",
+   "score": 1.0,
+   "impact_reason": "Main drivers: Amalgamation/Merger; Amalgamation/Merger.",
    "days": 30,
    "items": [
     {
@@ -6648,6 +6524,17 @@
      "link": "https://nsearchives.nseindia.in/corporate/Narayana_02122026170652_SEINTIMATIONDISCLOSUREOFMERGERORDER.pdf",
      "sentiment": "POSITIVE",
      "age": null
+    },
+    {
+     "symbol": "NH",
+     "date": "02-Dec-202",
+     "type": "Order / contract",
+     "title": "Amalgamation/Merger",
+     "text": "Narayana Hrudayalaya Ltd. has informed the Exchange about Amalgamation/Merger - Filing of the Order of the Hon ble National Company Law Tribunal, Bengaluru Bench sanctioning the Scheme of Arrangement between Meridian Medical Research and Ho",
+     "source": "NSE corporate filing",
+     "link": "https://nsearchives.nseindia.in/corporate/Narayana_02122026170652_SEINTIMATIONDISCLOSUREOFMERGERORDER.pdf",
+     "sentiment": "POSITIVE",
+     "age": null
     }
    ]
   },
@@ -6657,6 +6544,17 @@
    "impact_reason": "No strong positive or negative items in the last 30 days.",
    "days": 30,
    "items": [
+    {
+     "symbol": "TATATECH",
+     "date": "02-Dec-202",
+     "type": "Results",
+     "title": "Updates",
+     "text": "Tata Technologies Limited has informed the Exchange regarding 'Clarification on Machine Readable Form / Legible copy of Financial Results submitted for the period ended September 30, 2026'.",
+     "source": "NSE corporate filing",
+     "link": "https://nsearchives.nseindia.in/corporate/TTLNSE_02122026164237_Outcome_of_Board_Meeting_for_Q2_FY26-27_with_clarification_s.pdf",
+     "sentiment": "NEUTRAL",
+     "age": null
+    },
     {
      "symbol": "TATATECH",
      "date": "02-Dec-202",
@@ -6708,15 +6606,48 @@
      "link": "-",
      "sentiment": "NEUTRAL",
      "age": null
+    },
+    {
+     "symbol": "BPCL",
+     "date": "02-Dec-202",
+     "type": "Corporate action",
+     "title": "News Verification",
+     "text": "The Exchange has sought clarification from Bharat Petroleum Corporation Limited with respect to recent news item captioned BPCL explores sale of up to 40% stake in Andhra refinery, in talks with Saudi Aramco to sell 20% stake.  The response",
+     "source": "NSE corporate filing",
+     "link": "https://nsearchives.nseindia.in/corporate/BPCL22_02122026160943_stexrumourverificationreply021226-NSEsd.pdf",
+     "sentiment": "NEUTRAL",
+     "age": null
+    },
+    {
+     "symbol": "BPCL",
+     "date": "02-Dec-202",
+     "type": "Corporate action",
+     "title": "News Verification",
+     "text": "The Exchange has sought clarification from Bharat Petroleum Corporation Limited with respect to recent news item captioned BPCL explores sale of up to 40% stake in Andhra refinery, in talks with Saudi Aramco to sell 20% stake.  The response",
+     "source": "NSE corporate filing",
+     "link": "-",
+     "sentiment": "NEUTRAL",
+     "age": null
     }
    ]
   },
   "AEGISVOPAK": {
-   "impact": "NEUTRAL",
-   "score": -0.5,
-   "impact_reason": "Main drivers: Shareholders meeting.",
+   "impact": "NEGATIVE",
+   "score": -1.0,
+   "impact_reason": "Main drivers: Shareholders meeting; Shareholders meeting.",
    "days": 30,
    "items": [
+    {
+     "symbol": "AEGISVOPAK",
+     "date": "02-Dec-202",
+     "type": "Governance / regulatory",
+     "title": "Shareholders meeting",
+     "text": "Aegis Vopak Terminals Limited has informed the Exchange regarding Notice of Postal Ballot",
+     "source": "NSE corporate filing",
+     "link": "https://nsearchives.nseindia.in/corporate/AVTL_02122026155414_AVTL_Postal_Ballot_Notice_Signed.pdf",
+     "sentiment": "NEGATIVE",
+     "age": null
+    },
     {
      "symbol": "AEGISVOPAK",
      "date": "02-Dec-202",
@@ -6731,11 +6662,22 @@
    ]
   },
   "IOB": {
-   "impact": "NEUTRAL",
-   "score": -0.5,
-   "impact_reason": "Main drivers: General Updates.",
+   "impact": "NEGATIVE",
+   "score": -1.0,
+   "impact_reason": "Main drivers: General Updates; General Updates.",
    "days": 30,
    "items": [
+    {
+     "symbol": "IOB",
+     "date": "02-Dec-202",
+     "type": "Governance / regulatory",
+     "title": "General Updates",
+     "text": "Indian Overseas Bank has informed the Exchange about General Updates- Notice of Strike",
+     "source": "NSE corporate filing",
+     "link": "https://nsearchives.nseindia.in/corporate/IOB_02122026150939_STRIKE_DISCLOSURE02122026.pdf",
+     "sentiment": "NEGATIVE",
+     "age": null
+    },
     {
      "symbol": "IOB",
      "date": "02-Dec-202",
@@ -6750,11 +6692,22 @@
    ]
   },
   "POLYCAB": {
-   "impact": "NEUTRAL",
-   "score": -0.5,
-   "impact_reason": "Main drivers: Copy of Newspaper Publication.",
+   "impact": "NEGATIVE",
+   "score": -1.0,
+   "impact_reason": "Main drivers: Copy of Newspaper Publication; Copy of Newspaper Publication.",
    "days": 30,
    "items": [
+    {
+     "symbol": "POLYCAB",
+     "date": "02-Dec-202",
+     "type": "Governance / regulatory",
+     "title": "Copy of Newspaper Publication",
+     "text": "Polycab India Limited has informed the Exchange about Copy of Newspaper Publication regarding notice to shareholders for transfer of equity shares of the company to Investor Education and Protection Fund (IEPF) account",
+     "source": "NSE corporate filing",
+     "link": "https://nsearchives.nseindia.in/corporate/POLYCAB_02122026150726_IntimationtoStockexchange.pdf",
+     "sentiment": "NEGATIVE",
+     "age": null
+    },
     {
      "symbol": "POLYCAB",
      "date": "02-Dec-202",
@@ -6770,7 +6723,7 @@
   },
   "REDINGTON": {
    "impact": "NEUTRAL",
-   "score": 0.0,
+   "score": 0.5,
    "impact_reason": "Main drivers: Shareholders meeting; Press Release.",
    "days": 30,
    "items": [
@@ -6795,12 +6748,23 @@
      "link": "https://nsearchives.nseindia.in/corporate/Abhinandhanan_02122026140024_Press_realse_AWS_SE.pdf",
      "sentiment": "POSITIVE",
      "age": null
+    },
+    {
+     "symbol": "REDINGTON",
+     "date": "02-Dec-202",
+     "type": "Order / contract",
+     "title": "Press Release",
+     "text": "Redington Limited has informed the Exchange regarding a press release titled \"Redington Limited Awarded a 2026 AWS Partner Award\".",
+     "source": "NSE corporate filing",
+     "link": "https://nsearchives.nseindia.in/corporate/Abhinandhanan_02122026140024_Press_realse_AWS_SE.pdf",
+     "sentiment": "POSITIVE",
+     "age": null
     }
    ]
   },
   "CENTRALBK": {
-   "impact": "NEGATIVE",
-   "score": -1.5,
+   "impact": "VERY NEGATIVE",
+   "score": -2.0,
    "impact_reason": "Main drivers: Resignation; Resignation of Director/KMP/SMP.",
    "days": 30,
    "items": [
@@ -6836,15 +6800,37 @@
      "link": "https://nsearchives.nseindia.in/corporate/CENTRALBK_02122026113116_SE_Strike_Notice.pdf",
      "sentiment": "NEGATIVE",
      "age": null
+    },
+    {
+     "symbol": "CENTRALBK",
+     "date": "02-Dec-202",
+     "type": "Governance / regulatory",
+     "title": "General Updates",
+     "text": "Central Bank of India has informed the Exchange about Notice of proposed strike on 03rd December, 2026.",
+     "source": "NSE corporate filing",
+     "link": "https://nsearchives.nseindia.in/corporate/CENTRALBK_02122026113116_SE_Strike_Notice.pdf",
+     "sentiment": "NEGATIVE",
+     "age": null
     }
    ]
   },
   "UCOBANK": {
-   "impact": "NEUTRAL",
-   "score": -0.5,
-   "impact_reason": "Main drivers: Updates.",
+   "impact": "NEGATIVE",
+   "score": -1.0,
+   "impact_reason": "Main drivers: Updates; Updates.",
    "days": 30,
    "items": [
+    {
+     "symbol": "UCOBANK",
+     "date": "02-Dec-202",
+     "type": "Governance / regulatory",
+     "title": "Updates",
+     "text": "UCO Bank has informed the Exchange regarding 'Notice of Strike by AIBEA, BEFI and AIBOA'.",
+     "source": "NSE corporate filing",
+     "link": "https://nsearchives.nseindia.in/corporate/UCOBANK_02122026111155_NSEBSESTRIKE.pdf",
+     "sentiment": "NEGATIVE",
+     "age": null
+    },
     {
      "symbol": "UCOBANK",
      "date": "02-Dec-202",
@@ -6864,28 +6850,6 @@
    "impact_reason": "No strong positive or negative items in the last 30 days.",
    "days": 30,
    "items": [
-    {
-     "symbol": "PWL",
-     "date": "01-Dec-202",
-     "type": "Corporate action",
-     "title": "Updates",
-     "text": "Physicswallah Limited has informed the Exchange regarding 'FAQs on the proposed acquisition of Blackboard E-Learning Private Limited and TeamLease Edtech Limited'.",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/NEAPSPW_01122026213237_IntimAcqFAQSigned.pdf",
-     "sentiment": "NEUTRAL",
-     "age": null
-    },
-    {
-     "symbol": "PWL",
-     "date": "01-Dec-202",
-     "type": "Corporate action",
-     "title": "Acquisition",
-     "text": "Physicswallah Limited has informed the exchange regarding acquisition of Blackboard E-Learning Private Limited and TeamLease Edtech Limited.",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/NEAPSPW_01122026202834_IntimationAcquisitionsSigned.pdf",
-     "sentiment": "NEUTRAL",
-     "age": null
-    },
     {
      "symbol": "PWL",
      "date": "01-Dec-202",
@@ -6937,23 +6901,12 @@
      "link": "https://nsearchives.nseindia.in/corporate/SHRIPISTON_01122026212725_SUNSUREINTIMATIONFINAL.pdf",
      "sentiment": "NEUTRAL",
      "age": null
-    },
-    {
-     "symbol": "SHRIPISTON",
-     "date": "01-Dec-202",
-     "type": "Corporate action",
-     "title": "Acquisition",
-     "text": "SPR Auto Technologies Limited has informed the Exchange about Acquisition-Update on Investment by way of Subscription to Equity Shares for group captive solar power project",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/SHRIPISTON_01122026212725_SUNSUREINTIMATIONFINAL.pdf",
-     "sentiment": "NEUTRAL",
-     "age": null
     }
    ]
   },
   "TITAGARH": {
-   "impact": "VERY POSITIVE",
-   "score": 2.0,
+   "impact": "POSITIVE",
+   "score": 1.5,
    "impact_reason": "Main drivers: Press Release; Bagging/Receiving of orders/contracts.",
    "days": 30,
    "items": [
@@ -6989,48 +6942,15 @@
      "link": "https://nsearchives.nseindia.in/corporate/TWL_01122026212505_IntimationtoSEChangeinPuneMetroContractCondition.pdf",
      "sentiment": "POSITIVE",
      "age": null
-    },
-    {
-     "symbol": "TITAGARH",
-     "date": "01-Dec-202",
-     "type": "Order / contract",
-     "title": "General Updates",
-     "text": "TITAGARH RAIL SYSTEMS LIMITED has informed the Exchange about Activation of Comprehensive Annual Maintenance Contract for Pune Metro Rail Project",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/TWL_01122026212505_IntimationtoSEChangeinPuneMetroContractCondition.pdf",
-     "sentiment": "POSITIVE",
-     "age": null
     }
    ]
   },
   "POONAWALLA": {
-   "impact": "NEGATIVE",
-   "score": -1.0,
-   "impact_reason": "Main drivers: Shareholders meeting; Shareholders meeting.",
+   "impact": "NEUTRAL",
+   "score": -0.5,
+   "impact_reason": "Main drivers: Shareholders meeting.",
    "days": 30,
    "items": [
-    {
-     "symbol": "POONAWALLA",
-     "date": "16-Nov-202",
-     "type": "Results",
-     "title": "Shareholders meeting",
-     "text": "Poonawalla Fincorp Limited has submitted the Exchange a copy Srutinizers report of  Postal Ballot. Further, the company has informed the Exchange regarding voting results.",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/PFLROHIT_16112026194910_SEIntimationOutcomeofPBResults16112026.pdf",
-     "sentiment": "NEUTRAL",
-     "age": null
-    },
-    {
-     "symbol": "POONAWALLA",
-     "date": "01-Dec-202",
-     "type": "Governance / regulatory",
-     "title": "Shareholders meeting",
-     "text": "Poonawalla Fincorp Limited has informed the Exchange regarding Notice of Postal Ballot",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/POONAWALLA_01122026203203_PB_Notice_01122026_final.pdf",
-     "sentiment": "NEGATIVE",
-     "age": null
-    },
     {
      "symbol": "POONAWALLA",
      "date": "01-Dec-202",
@@ -7050,17 +6970,6 @@
    "impact_reason": "No strong positive or negative items in the last 30 days.",
    "days": 30,
    "items": [
-    {
-     "symbol": "TARIL",
-     "date": "01-Dec-202",
-     "type": "Results",
-     "title": "Clarification - Financial Results",
-     "text": "The Exchange has sought clarification from Transformers And Rectifiers (India) Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis",
-     "source": "NSE corporate filing",
-     "link": "-",
-     "sentiment": "NEUTRAL",
-     "age": null
-    },
     {
      "symbol": "TARIL",
      "date": "01-Dec-202",
@@ -7112,17 +7021,6 @@
      "link": "https://nsearchives.nseindia.in/corporate/PAYTM_01122026190445_SEDisclosureDecember2026.pdf",
      "sentiment": "NEUTRAL",
      "age": null
-    },
-    {
-     "symbol": "PAYTM",
-     "date": "01-Dec-202",
-     "type": "Corporate action",
-     "title": "General Updates",
-     "text": "One 97 Communications Limited has informed the Exchange about Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015: Resilient to further reduce stake (held under OCD agreement with Antfi",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/PAYTM_01122026190445_SEDisclosureDecember2026.pdf",
-     "sentiment": "NEUTRAL",
-     "age": null
     }
    ]
   },
@@ -7142,23 +7040,12 @@
      "link": "-",
      "sentiment": "NEUTRAL",
      "age": null
-    },
-    {
-     "symbol": "GMDCLTD",
-     "date": "01-Dec-202",
-     "type": "Results",
-     "title": "Clarification - Financial Results",
-     "text": "The Exchange has sought clarification from Gujarat Mineral Development Corporation Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On b",
-     "source": "NSE corporate filing",
-     "link": "-",
-     "sentiment": "NEUTRAL",
-     "age": null
     }
    ]
   },
   "WELCORP": {
-   "impact": "POSITIVE",
-   "score": 1.0,
+   "impact": "NEUTRAL",
+   "score": 0.5,
    "impact_reason": "Main drivers: Bagging/Receiving of orders/contracts; Shareholders meeting.",
    "days": 30,
    "items": [
@@ -7194,37 +7081,15 @@
      "link": "https://nsearchives.nseindia.in/corporate/WELCORP_01122026185110_SEDisclosureEPICOrdersigned.pdf",
      "sentiment": "POSITIVE",
      "age": null
-    },
-    {
-     "symbol": "WELCORP",
-     "date": "01-Dec-202",
-     "type": "Order / contract",
-     "title": "Bagging/Receiving of orders/contracts",
-     "text": "Welspun Corp Limited has informed the Exchange about Signing of Multiple Contracts with Saudi Arabian Oil Co. (Aramco) announced by the Company s associate Company viz. East Pipes Integrated Company for Industry, KSA",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/WELCORP_01122026185110_SEDisclosureEPICOrdersigned.pdf",
-     "sentiment": "POSITIVE",
-     "age": null
     }
    ]
   },
   "MAHABANK": {
-   "impact": "NEGATIVE",
-   "score": -1.0,
-   "impact_reason": "Main drivers: General Updates; General Updates.",
+   "impact": "NEUTRAL",
+   "score": -0.5,
+   "impact_reason": "Main drivers: General Updates.",
    "days": 30,
    "items": [
-    {
-     "symbol": "MAHABANK",
-     "date": "01-Dec-202",
-     "type": "Governance / regulatory",
-     "title": "General Updates",
-     "text": "Bank of Maharashtra has informed the Exchange about Notice of Strike",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/MAHABANK_01122026173625_Notice_of_Proposed_Bank_Strike.pdf",
-     "sentiment": "NEGATIVE",
-     "age": null
-    },
     {
      "symbol": "MAHABANK",
      "date": "01-Dec-202",
@@ -7239,22 +7104,11 @@
    ]
   },
   "RELIANCE": {
-   "impact": "POSITIVE",
-   "score": 1.0,
-   "impact_reason": "Main drivers: Action(s) taken or orders passed; Action(s) taken or orders passed.",
+   "impact": "NEUTRAL",
+   "score": 0.5,
+   "impact_reason": "Main drivers: Action(s) taken or orders passed.",
    "days": 30,
    "items": [
-    {
-     "symbol": "RELIANCE",
-     "date": "01-Dec-202",
-     "type": "Order / contract",
-     "title": "Action(s) taken or orders passed",
-     "text": "Reliance Industries Limited has informed the Exchange about Action(s) taken or orders passed",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/Bparekh_01122026162251_RIL_SE_011226.pdf",
-     "sentiment": "POSITIVE",
-     "age": null
-    },
     {
      "symbol": "RELIANCE",
      "date": "01-Dec-202",
@@ -7284,23 +7138,12 @@
      "link": "https://nsearchives.nseindia.in/corporate/AEGISCHEM_01122026121009_ALL_Outcome_BM_01122026_s.pdf",
      "sentiment": "NEUTRAL",
      "age": null
-    },
-    {
-     "symbol": "AEGISLOG",
-     "date": "01-Dec-202",
-     "type": "Corporate action",
-     "title": "Acquisition",
-     "text": "Aegis Logistics Limited has informed the Exchange about Investment in Aegis Logistics International Pte. Ltd ( ALIPL ), Step-down Subsidiary of the Company, incorporated in Singapore.",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/AEGISCHEM_01122026121009_ALL_Outcome_BM_01122026_s.pdf",
-     "sentiment": "NEUTRAL",
-     "age": null
     }
    ]
   },
   "JSWENERGY": {
    "impact": "NEGATIVE",
-   "score": -1.5,
+   "score": -1.0,
    "impact_reason": "Main drivers: Shareholders meeting; General Updates.",
    "days": 30,
    "items": [
@@ -7336,17 +7179,6 @@
      "link": "https://nsearchives.nseindia.in/corporate/KRUTIKAJSWEL_01122026120358_IntimationNewspaperpublicationfinal.pdf",
      "sentiment": "NEGATIVE",
      "age": null
-    },
-    {
-     "symbol": "JSWENERGY",
-     "date": "01-Dec-202",
-     "type": "Governance / regulatory",
-     "title": "General Updates",
-     "text": "Intimation regarding newspaper publication of the Notice of Postal Ballot",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/KRUTIKAJSWEL_01122026120358_IntimationNewspaperpublicationfinal.pdf",
-     "sentiment": "NEGATIVE",
-     "age": null
     }
    ]
   },
@@ -7356,17 +7188,6 @@
    "impact_reason": "No strong positive or negative items in the last 30 days.",
    "days": 30,
    "items": [
-    {
-     "symbol": "COLPAL",
-     "date": "01-Dec-202",
-     "type": "Results",
-     "title": "Shareholders meeting",
-     "text": "Colgate Palmolive (India) Limited has submitted the Exchange a copy Srutinizers report of  Postal Ballot. Further, the company has informed the Exchange regarding voting results.",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/COLPALS_01122026113302_SEintimationpb.pdf",
-     "sentiment": "NEUTRAL",
-     "age": null
-    },
     {
      "symbol": "COLPAL",
      "date": "01-Dec-202",
@@ -7701,17 +7522,6 @@
      "link": "https://nsearchives.nseindia.in/corporate/CGCL_28112026195523_Revised_Outcome_of_BM_28112026.pdf",
      "sentiment": "NEUTRAL",
      "age": null
-    },
-    {
-     "symbol": "CGCL",
-     "date": "16-Nov-202",
-     "type": "Results",
-     "title": "Shareholders meeting",
-     "text": "Capri Global Capital Limited has submitted the Exchange a copy of Scrutinizer's report of  Postal Ballot. Further, the company has informed the Exchange regarding voting results.",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/CGCL_16112026171337_Postal_Ballot_Reg44_report.pdf",
-     "sentiment": "NEUTRAL",
-     "age": null
     }
    ]
   },
@@ -7766,8 +7576,8 @@
   },
   "YESBANK": {
    "impact": "VERY NEGATIVE",
-   "score": -3.0,
-   "impact_reason": "Main drivers: News Verification; News Verification.",
+   "score": -2.0,
+   "impact_reason": "Main drivers: News Verification; General Updates.",
    "days": 30,
    "items": [
     {
@@ -7800,17 +7610,6 @@
      "text": "The Exchange has sought clarification from Yes Bank Limited with respect to recent news item captioned YES Bank denies 32 crore cyber fraud report, says no government accounts affected.  The response from the Company is attached.",
      "source": "NSE corporate filing",
      "link": "https://nsearchives.nseindia.in/corporate/YESBANK_17112026101124_NSE_Response_signed.pdf",
-     "sentiment": "VERY NEGATIVE",
-     "age": null
-    },
-    {
-     "symbol": "YESBANK",
-     "date": "16-Nov-202",
-     "type": "Governance / regulatory",
-     "title": "News Verification",
-     "text": "The Exchange has sought clarification from Yes Bank Limited with respect to recent news item captioned YES Bank denies 32 crore cyber fraud report, says no government accounts affected.  The response from the Company is awaited.",
-     "source": "NSE corporate filing",
-     "link": "-",
      "sentiment": "VERY NEGATIVE",
      "age": null
     }
@@ -8353,17 +8152,6 @@
      "text": "Anand Rathi Wealth Limited has informed the Exchange about Acquisition of 4,500 Unsecured, Unrated and Unlisted Optionally Convertible Debentures aggregating to Rs. 45.00 Crores.",
      "source": "NSE corporate filing",
      "link": "https://nsearchives.nseindia.in/corporate/ANANDRATHI_19112026182427_IntimationSD.pdf",
-     "sentiment": "NEUTRAL",
-     "age": null
-    },
-    {
-     "symbol": "ANANDRATHI",
-     "date": "16-Nov-202",
-     "type": "Corporate action",
-     "title": "Acquisition",
-     "text": "Anand Rathi Wealth Limited has informed the Exchange about Intimation under Regulation 30 of SEBI (LODR) Regulation, 2015 - Investment in Anand Rathi Wealth UK Limited",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/ANANDRATHI_16112026163518_Reg30sd.pdf",
      "sentiment": "NEUTRAL",
      "age": null
     }
@@ -9117,8 +8905,8 @@
   },
   "OIL": {
    "impact": "NEUTRAL",
-   "score": -0.5,
-   "impact_reason": "Main drivers: Copy of Newspaper Publication.",
+   "score": 0.0,
+   "impact_reason": "No strong positive or negative items in the last 30 days.",
    "days": 30,
    "items": [
     {
@@ -9130,17 +8918,6 @@
      "source": "NSE corporate filing",
      "link": "https://nsearchives.nseindia.in/corporate/OIL_18112026165834_Covering_signed.pdf",
      "sentiment": "NEUTRAL",
-     "age": null
-    },
-    {
-     "symbol": "OIL",
-     "date": "16-Nov-202",
-     "type": "Governance / regulatory",
-     "title": "Copy of Newspaper Publication",
-     "text": "Oil India Limited has informed the Exchange about Copy of Newspaper Publication-Notice to Shareholders",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/OIL_16112026145043_COVERING_signed.pdf",
-     "sentiment": "NEGATIVE",
      "age": null
     }
    ]
@@ -9359,8 +9136,8 @@
   },
   "INDUSINDBK": {
    "impact": "NEUTRAL",
-   "score": 0.0,
-   "impact_reason": "Main drivers: Press Release; Shareholders meeting.",
+   "score": 0.5,
+   "impact_reason": "Main drivers: Press Release.",
    "days": 30,
    "items": [
     {
@@ -9372,161 +9149,6 @@
      "source": "NSE corporate filing",
      "link": "https://nsearchives.nseindia.in/corporate/INDUSINDBK1_17112026102634_FinalUpload.pdf",
      "sentiment": "POSITIVE",
-     "age": null
-    },
-    {
-     "symbol": "INDUSINDBK",
-     "date": "16-Nov-202",
-     "type": "Governance / regulatory",
-     "title": "Shareholders meeting",
-     "text": "Indusind Bank Limited has informed the Exchange regarding Notice of Postal Ballot",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/INDUSINDBK3_16112026164209_FinalUpload.pdf",
-     "sentiment": "NEGATIVE",
-     "age": null
-    }
-   ]
-  },
-  "CIPLA": {
-   "impact": "NEUTRAL",
-   "score": 0.0,
-   "impact_reason": "Main drivers: Action(s) initiated or orders passed; Shareholders meeting.",
-   "days": 30,
-   "items": [
-    {
-     "symbol": "CIPLA",
-     "date": "16-Nov-202",
-     "type": "Order / contract",
-     "title": "Action(s) initiated or orders passed",
-     "text": "Cipla Limited has informed the Exchange about Action(s) initiated or orders passed",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/CIPLA_16112026235449_Action_by_Authority_SE_20261116_Customs_v2_Signed.pdf",
-     "sentiment": "POSITIVE",
-     "age": null
-    },
-    {
-     "symbol": "CIPLA",
-     "date": "16-Nov-202",
-     "type": "Governance / regulatory",
-     "title": "Shareholders meeting",
-     "text": "Cipla Limited has informed the Exchange regarding Notice of Postal Ballot",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/CIPLA_16112026190044_Cipla_PostalBallot_20261027_SEIntimation_Notice_signed.pdf",
-     "sentiment": "NEGATIVE",
-     "age": null
-    }
-   ]
-  },
-  "CCL": {
-   "impact": "NEUTRAL",
-   "score": -0.5,
-   "impact_reason": "Main drivers: Resignation of Director/KMP/SMP.",
-   "days": 30,
-   "items": [
-    {
-     "symbol": "CCL",
-     "date": "16-Nov-202",
-     "type": "Governance / regulatory",
-     "title": "Resignation of Director/KMP/SMP",
-     "text": "CCL Products (India) Limited has informed the Exchange about Resignation of Director/KMP/SMP",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/CCL_ROID_104947_KMP_Doc.zip",
-     "sentiment": "NEGATIVE",
-     "age": null
-    }
-   ]
-  },
-  "KIRLOSENG": {
-   "impact": "NEUTRAL",
-   "score": 0.0,
-   "impact_reason": "No strong positive or negative items in the last 30 days.",
-   "days": 30,
-   "items": [
-    {
-     "symbol": "KIRLOSENG",
-     "date": "16-Nov-202",
-     "type": "Results",
-     "title": "Updates",
-     "text": "Kirloskar Oil Engines Limited has informed the Exchange regarding 'Please find attached herewith clear copy of Financial Results for the period ended 30th September 2026, based on email received from NEAPS. '.",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/KIRLOSENG_16112026183452_SE_Financials_4Nov26.pdf",
-     "sentiment": "NEUTRAL",
-     "age": null
-    }
-   ]
-  },
-  "SUNDARMFIN": {
-   "impact": "NEUTRAL",
-   "score": -0.5,
-   "impact_reason": "Main drivers: Shareholders meeting.",
-   "days": 30,
-   "items": [
-    {
-     "symbol": "SUNDARMFIN",
-     "date": "16-Nov-202",
-     "type": "Governance / regulatory",
-     "title": "Shareholders meeting",
-     "text": "Sundaram Finance Limited has informed the Exchange regarding Notice of Postal Ballot",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/SUNDARMFIN_16112026172341_SF_POSTAL_BALLOT_NOTICE_Final.pdf",
-     "sentiment": "NEGATIVE",
-     "age": null
-    }
-   ]
-  },
-  "LGEINDIA": {
-   "impact": "NEUTRAL",
-   "score": -0.5,
-   "impact_reason": "Main drivers: Shareholders meeting.",
-   "days": 30,
-   "items": [
-    {
-     "symbol": "LGEINDIA",
-     "date": "16-Nov-202",
-     "type": "Governance / regulatory",
-     "title": "Shareholders meeting",
-     "text": "LG Electronics India Limited has informed the Exchange regarding Notice of Postal Ballot",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/LGEINDIA_16112026170614_Notice_of_Postal_Ballot_dated_5th_November_2026.pdf",
-     "sentiment": "NEGATIVE",
-     "age": null
-    }
-   ]
-  },
-  "SBIN": {
-   "impact": "NEUTRAL",
-   "score": 0.0,
-   "impact_reason": "No strong positive or negative items in the last 30 days.",
-   "days": 30,
-   "items": [
-    {
-     "symbol": "SBIN",
-     "date": "16-Nov-202",
-     "type": "Corporate action",
-     "title": "General Updates",
-     "text": "State Bank Of India has informed the Exchange about update on acquisition of stake in CareEdge Global IFSC Limited",
-     "source": "NSE corporate filing",
-     "link": "https://nsearchives.nseindia.in/corporate/SBIN1_16112026170248_SE_discl_dsc.pdf",
-     "sentiment": "NEUTRAL",
-     "age": null
-    }
-   ]
-  },
-  "CHENNPETRO": {
-   "impact": "NEUTRAL",
-   "score": 0.0,
-   "impact_reason": "No strong positive or negative items in the last 30 days.",
-   "days": 30,
-   "items": [
-    {
-     "symbol": "CHENNPETRO",
-     "date": "16-Nov-202",
-     "type": "Results",
-     "title": "Clarification - Financial Results",
-     "text": "The Exchange has sought clarification from Chennai Petroleum Corporation Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of ab",
-     "source": "NSE corporate filing",
-     "link": "-",
-     "sentiment": "NEUTRAL",
      "age": null
     }
    ]
@@ -9546,7 +9168,7 @@
      "source": "NSE bulk deals file",
      "link": "https://nsearchives.nseindia.com/content/equities/bulk.csv",
      "sentiment": "VERY POSITIVE",
-     "age": 0
+     "age": 1
     },
     {
      "symbol": "DATAPATTNS",
@@ -9557,7 +9179,7 @@
      "source": "NSE bulk deals file",
      "link": "https://nsearchives.nseindia.com/content/equities/bulk.csv",
      "sentiment": "VERY NEGATIVE",
-     "age": 0
+     "age": 1
     }
    ]
   },
@@ -9576,7 +9198,7 @@
      "source": "NSE bulk deals file",
      "link": "https://nsearchives.nseindia.com/content/equities/bulk.csv",
      "sentiment": "VERY POSITIVE",
-     "age": 0
+     "age": 1
     },
     {
      "symbol": "SANSERA",
@@ -9587,7 +9209,7 @@
      "source": "NSE bulk deals file",
      "link": "https://nsearchives.nseindia.com/content/equities/bulk.csv",
      "sentiment": "VERY POSITIVE",
-     "age": 0
+     "age": 1
     },
     {
      "symbol": "SANSERA",
@@ -9598,7 +9220,7 @@
      "source": "NSE bulk deals file",
      "link": "https://nsearchives.nseindia.com/content/equities/bulk.csv",
      "sentiment": "VERY POSITIVE",
-     "age": 0
+     "age": 1
     },
     {
      "symbol": "SANSERA",
@@ -9609,7 +9231,7 @@
      "source": "NSE bulk deals file",
      "link": "https://nsearchives.nseindia.com/content/equities/bulk.csv",
      "sentiment": "VERY NEGATIVE",
-     "age": 0
+     "age": 1
     },
     {
      "symbol": "SANSERA",
@@ -9620,7 +9242,7 @@
      "source": "NSE bulk deals file",
      "link": "https://nsearchives.nseindia.com/content/equities/bulk.csv",
      "sentiment": "VERY NEGATIVE",
-     "age": 0
+     "age": 1
     },
     {
      "symbol": "SANSERA",
@@ -9631,7 +9253,7 @@
      "source": "NSE block deals file",
      "link": "https://nsearchives.nseindia.com/content/equities/block.csv",
      "sentiment": "VERY POSITIVE",
-     "age": 0
+     "age": 1
     },
     {
      "symbol": "SANSERA",
@@ -9642,7 +9264,7 @@
      "source": "NSE block deals file",
      "link": "https://nsearchives.nseindia.com/content/equities/block.csv",
      "sentiment": "VERY POSITIVE",
-     "age": 0
+     "age": 1
     },
     {
      "symbol": "SANSERA",
@@ -9653,7 +9275,7 @@
      "source": "NSE block deals file",
      "link": "https://nsearchives.nseindia.com/content/equities/block.csv",
      "sentiment": "VERY POSITIVE",
-     "age": 0
+     "age": 1
     },
     {
      "symbol": "SANSERA",
@@ -9664,7 +9286,7 @@
      "source": "NSE block deals file",
      "link": "https://nsearchives.nseindia.com/content/equities/block.csv",
      "sentiment": "POSITIVE",
-     "age": 0
+     "age": 1
     },
     {
      "symbol": "SANSERA",
@@ -9675,7 +9297,7 @@
      "source": "NSE block deals file",
      "link": "https://nsearchives.nseindia.com/content/equities/block.csv",
      "sentiment": "VERY POSITIVE",
-     "age": 0
+     "age": 1
     },
     {
      "symbol": "SANSERA",
@@ -9686,7 +9308,7 @@
      "source": "NSE block deals file",
      "link": "https://nsearchives.nseindia.com/content/equities/block.csv",
      "sentiment": "POSITIVE",
-     "age": 0
+     "age": 1
     },
     {
      "symbol": "SANSERA",
@@ -9697,7 +9319,7 @@
      "source": "NSE block deals file",
      "link": "https://nsearchives.nseindia.com/content/equities/block.csv",
      "sentiment": "VERY NEGATIVE",
-     "age": 0
+     "age": 1
     },
     {
      "symbol": "SANSERA",
@@ -9708,7 +9330,7 @@
      "source": "NSE block deals file",
      "link": "https://nsearchives.nseindia.com/content/equities/block.csv",
      "sentiment": "VERY NEGATIVE",
-     "age": 0
+     "age": 1
     },
     {
      "symbol": "SANSERA",
@@ -9719,7 +9341,7 @@
      "source": "NSE block deals file",
      "link": "https://nsearchives.nseindia.com/content/equities/block.csv",
      "sentiment": "VERY NEGATIVE",
-     "age": 0
+     "age": 1
     },
     {
      "symbol": "SANSERA",
@@ -9730,7 +9352,7 @@
      "source": "NSE block deals file",
      "link": "https://nsearchives.nseindia.com/content/equities/block.csv",
      "sentiment": "VERY NEGATIVE",
-     "age": 0
+     "age": 1
     },
     {
      "symbol": "SANSERA",
@@ -9741,7 +9363,7 @@
      "source": "NSE block deals file",
      "link": "https://nsearchives.nseindia.com/content/equities/block.csv",
      "sentiment": "VERY NEGATIVE",
-     "age": 0
+     "age": 1
     },
     {
      "symbol": "SANSERA",
@@ -9752,7 +9374,7 @@
      "source": "NSE block deals file",
      "link": "https://nsearchives.nseindia.com/content/equities/block.csv",
      "sentiment": "NEGATIVE",
-     "age": 0
+     "age": 1
     }
    ]
   }
