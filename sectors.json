@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-18T18:03:51.138947Z",
+ "updated": "2026-12-21T21:38:33.405226Z",
  "flows": {
-  "date": "18-Dec-2026",
-  "fii_net": 4126.17,
-  "dii_net": -150.79,
-  "text": "Latest market-wide cash flow (18-Dec-2026): FII net \u20b94,126 cr, DII net \u20b9-151 cr (NSE). Sector-level flows are not published free, so this is shown as market context, not scored."
+  "date": null,
+  "fii_net": null,
+  "dii_net": null,
+  "text": "FII/DII cash flow not available today."
  },
  "weights": {
   "Technical setup": 35,
@@ -28,7 +28,7 @@
      "weight": 35,
      "pct": 90,
      "dir": "UP",
-     "text": "Median 3M return -3.8% vs Nifty; 74% of stocks above 200-day average",
+     "text": "Median 3M return -3.8% vs Nifty; 75% of stocks above 200-day average",
      "src": "Yahoo Finance prices"
     },
     {
@@ -64,7 +64,7 @@
      "weight": 15,
      "pct": 94,
      "dir": "UP",
-     "text": "Brent -12.2% and USD-INR -3.6% over 3 months; sector is hurt by rising crude",
+     "text": "Brent -10.6% and USD-INR -3.5% over 3 months; sector is hurt by rising crude",
      "src": "Yahoo Finance (Brent, USD-INR)"
     }
    ],
@@ -99,6 +99,14 @@
    ],
    "stocks": [
     {
+     "symbol": "MSUMI",
+     "name": "Motherson Sumi Wiring India Ltd.",
+     "price": 42.71,
+     "rs3": 9.6,
+     "momentum": 97.5,
+     "bias": "UPSIDE"
+    },
+    {
      "symbol": "SONACOMS",
      "name": "Sona BLW Precision Forgings Ltd.",
      "price": 984.2,
@@ -111,14 +119,6 @@
      "name": "Craftsman Automation Ltd.",
      "price": 13348.0,
      "rs3": 10.1,
-     "momentum": 90.0,
-     "bias": "UPSIDE"
-    },
-    {
-     "symbol": "MSUMI",
-     "name": "Motherson Sumi Wiring India Ltd.",
-     "price": 42.71,
-     "rs3": 9.6,
      "momentum": 90.0,
      "bias": "UPSIDE"
     }
@@ -173,7 +173,7 @@
      "weight": 15,
      "pct": 94,
      "dir": "UP",
-     "text": "Brent -12.2% and USD-INR -3.6% over 3 months; sector is hurt by rising crude",
+     "text": "Brent -10.6% and USD-INR -3.5% over 3 months; sector is hurt by rising crude",
      "src": "Yahoo Finance (Brent, USD-INR)"
     }
    ],
@@ -208,19 +208,19 @@
    ],
    "stocks": [
     {
+     "symbol": "EICHERMOT",
+     "name": "Eicher Motors Ltd.",
+     "price": 8411.0,
+     "rs3": 1.3,
+     "momentum": 85.0,
+     "bias": "UPSIDE"
+    },
+    {
      "symbol": "ATHERENERG",
      "name": "Ather Energy Ltd.",
      "price": 2200.1,
      "rs3": 29.5,
      "momentum": 80.0,
-     "bias": "UPSIDE"
-    },
-    {
-     "symbol": "EICHERMOT",
-     "name": "Eicher Motors Ltd.",
-     "price": 8411.0,
-     "rs3": 1.3,
-     "momentum": 77.5,
      "bias": "UPSIDE"
     },
     {
@@ -282,7 +282,7 @@
      "weight": 15,
      "pct": 16,
      "dir": "DOWN",
-     "text": "Brent -12.2% and USD-INR -3.6% over 3 months; sector is not sensitive to these",
+     "text": "Brent -10.6% and USD-INR -3.5% over 3 months; sector is not sensitive to these",
      "src": "Yahoo Finance (Brent, USD-INR)"
     }
    ],
@@ -309,14 +309,6 @@
    ],
    "stocks": [
     {
-     "symbol": "NYKAA",
-     "name": "FSN E-Commerce Ventures Ltd.",
-     "price": 385.0,
-     "rs3": 7.4,
-     "momentum": 97.5,
-     "bias": "UPSIDE"
-    },
-    {
      "symbol": "ETERNAL",
      "name": "Eternal Ltd.",
      "price": 410.25,
@@ -330,6 +322,14 @@
      "price": 269.65,
      "rs3": 15.6,
      "momentum": 90.0,
+     "bias": "UPSIDE"
+    },
+    {
+     "symbol": "NYKAA",
+     "name": "FSN E-Commerce Ventures Ltd.",
+     "price": 385.0,
+     "rs3": 7.4,
+     "momentum": 87.5,
      "bias": "UPSIDE"
     }
    ]
@@ -383,7 +383,7 @@
      "weight": 15,
      "pct": 94,
      "dir": "UP",
-     "text": "Brent -12.2% and USD-INR -3.6% over 3 months; sector is hurt by rising crude",
+     "text": "Brent -10.6% and USD-INR -3.5% over 3 months; sector is hurt by rising crude",
      "src": "Yahoo Finance (Brent, USD-INR)"
     }
    ],
@@ -417,15 +417,15 @@
      "name": "Aether Industries Ltd.",
      "price": 2015.6,
      "rs3": 14.9,
-     "momentum": 90.0,
+     "momentum": 87.5,
      "bias": "UPSIDE"
     },
     {
-     "symbol": "FLUOROCHEM",
-     "name": "Gujarat Fluorochemicals Ltd.",
-     "price": 5607.5,
-     "rs3": 13.0,
-     "momentum": 90.0,
+     "symbol": "ANURAS",
+     "name": "Anupam Rasayan India Ltd.",
+     "price": 1431.9,
+     "rs3": 10.9,
+     "momentum": 87.5,
      "bias": "UPSIDE"
     }
    ]
@@ -479,7 +479,7 @@
      "weight": 15,
      "pct": 16,
      "dir": "DOWN",
-     "text": "Brent -12.2% and USD-INR -3.6% over 3 months; sector is not sensitive to these",
+     "text": "Brent -10.6% and USD-INR -3.5% over 3 months; sector is not sensitive to these",
      "src": "Yahoo Finance (Brent, USD-INR)"
     }
    ],
@@ -561,7 +561,7 @@
      "weight": 15,
      "pct": 16,
      "dir": "DOWN",
-     "text": "Brent -12.2% and USD-INR -3.6% over 3 months; sector is not sensitive to these",
+     "text": "Brent -10.6% and USD-INR -3.5% over 3 months; sector is not sensitive to these",
      "src": "Yahoo Finance (Brent, USD-INR)"
     }
    ],
@@ -577,18 +577,18 @@
      "bias": "UPSIDE"
     },
     {
-     "symbol": "NH",
-     "name": "Narayana Hrudayalaya Ltd.",
-     "price": 2115.9,
-     "rs3": 3.5,
+     "symbol": "MEDANTA",
+     "name": "Global Health Ltd.",
+     "price": 1596.2,
+     "rs3": 2.8,
      "momentum": 85.0,
      "bias": "UPSIDE"
     },
     {
-     "symbol": "MAXHEALTH",
-     "name": "Max Healthcare Institute Ltd.",
-     "price": 1142.9,
-     "rs3": 0.7,
+     "symbol": "APOLLOHOSP",
+     "name": "Apollo Hospitals Enterprise Ltd.",
+     "price": 9628.0,
+     "rs3": -0.1,
      "momentum": 80.0,
      "bias": "UPSIDE"
     }
@@ -643,7 +643,7 @@
      "weight": 15,
      "pct": 3,
      "dir": "DOWN",
-     "text": "Brent -12.2% and USD-INR -3.6% over 3 months; sector is helped by a weaker rupee (exporter)",
+     "text": "Brent -10.6% and USD-INR -3.5% over 3 months; sector is helped by a weaker rupee (exporter)",
      "src": "Yahoo Finance (Brent, USD-INR)"
     }
    ],
@@ -682,14 +682,6 @@
    ],
    "stocks": [
     {
-     "symbol": "TCS",
-     "name": "Tata Consultancy Services Ltd.",
-     "price": 2540.0,
-     "rs3": 5.8,
-     "momentum": 92.5,
-     "bias": "UPSIDE"
-    },
-    {
      "symbol": "COFORGE",
      "name": "Coforge Ltd.",
      "price": 2330.0,
@@ -702,6 +694,14 @@
      "name": "L&T Technology Services Ltd.",
      "price": 4525.2,
      "rs3": 24.9,
+     "momentum": 90.0,
+     "bias": "UPSIDE"
+    },
+    {
+     "symbol": "TECHM",
+     "name": "Tech Mahindra Ltd.",
+     "price": 960.8,
+     "rs3": 13.5,
      "momentum": 90.0,
      "bias": "UPSIDE"
     }
@@ -756,21 +756,13 @@
      "weight": 15,
      "pct": 16,
      "dir": "DOWN",
-     "text": "Brent -12.2% and USD-INR -3.6% over 3 months; sector is not sensitive to these",
+     "text": "Brent -10.6% and USD-INR -3.5% over 3 months; sector is not sensitive to these",
      "src": "Yahoo Finance (Brent, USD-INR)"
     }
    ],
    "headlines": [],
    "drivers": [],
    "stocks": [
-    {
-     "symbol": "GROWW",
-     "name": "Billionbrains Garage Ventures Ltd.",
-     "price": 246.12,
-     "rs3": 18.9,
-     "momentum": 92.5,
-     "bias": "UPSIDE"
-    },
     {
      "symbol": "ANGELONE",
      "name": "Angel One Ltd.",
@@ -785,6 +777,14 @@
      "price": 1316.7,
      "rs3": 24.0,
      "momentum": 90.0,
+     "bias": "UPSIDE"
+    },
+    {
+     "symbol": "GROWW",
+     "name": "Billionbrains Garage Ventures Ltd.",
+     "price": 246.12,
+     "rs3": 18.9,
+     "momentum": 85.0,
      "bias": "UPSIDE"
     }
    ]
@@ -838,7 +838,7 @@
      "weight": 15,
      "pct": 16,
      "dir": "DOWN",
-     "text": "Brent -12.2% and USD-INR -3.6% over 3 months; sector is not sensitive to these",
+     "text": "Brent -10.6% and USD-INR -3.5% over 3 months; sector is not sensitive to these",
      "src": "Yahoo Finance (Brent, USD-INR)"
     }
    ],
@@ -869,7 +869,7 @@
      "name": "PTC Industries Ltd.",
      "price": 26570.0,
      "rs3": 7.3,
-     "momentum": 97.5,
+     "momentum": 87.5,
      "bias": "UPSIDE"
     },
     {
@@ -930,7 +930,7 @@
      "weight": 15,
      "pct": 0,
      "dir": "DOWN",
-     "text": "0 positive and 2 negative official headlines matched to this sector",
+     "text": "0 positive and 1 negative official headlines matched to this sector",
      "src": "RBI and PIB releases"
     },
     {
@@ -939,20 +939,14 @@
      "weight": 15,
      "pct": 16,
      "dir": "DOWN",
-     "text": "Brent -12.2% and USD-INR -3.6% over 3 months; sector is not sensitive to these",
+     "text": "Brent -10.6% and USD-INR -3.5% over 3 months; sector is not sensitive to these",
      "src": "Yahoo Finance (Brent, USD-INR)"
     }
    ],
    "headlines": [
     {
-     "title": "Reserve Bank of India \u2013 Bulletin Weekly Statistical Supplement \u2013 Extract",
-     "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64221",
-     "src": "RBI press release",
-     "dir": "DOWN"
-    },
-    {
-     "title": "626<sup>th</sup> Meeting of Central Board of the Reserve Bank of India",
-     "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64217",
+     "title": "RBI issues Reserve Bank of India (Secondary Market Transactions in Government Securities) Directions, 2026",
+     "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64230",
      "src": "RBI press release",
      "dir": "DOWN"
     }
@@ -989,14 +983,6 @@
    ],
    "stocks": [
     {
-     "symbol": "BANKBARODA",
-     "name": "Bank of Baroda",
-     "price": 303.0,
-     "rs3": 18.1,
-     "momentum": 97.5,
-     "bias": "UPSIDE"
-    },
-    {
      "symbol": "HDFCBANK",
      "name": "HDFC Bank Ltd.",
      "price": 876.45,
@@ -1010,6 +996,14 @@
      "price": 520.85,
      "rs3": 14.7,
      "momentum": 97.5,
+     "bias": "UPSIDE"
+    },
+    {
+     "symbol": "ICICIBANK",
+     "name": "ICICI Bank Ltd.",
+     "price": 1636.3,
+     "rs3": 9.6,
+     "momentum": 90.0,
      "bias": "UPSIDE"
     }
    ]
@@ -1063,7 +1057,7 @@
      "weight": 15,
      "pct": 3,
      "dir": "DOWN",
-     "text": "Brent -12.2% and USD-INR -3.6% over 3 months; sector is helped by a weaker rupee (exporter)",
+     "text": "Brent -10.6% and USD-INR -3.5% over 3 months; sector is helped by a weaker rupee (exporter)",
      "src": "Yahoo Finance (Brent, USD-INR)"
     }
    ],
@@ -1103,14 +1097,6 @@
    ],
    "stocks": [
     {
-     "symbol": "DIVISLAB",
-     "name": "Divi's Laboratories Ltd.",
-     "price": 12655.0,
-     "rs3": 27.4,
-     "momentum": 97.5,
-     "bias": "UPSIDE"
-    },
-    {
      "symbol": "MANKIND",
      "name": "Mankind Pharma Ltd.",
      "price": 2832.5,
@@ -1119,10 +1105,18 @@
      "bias": "UPSIDE"
     },
     {
-     "symbol": "AUROPHARMA",
-     "name": "Aurobindo Pharma Ltd.",
-     "price": 1929.4,
-     "rs3": 7.1,
+     "symbol": "LAURUSLABS",
+     "name": "Laurus Labs Ltd.",
+     "price": 2719.7,
+     "rs3": 32.0,
+     "momentum": 90.0,
+     "bias": "UPSIDE"
+    },
+    {
+     "symbol": "WOCKPHARMA",
+     "name": "Wockhardt Ltd.",
+     "price": 2370.4,
+     "rs3": 6.4,
      "momentum": 90.0,
      "bias": "UPSIDE"
     }
@@ -1177,7 +1171,7 @@
      "weight": 15,
      "pct": 16,
      "dir": "DOWN",
-     "text": "Brent -12.2% and USD-INR -3.6% over 3 months; sector is not sensitive to these",
+     "text": "Brent -10.6% and USD-INR -3.5% over 3 months; sector is not sensitive to these",
      "src": "Yahoo Finance (Brent, USD-INR)"
     }
    ],
@@ -1203,11 +1197,11 @@
    ],
    "stocks": [
     {
-     "symbol": "MARICO",
-     "name": "Marico Ltd.",
-     "price": 972.0,
-     "rs3": 9.2,
-     "momentum": 97.5,
+     "symbol": "CUPID",
+     "name": "Cupid Ltd.",
+     "price": 442.85,
+     "rs3": 47.3,
+     "momentum": 90.0,
      "bias": "UPSIDE"
     },
     {
@@ -1215,15 +1209,15 @@
      "name": "Honasa Consumer Ltd.",
      "price": 572.3,
      "rs3": 11.1,
-     "momentum": 87.5,
+     "momentum": 90.0,
      "bias": "UPSIDE"
     },
     {
-     "symbol": "CUPID",
-     "name": "Cupid Ltd.",
-     "price": 442.85,
-     "rs3": 47.3,
-     "momentum": 85.0,
+     "symbol": "MARICO",
+     "name": "Marico Ltd.",
+     "price": 972.0,
+     "rs3": 9.2,
+     "momentum": 90.0,
      "bias": "UPSIDE"
     }
    ]
@@ -1277,7 +1271,7 @@
      "weight": 15,
      "pct": 16,
      "dir": "DOWN",
-     "text": "Brent -12.2% and USD-INR -3.6% over 3 months; sector is not sensitive to these",
+     "text": "Brent -10.6% and USD-INR -3.5% over 3 months; sector is not sensitive to these",
      "src": "Yahoo Finance (Brent, USD-INR)"
     }
    ],
@@ -1305,7 +1299,7 @@
      "name": "Astral Ltd.",
      "price": 1221.3,
      "rs3": -22.4,
-     "momentum": 25.0,
+     "momentum": 15.0,
      "bias": "DOWNSIDE"
     }
    ]
@@ -1359,7 +1353,7 @@
      "weight": 15,
      "pct": 0,
      "dir": "DOWN",
-     "text": "Brent -12.2% and USD-INR -3.6% over 3 months; sector is helped by rising crude",
+     "text": "Brent -10.6% and USD-INR -3.5% over 3 months; sector is helped by rising crude",
      "src": "Yahoo Finance (Brent, USD-INR)"
     }
    ],
@@ -1405,14 +1399,14 @@
      "name": "Petronet LNG Ltd.",
      "price": 340.05,
      "rs3": 12.4,
-     "momentum": 82.5,
+     "momentum": 90.0,
      "bias": "UPSIDE"
     },
     {
-     "symbol": "HINDPETRO",
-     "name": "Hindustan Petroleum Corporation Ltd.",
-     "price": 393.0,
-     "rs3": 1.5,
+     "symbol": "AEGISLOG",
+     "name": "Aegis Logistics Ltd.",
+     "price": 1468.6,
+     "rs3": -4.5,
      "momentum": 77.5,
      "bias": "UPSIDE"
     },
@@ -1475,7 +1469,7 @@
      "weight": 15,
      "pct": 16,
      "dir": "DOWN",
-     "text": "Brent -12.2% and USD-INR -3.6% over 3 months; sector is not sensitive to these",
+     "text": "Brent -10.6% and USD-INR -3.5% over 3 months; sector is not sensitive to these",
      "src": "Yahoo Finance (Brent, USD-INR)"
     }
    ],
@@ -1502,15 +1496,7 @@
      "name": "DLF Ltd.",
      "price": 793.0,
      "rs3": 16.5,
-     "momentum": 90.0,
-     "bias": "UPSIDE"
-    },
-    {
-     "symbol": "OBEROIRLTY",
-     "name": "Oberoi Realty Ltd.",
-     "price": 1840.3,
-     "rs3": -2.9,
-     "momentum": 72.5,
+     "momentum": 82.5,
      "bias": "UPSIDE"
     },
     {
@@ -1518,6 +1504,14 @@
      "name": "Lodha Developers Ltd.",
      "price": 1230.0,
      "rs3": 2.3,
+     "momentum": 70.0,
+     "bias": "UPSIDE"
+    },
+    {
+     "symbol": "SOBHA",
+     "name": "Sobha Ltd.",
+     "price": 1326.6,
+     "rs3": 1.4,
      "momentum": 70.0,
      "bias": "UPSIDE"
     }
@@ -1572,7 +1566,7 @@
      "weight": 15,
      "pct": 3,
      "dir": "DOWN",
-     "text": "Brent -12.2% and USD-INR -3.6% over 3 months; sector is helped by a weaker rupee (exporter)",
+     "text": "Brent -10.6% and USD-INR -3.5% over 3 months; sector is helped by a weaker rupee (exporter)",
      "src": "Yahoo Finance (Brent, USD-INR)"
     }
    ],
@@ -1623,7 +1617,7 @@
      "name": "Kfin Technologies Ltd.",
      "price": 1015.0,
      "rs3": 3.4,
-     "momentum": 77.5,
+     "momentum": 75.0,
      "bias": "UPSIDE"
     },
     {
@@ -1685,7 +1679,7 @@
      "weight": 15,
      "pct": 16,
      "dir": "DOWN",
-     "text": "Brent -12.2% and USD-INR -3.6% over 3 months; sector is not sensitive to these",
+     "text": "Brent -10.6% and USD-INR -3.5% over 3 months; sector is not sensitive to these",
      "src": "Yahoo Finance (Brent, USD-INR)"
     }
    ],
@@ -1762,7 +1756,7 @@
      "name": "Graphite India Ltd.",
      "price": 868.35,
      "rs3": -3.0,
-     "momentum": 70.0,
+     "momentum": 72.5,
      "bias": "UPSIDE"
     }
    ]
@@ -1816,7 +1810,7 @@
      "weight": 15,
      "pct": 16,
      "dir": "DOWN",
-     "text": "Brent -12.2% and USD-INR -3.6% over 3 months; sector is not sensitive to these",
+     "text": "Brent -10.6% and USD-INR -3.5% over 3 months; sector is not sensitive to these",
      "src": "Yahoo Finance (Brent, USD-INR)"
     }
    ],
@@ -1844,15 +1838,7 @@
      "name": "Hindustan Aeronautics Ltd.",
      "price": 5561.5,
      "rs3": 7.6,
-     "momentum": 90.0,
-     "bias": "UPSIDE"
-    },
-    {
-     "symbol": "BEL",
-     "name": "Bharat Electronics Ltd.",
-     "price": 419.2,
-     "rs3": -2.1,
-     "momentum": 85.0,
+     "momentum": 87.5,
      "bias": "UPSIDE"
     },
     {
@@ -1861,6 +1847,14 @@
      "price": 5095.0,
      "rs3": 7.1,
      "momentum": 80.0,
+     "bias": "UPSIDE"
+    },
+    {
+     "symbol": "BEL",
+     "name": "Bharat Electronics Ltd.",
+     "price": 419.2,
+     "rs3": -2.1,
+     "momentum": 75.0,
      "bias": "UPSIDE"
     }
    ]
@@ -1914,7 +1908,7 @@
      "weight": 15,
      "pct": 16,
      "dir": "DOWN",
-     "text": "Brent -12.2% and USD-INR -3.6% over 3 months; sector is not sensitive to these",
+     "text": "Brent -10.6% and USD-INR -3.5% over 3 months; sector is not sensitive to these",
      "src": "Yahoo Finance (Brent, USD-INR)"
     }
    ],
@@ -1962,7 +1956,7 @@
      "name": "Central Mine Planning & Design Institute Ltd.",
      "price": 222.72,
      "rs3": -0.9,
-     "momentum": 62.5,
+     "momentum": 65.0,
      "bias": "UPSIDE"
     },
     {
@@ -1974,10 +1968,10 @@
      "bias": "DOWNSIDE"
     },
     {
-     "symbol": "VOGL",
-     "name": "Vedanta Oil and Gas Ltd.",
-     "price": 26.68,
-     "rs3": -34.5,
+     "symbol": "VEDL",
+     "name": "Vedanta Ltd.",
+     "price": 230.74,
+     "rs3": -18.9,
      "momentum": 17.5,
      "bias": "DOWNSIDE"
     }
@@ -2032,7 +2026,7 @@
      "weight": 15,
      "pct": 16,
      "dir": "DOWN",
-     "text": "Brent -12.2% and USD-INR -3.6% over 3 months; sector is not sensitive to these",
+     "text": "Brent -10.6% and USD-INR -3.5% over 3 months; sector is not sensitive to these",
      "src": "Yahoo Finance (Brent, USD-INR)"
     }
    ],
@@ -2076,7 +2070,7 @@
      "name": "Clean Max Enviro Energy Solutions Ltd.",
      "price": 1285.8,
      "rs3": -10.9,
-     "momentum": 50.0,
+     "momentum": 47.5,
      "bias": "NEUTRAL"
     },
     {
@@ -2084,15 +2078,15 @@
      "name": "NHPC Ltd.",
      "price": 76.2,
      "rs3": -9.8,
-     "momentum": 45.0,
-     "bias": "NEUTRAL"
+     "momentum": 37.5,
+     "bias": "DOWNSIDE"
     },
     {
      "symbol": "ACMESOLAR",
      "name": "ACME Solar Holdings Ltd.",
      "price": 405.1,
      "rs3": -13.9,
-     "momentum": 27.5,
+     "momentum": 30.0,
      "bias": "DOWNSIDE"
     }
    ]
@@ -2146,7 +2140,7 @@
      "weight": 15,
      "pct": 16,
      "dir": "DOWN",
-     "text": "Brent -12.2% and USD-INR -3.6% over 3 months; sector is not sensitive to these",
+     "text": "Brent -10.6% and USD-INR -3.5% over 3 months; sector is not sensitive to these",
      "src": "Yahoo Finance (Brent, USD-INR)"
     }
    ],
@@ -2166,7 +2160,7 @@
      "name": "BEML Ltd.",
      "price": 2417.5,
      "rs3": 11.3,
-     "momentum": 82.5,
+     "momentum": 85.0,
      "bias": "UPSIDE"
     },
     {
@@ -2174,7 +2168,7 @@
      "name": "SRF Ltd.",
      "price": 2666.5,
      "rs3": -3.3,
-     "momentum": 77.5,
+     "momentum": 85.0,
      "bias": "UPSIDE"
     }
    ]
@@ -2228,7 +2222,7 @@
      "weight": 15,
      "pct": 16,
      "dir": "DOWN",
-     "text": "Brent -12.2% and USD-INR -3.6% over 3 months; sector is not sensitive to these",
+     "text": "Brent -10.6% and USD-INR -3.5% over 3 months; sector is not sensitive to these",
      "src": "Yahoo Finance (Brent, USD-INR)"
     }
    ],
@@ -2328,7 +2322,7 @@
      "weight": 15,
      "pct": 16,
      "dir": "DOWN",
-     "text": "Brent -12.2% and USD-INR -3.6% over 3 months; sector is not sensitive to these",
+     "text": "Brent -10.6% and USD-INR -3.5% over 3 months; sector is not sensitive to these",
      "src": "Yahoo Finance (Brent, USD-INR)"
     }
    ],
@@ -2340,7 +2334,7 @@
      "name": "360 ONE WAM Ltd.",
      "price": 1265.0,
      "rs3": 11.0,
-     "momentum": 90.0,
+     "momentum": 82.5,
      "bias": "UPSIDE"
     },
     {
@@ -2410,7 +2404,7 @@
      "weight": 15,
      "pct": 16,
      "dir": "DOWN",
-     "text": "Brent -12.2% and USD-INR -3.6% over 3 months; sector is not sensitive to these",
+     "text": "Brent -10.6% and USD-INR -3.5% over 3 months; sector is not sensitive to these",
      "src": "Yahoo Finance (Brent, USD-INR)"
     }
    ],
@@ -2510,7 +2504,7 @@
      "weight": 15,
      "pct": 16,
      "dir": "DOWN",
-     "text": "Brent -12.2% and USD-INR -3.6% over 3 months; sector is not sensitive to these",
+     "text": "Brent -10.6% and USD-INR -3.5% over 3 months; sector is not sensitive to these",
      "src": "Yahoo Finance (Brent, USD-INR)"
     }
    ],
@@ -2537,7 +2531,7 @@
      "name": "Tata Communications Ltd.",
      "price": 1790.8,
      "rs3": -11.3,
-     "momentum": 57.5,
+     "momentum": 65.0,
      "bias": "UPSIDE"
     },
     {
@@ -2607,7 +2601,7 @@
      "weight": 15,
      "pct": 16,
      "dir": "DOWN",
-     "text": "Brent -12.2% and USD-INR -3.6% over 3 months; sector is not sensitive to these",
+     "text": "Brent -10.6% and USD-INR -3.5% over 3 months; sector is not sensitive to these",
      "src": "Yahoo Finance (Brent, USD-INR)"
     }
    ],
@@ -2649,11 +2643,11 @@
      "bias": "UPSIDE"
     },
     {
-     "symbol": "AVANTIFEED",
-     "name": "Avanti Feeds Ltd.",
-     "price": 794.2,
-     "rs3": -7.7,
-     "momentum": 45.0,
+     "symbol": "BRITANNIA",
+     "name": "Britannia Industries Ltd.",
+     "price": 4898.2,
+     "rs3": -12.8,
+     "momentum": 50.0,
      "bias": "NEUTRAL"
     }
    ]
@@ -2707,7 +2701,7 @@
      "weight": 15,
      "pct": 16,
      "dir": "DOWN",
-     "text": "Brent -12.2% and USD-INR -3.6% over 3 months; sector is not sensitive to these",
+     "text": "Brent -10.6% and USD-INR -3.5% over 3 months; sector is not sensitive to these",
      "src": "Yahoo Finance (Brent, USD-INR)"
     }
    ],
@@ -2821,7 +2815,7 @@
      "weight": 15,
      "pct": 3,
      "dir": "DOWN",
-     "text": "Brent -12.2% and USD-INR -3.6% over 3 months; sector is helped by a weaker rupee (exporter)",
+     "text": "Brent -10.6% and USD-INR -3.5% over 3 months; sector is helped by a weaker rupee (exporter)",
      "src": "Yahoo Finance (Brent, USD-INR)"
     }
    ],
@@ -2900,15 +2894,15 @@
      "name": "Bajaj Finance Ltd.",
      "price": 1088.0,
      "rs3": -2.7,
-     "momentum": 77.5,
+     "momentum": 70.0,
      "bias": "UPSIDE"
     },
     {
-     "symbol": "TATACAP",
-     "name": "Tata Capital Ltd.",
-     "price": 343.45,
-     "rs3": -10.8,
-     "momentum": 65.0,
+     "symbol": "CGCL",
+     "name": "Capri Global Capital Ltd.",
+     "price": 257.74,
+     "rs3": -10.4,
+     "momentum": 60.0,
      "bias": "UPSIDE"
     }
    ]
@@ -2962,7 +2956,7 @@
      "weight": 15,
      "pct": 16,
      "dir": "DOWN",
-     "text": "Brent -12.2% and USD-INR -3.6% over 3 months; sector is not sensitive to these",
+     "text": "Brent -10.6% and USD-INR -3.5% over 3 months; sector is not sensitive to these",
      "src": "Yahoo Finance (Brent, USD-INR)"
     }
    ],
@@ -2993,7 +2987,7 @@
      "name": "JSW Steel Ltd.",
      "price": 1325.4,
      "rs3": -4.7,
-     "momentum": 77.5,
+     "momentum": 70.0,
      "bias": "UPSIDE"
     },
     {
@@ -3001,14 +2995,14 @@
      "name": "Shyam Metalics and Energy Ltd.",
      "price": 1283.0,
      "rs3": 11.6,
-     "momentum": 77.5,
+     "momentum": 70.0,
      "bias": "UPSIDE"
     },
     {
-     "symbol": "SARDAEN",
-     "name": "Sarda Energy and Minerals Ltd.",
-     "price": 461.2,
-     "rs3": -18.1,
+     "symbol": "WELCORP",
+     "name": "Welspun Corp Ltd.",
+     "price": 2333.3,
+     "rs3": -14.6,
      "momentum": 42.5,
      "bias": "DOWNSIDE"
     }
@@ -3063,7 +3057,7 @@
      "weight": 15,
      "pct": 16,
      "dir": "DOWN",
-     "text": "Brent -12.2% and USD-INR -3.6% over 3 months; sector is not sensitive to these",
+     "text": "Brent -10.6% and USD-INR -3.5% over 3 months; sector is not sensitive to these",
      "src": "Yahoo Finance (Brent, USD-INR)"
     }
    ],
@@ -3179,7 +3173,7 @@
      "weight": 15,
      "pct": 16,
      "dir": "DOWN",
-     "text": "Brent -12.2% and USD-INR -3.6% over 3 months; sector is not sensitive to these",
+     "text": "Brent -10.6% and USD-INR -3.5% over 3 months; sector is not sensitive to these",
      "src": "Yahoo Finance (Brent, USD-INR)"
     }
    ],
@@ -3191,8 +3185,8 @@
      "name": "LIC Housing Finance Ltd.",
      "price": 569.9,
      "rs3": -5.9,
-     "momentum": 45.0,
-     "bias": "NEUTRAL"
+     "momentum": 42.5,
+     "bias": "DOWNSIDE"
     },
     {
      "symbol": "SAMMAANCAP",
@@ -3261,7 +3255,7 @@
      "weight": 15,
      "pct": 16,
      "dir": "DOWN",
-     "text": "Brent -12.2% and USD-INR -3.6% over 3 months; sector is not sensitive to these",
+     "text": "Brent -10.6% and USD-INR -3.5% over 3 months; sector is not sensitive to these",
      "src": "Yahoo Finance (Brent, USD-INR)"
     }
    ],
@@ -3285,19 +3279,19 @@
    ],
    "stocks": [
     {
+     "symbol": "GRASIM",
+     "name": "Grasim Industries Ltd.",
+     "price": 3136.8,
+     "rs3": -12.4,
+     "momentum": 65.0,
+     "bias": "UPSIDE"
+    },
+    {
      "symbol": "ULTRACEMCO",
      "name": "UltraTech Cement Ltd.",
      "price": 12119.0,
      "rs3": 2.4,
      "momentum": 65.0,
-     "bias": "UPSIDE"
-    },
-    {
-     "symbol": "GRASIM",
-     "name": "Grasim Industries Ltd.",
-     "price": 3136.8,
-     "rs3": -12.4,
-     "momentum": 57.5,
      "bias": "UPSIDE"
     },
     {
