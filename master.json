@@ -1,16 +1,29 @@
 {
-"updated": "2026-12-21T22:11:27.544052Z",
+"updated": "2026-12-22T20:29:56.419869Z",
 "count": 500,
 "stocks": [
 {
-"symbol": "EIHOTEL",
-"name": "EIH Ltd.",
-"fno": false,
+"symbol": "ETERNAL",
+"name": "Eternal Ltd.",
+"fno": true,
 "indices": [
+"Nifty 50",
+"Nifty 200",
 "Nifty 500"
 ],
-"sector": "Lodging",
-"mcap_cr": 22604
+"sector": "Internet Retail",
+"mcap_cr": 366622
+},
+{
+"symbol": "GROWW",
+"name": "Billionbrains Garage Ventures Ltd.",
+"fno": false,
+"indices": [
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Capital Markets",
+"mcap_cr": 145744
 },
 {
 "symbol": "HDFCBANK",
@@ -22,7 +35,27 @@
 "Nifty 500"
 ],
 "sector": "Banks - Regional",
-"mcap_cr": 1340556
+"mcap_cr": 1334768
+},
+{
+"symbol": "IGIL",
+"name": "International Gemological Institute Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Other Precious Metals & Mining",
+"mcap_cr": 20517
+},
+{
+"symbol": "ITCHOTELS",
+"name": "ITC Hotels Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Resorts & Casinos",
+"mcap_cr": 40937
 },
 {
 "symbol": "KOTAKBANK",
@@ -34,17 +67,49 @@
 "Nifty 500"
 ],
 "sector": "Banks - Regional",
-"mcap_cr": 519400
+"mcap_cr": 511689
 },
 {
-"symbol": "MSUMI",
-"name": "Motherson Sumi Wiring India Ltd.",
+"symbol": "MARICO",
+"name": "Marico Ltd.",
+"fno": true,
+"indices": [
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Household & Personal Products",
+"mcap_cr": 123117
+},
+{
+"symbol": "NYKAA",
+"name": "FSN E-Commerce Ventures Ltd.",
+"fno": true,
+"indices": [
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Internet Retail",
+"mcap_cr": 109466
+},
+{
+"symbol": "POONAWALLA",
+"name": "Poonawalla Fincorp Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Credit Services",
+"mcap_cr": 49815
+},
+{
+"symbol": "SANSERA",
+"name": "Sansera Engineering Ltd.",
 "fno": false,
 "indices": [
 "Nifty 500"
 ],
 "sector": "Auto Parts",
-"mcap_cr": 27866
+"mcap_cr": 32595
 },
 {
 "symbol": "SONACOMS",
@@ -54,40 +119,7 @@
 "Nifty 500"
 ],
 "sector": "Auto Parts",
-"mcap_cr": 61647
-},
-{
-"symbol": "ASTERDM",
-"name": "Aster DM Quality Care Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Medical Care Facilities",
-"mcap_cr": 74403
-},
-{
-"symbol": "ETERNAL",
-"name": "Eternal Ltd.",
-"fno": true,
-"indices": [
-"Nifty 50",
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Internet Retail",
-"mcap_cr": 369801
-},
-{
-"symbol": "MANKIND",
-"name": "Mankind Pharma Ltd.",
-"fno": true,
-"indices": [
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Drug Manufacturers - Specialty & Generic",
-"mcap_cr": 115523
+"mcap_cr": 60455
 },
 {
 "symbol": "ACUTAAS",
@@ -97,7 +129,17 @@
 "Nifty 500"
 ],
 "sector": "Specialty Chemicals",
-"mcap_cr": 35664
+"mcap_cr": 36379
+},
+{
+"symbol": "AETHER",
+"name": "Aether Industries Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Specialty Chemicals",
+"mcap_cr": 26380
 },
 {
 "symbol": "ANGELONE",
@@ -107,28 +149,19 @@
 "Nifty 500"
 ],
 "sector": "Capital Markets",
-"mcap_cr": 36376
+"mcap_cr": 34628
 },
 {
-"symbol": "ANTHEM",
-"name": "Anthem Biosciences Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Biotechnology",
-"mcap_cr": 57812
-},
-{
-"symbol": "BLUESTARCO",
-"name": "Blue Star Ltd.",
+"symbol": "BOSCHLTD",
+"name": "Bosch Ltd.",
 "fno": true,
 "indices": [
+"Nifty Next 50",
 "Nifty 200",
 "Nifty 500"
 ],
-"sector": "Building Products & Equipment",
-"mcap_cr": 34737
+"sector": "Auto Parts",
+"mcap_cr": null
 },
 {
 "symbol": "COFORGE",
@@ -139,7 +172,17 @@
 "Nifty 500"
 ],
 "sector": "Information Technology Services",
-"mcap_cr": 102353
+"mcap_cr": 102384
+},
+{
+"symbol": "COHANCE",
+"name": "Cohance Lifesciences Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Drug Manufacturers - Specialty & Generic",
+"mcap_cr": 22018
 },
 {
 "symbol": "CPPLUS",
@@ -149,7 +192,7 @@
 "Nifty 500"
 ],
 "sector": "Building Products & Equipment",
-"mcap_cr": 52994
+"mcap_cr": 51461
 },
 {
 "symbol": "CRAFTSMAN",
@@ -159,7 +202,7 @@
 "Nifty 500"
 ],
 "sector": "Auto Parts",
-"mcap_cr": 34066
+"mcap_cr": 34445
 },
 {
 "symbol": "CUPID",
@@ -169,7 +212,7 @@
 "Nifty 500"
 ],
 "sector": "Household & Personal Products",
-"mcap_cr": 58049
+"mcap_cr": 54176
 },
 {
 "symbol": "CYIENT",
@@ -179,17 +222,29 @@
 "Nifty 500"
 ],
 "sector": "Conglomerates",
-"mcap_cr": 15271
+"mcap_cr": 15584
 },
 {
-"symbol": "FRACTAL",
-"name": "Fractal Analytics Ltd.",
+"symbol": "DIVISLAB",
+"name": "Divi's Laboratories Ltd.",
+"fno": true,
+"indices": [
+"Nifty Next 50",
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Drug Manufacturers - Specialty & Generic",
+"mcap_cr": 343092
+},
+{
+"symbol": "FLUOROCHEM",
+"name": "Gujarat Fluorochemicals Ltd.",
 "fno": false,
 "indices": [
 "Nifty 500"
 ],
-"sector": "Software - Infrastructure",
-"mcap_cr": 14821
+"sector": "Specialty Chemicals",
+"mcap_cr": 60042
 },
 {
 "symbol": "HONASA",
@@ -199,7 +254,7 @@
 "Nifty 500"
 ],
 "sector": "Household & Personal Products",
-"mcap_cr": 18267
+"mcap_cr": 18580
 },
 {
 "symbol": "ICICIBANK",
@@ -211,27 +266,18 @@
 "Nifty 500"
 ],
 "sector": "Banks - Regional",
-"mcap_cr": 1167496
+"mcap_cr": 1164333
 },
 {
-"symbol": "IGIL",
-"name": "International Gemological Institute Ltd.",
-"fno": false,
+"symbol": "INDHOTEL",
+"name": "Indian Hotels Co. Ltd.",
+"fno": true,
 "indices": [
+"Nifty 200",
 "Nifty 500"
 ],
-"sector": "Other Precious Metals & Mining",
-"mcap_cr": 19916
-},
-{
-"symbol": "ITCHOTELS",
-"name": "ITC Hotels Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Resorts & Casinos",
-"mcap_cr": 41789
+"sector": "Lodging",
+"mcap_cr": 126550
 },
 {
 "symbol": "JYOTICNC",
@@ -241,18 +287,7 @@
 "Nifty 500"
 ],
 "sector": "Specialty Industrial Machinery",
-"mcap_cr": 26454
-},
-{
-"symbol": "LAURUSLABS",
-"name": "Laurus Labs Ltd.",
-"fno": true,
-"indices": [
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Drug Manufacturers - Specialty & Generic",
-"mcap_cr": 145376
+"mcap_cr": 26695
 },
 {
 "symbol": "LTTS",
@@ -262,18 +297,18 @@
 "Nifty 500"
 ],
 "sector": "Information Technology Services",
-"mcap_cr": 47837
+"mcap_cr": 49972
 },
 {
-"symbol": "MARICO",
-"name": "Marico Ltd.",
+"symbol": "MANKIND",
+"name": "Mankind Pharma Ltd.",
 "fno": true,
 "indices": [
 "Nifty 200",
 "Nifty 500"
 ],
-"sector": "Household & Personal Products",
-"mcap_cr": 123318
+"sector": "Drug Manufacturers - Specialty & Generic",
+"mcap_cr": 115325
 },
 {
 "symbol": "MCX",
@@ -295,7 +330,7 @@
 "Nifty 500"
 ],
 "sector": "Internet Retail",
-"mcap_cr": 125378
+"mcap_cr": 124196
 },
 {
 "symbol": "MOTILALOFS",
@@ -306,27 +341,48 @@
 "Nifty 500"
 ],
 "sector": "Capital Markets",
-"mcap_cr": 79003
+"mcap_cr": 78442
 },
 {
-"symbol": "PETRONET",
-"name": "Petronet LNG Ltd.",
-"fno": true,
-"indices": [
-"Nifty 500"
-],
-"sector": "Oil & Gas Refining & Marketing",
-"mcap_cr": 49875
-},
-{
-"symbol": "POONAWALLA",
-"name": "Poonawalla Fincorp Ltd.",
+"symbol": "MSUMI",
+"name": "Motherson Sumi Wiring India Ltd.",
 "fno": false,
 "indices": [
 "Nifty 500"
 ],
-"sector": "Credit Services",
-"mcap_cr": 50715
+"sector": "Auto Parts",
+"mcap_cr": 27375
+},
+{
+"symbol": "NAVINFLUOR",
+"name": "Navin Fluorine International Ltd.",
+"fno": true,
+"indices": [
+"Nifty 500"
+],
+"sector": "Chemicals",
+"mcap_cr": 59729
+},
+{
+"symbol": "PERSISTENT",
+"name": "Persistent Systems Ltd.",
+"fno": true,
+"indices": [
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Information Technology Services",
+"mcap_cr": 104105
+},
+{
+"symbol": "PTCIL",
+"name": "PTC Industries Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Metal Fabrication",
+"mcap_cr": 43185
 },
 {
 "symbol": "PVRINOX",
@@ -336,17 +392,17 @@
 "Nifty 500"
 ],
 "sector": "Entertainment",
-"mcap_cr": 16086
+"mcap_cr": 15791
 },
 {
-"symbol": "SANSERA",
-"name": "Sansera Engineering Ltd.",
+"symbol": "RUBICON",
+"name": "Rubicon Research Ltd.",
 "fno": false,
 "indices": [
 "Nifty 500"
 ],
-"sector": "Auto Parts",
-"mcap_cr": 32913
+"sector": "Drug Manufacturers - General",
+"mcap_cr": 34646
 },
 {
 "symbol": "TECHM",
@@ -358,27 +414,28 @@
 "Nifty 500"
 ],
 "sector": "Information Technology Services",
-"mcap_cr": 177839
+"mcap_cr": 177512
 },
 {
-"symbol": "WOCKPHARMA",
-"name": "Wockhardt Ltd.",
+"symbol": "ZENSARTECH",
+"name": "Zensar Technolgies Ltd.",
 "fno": false,
 "indices": [
 "Nifty 500"
 ],
-"sector": "Drug Manufacturers - Specialty & Generic",
-"mcap_cr": 37262
+"sector": "Information Technology Services",
+"mcap_cr": 12594
 },
 {
-"symbol": "AETHER",
-"name": "Aether Industries Ltd.",
-"fno": false,
+"symbol": "360ONE",
+"name": "360 ONE WAM Ltd.",
+"fno": true,
 "indices": [
+"Nifty 200",
 "Nifty 500"
 ],
-"sector": "Specialty Chemicals",
-"mcap_cr": 26956
+"sector": "Asset Management",
+"mcap_cr": 54199
 },
 {
 "symbol": "ANURAS",
@@ -388,7 +445,7 @@
 "Nifty 500"
 ],
 "sector": "Specialty Chemicals",
-"mcap_cr": 16402
+"mcap_cr": 15375
 },
 {
 "symbol": "AUROPHARMA",
@@ -399,201 +456,7 @@
 "Nifty 500"
 ],
 "sector": "Drug Manufacturers - Specialty & Generic",
-"mcap_cr": 111577
-},
-{
-"symbol": "BANKBARODA",
-"name": "Bank of Baroda",
-"fno": true,
-"indices": [
-"Nifty Next 50",
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Banks - Regional",
-"mcap_cr": 149427
-},
-{
-"symbol": "BIOCON",
-"name": "Biocon Ltd.",
-"fno": true,
-"indices": [
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Biotechnology",
-"mcap_cr": 71210
-},
-{
-"symbol": "DIVISLAB",
-"name": "Divi's Laboratories Ltd.",
-"fno": true,
-"indices": [
-"Nifty Next 50",
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Drug Manufacturers - Specialty & Generic",
-"mcap_cr": 334490
-},
-{
-"symbol": "FLUOROCHEM",
-"name": "Gujarat Fluorochemicals Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Specialty Chemicals",
-"mcap_cr": 60900
-},
-{
-"symbol": "HAL",
-"name": "Hindustan Aeronautics Ltd.",
-"fno": true,
-"indices": [
-"Nifty Next 50",
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Aerospace & Defense",
-"mcap_cr": 385382
-},
-{
-"symbol": "NYKAA",
-"name": "FSN E-Commerce Ventures Ltd.",
-"fno": true,
-"indices": [
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Internet Retail",
-"mcap_cr": 109939
-},
-{
-"symbol": "PERSISTENT",
-"name": "Persistent Systems Ltd.",
-"fno": true,
-"indices": [
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Information Technology Services",
-"mcap_cr": 104187
-},
-{
-"symbol": "PTCIL",
-"name": "PTC Industries Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Metal Fabrication",
-"mcap_cr": 41719
-},
-{
-"symbol": "SUNPHARMA",
-"name": "Sun Pharmaceutical Industries Ltd.",
-"fno": true,
-"indices": [
-"Nifty 50",
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Drug Manufacturers - Specialty & Generic",
-"mcap_cr": 518256
-},
-{
-"symbol": "ZENSARTECH",
-"name": "Zensar Technolgies Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Information Technology Services",
-"mcap_cr": 12811
-},
-{
-"symbol": "ACE",
-"name": "Action Construction Equipment Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Farm & Heavy Construction Machinery",
-"mcap_cr": 15691
-},
-{
-"symbol": "APOLLOTYRE",
-"name": "Apollo Tyres Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Auto Parts",
-"mcap_cr": 27375
-},
-{
-"symbol": "BALKRISIND",
-"name": "Balkrishna Industries Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Auto Parts",
-"mcap_cr": 46048
-},
-{
-"symbol": "BANKINDIA",
-"name": "Bank of India",
-"fno": true,
-"indices": [
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Banks - Regional",
-"mcap_cr": 73207
-},
-{
-"symbol": "BBOX",
-"name": "Black Box Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Information Technology Services",
-"mcap_cr": 19937
-},
-{
-"symbol": "BEML",
-"name": "BEML Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Conglomerates",
-"mcap_cr": 19933
-},
-{
-"symbol": "BSE",
-"name": "BSE Ltd.",
-"fno": true,
-"indices": [
-"Nifty 50",
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Financial Data & Stock Exchanges",
-"mcap_cr": 174148
-},
-{
-"symbol": "COHANCE",
-"name": "Cohance Lifesciences Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Drug Manufacturers - Specialty & Generic",
-"mcap_cr": 21251
+"mcap_cr": 112895
 },
 {
 "symbol": "DOMS",
@@ -603,41 +466,17 @@
 "Nifty 500"
 ],
 "sector": "Business Equipment & Supplies",
-"mcap_cr": 15077
+"mcap_cr": 14648
 },
 {
-"symbol": "EICHERMOT",
-"name": "Eicher Motors Ltd.",
-"fno": true,
-"indices": [
-"Nifty 50",
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Auto Manufacturers",
-"mcap_cr": 229604
-},
-{
-"symbol": "GLENMARK",
-"name": "Glenmark Pharmaceuticals Ltd.",
-"fno": true,
-"indices": [
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Drug Manufacturers - Specialty & Generic",
-"mcap_cr": 92852
-},
-{
-"symbol": "GROWW",
-"name": "Billionbrains Garage Ventures Ltd.",
+"symbol": "EIHOTEL",
+"name": "EIH Ltd.",
 "fno": false,
 "indices": [
-"Nifty 200",
 "Nifty 500"
 ],
-"sector": "Capital Markets",
-"mcap_cr": 149205
+"sector": "Lodging",
+"mcap_cr": 21819
 },
 {
 "symbol": "HCLTECH",
@@ -649,30 +488,115 @@
 "Nifty 500"
 ],
 "sector": "Information Technology Services",
-"mcap_cr": 392921
+"mcap_cr": 390593
 },
 {
-"symbol": "HINDUNILVR",
-"name": "Hindustan Unilever Ltd.",
+"symbol": "LAURUSLABS",
+"name": "Laurus Labs Ltd.",
+"fno": true,
+"indices": [
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Drug Manufacturers - Specialty & Generic",
+"mcap_cr": 154529
+},
+{
+"symbol": "PPLPHARMA",
+"name": "Piramal Pharma Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Drug Manufacturers - Specialty & Generic",
+"mcap_cr": 36270
+},
+{
+"symbol": "PRIVISCL",
+"name": "Privi Speciality Chemicals Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Specialty Chemicals",
+"mcap_cr": 16245
+},
+{
+"symbol": "SUNPHARMA",
+"name": "Sun Pharmaceutical Industries Ltd.",
 "fno": true,
 "indices": [
 "Nifty 50",
 "Nifty 200",
 "Nifty 500"
 ],
-"sector": "Household & Personal Products",
-"mcap_cr": 511107
+"sector": "Drug Manufacturers - Specialty & Generic",
+"mcap_cr": 515857
 },
 {
-"symbol": "INDUSINDBK",
-"name": "IndusInd Bank Ltd.",
+"symbol": "ANTHEM",
+"name": "Anthem Biosciences Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Biotechnology",
+"mcap_cr": 58709
+},
+{
+"symbol": "BBOX",
+"name": "Black Box Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Information Technology Services",
+"mcap_cr": 19893
+},
+{
+"symbol": "BEML",
+"name": "BEML Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Conglomerates",
+"mcap_cr": 20347
+},
+{
+"symbol": "BSE",
+"name": "BSE Ltd.",
+"fno": true,
+"indices": [
+"Nifty 50",
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Financial Data & Stock Exchanges",
+"mcap_cr": 174063
+},
+{
+"symbol": "EICHERMOT",
+"name": "Eicher Motors Ltd.",
+"fno": true,
+"indices": [
+"Nifty 50",
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Auto Manufacturers",
+"mcap_cr": 229590
+},
+{
+"symbol": "GLENMARK",
+"name": "Glenmark Pharmaceuticals Ltd.",
 "fno": true,
 "indices": [
 "Nifty 200",
 "Nifty 500"
 ],
-"sector": "Banks - Regional",
-"mcap_cr": 77576
+"sector": "Drug Manufacturers - Specialty & Generic",
+"mcap_cr": 94003
 },
 {
 "symbol": "KALYANKJIL",
@@ -683,49 +607,27 @@
 "Nifty 500"
 ],
 "sector": "Luxury Goods",
-"mcap_cr": 70680
+"mcap_cr": 72399
 },
 {
-"symbol": "LGEINDIA",
-"name": "LG Electronics India Ltd.",
-"fno": false,
-"indices": [
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Consumer Electronics",
-"mcap_cr": 112988
-},
-{
-"symbol": "MEDANTA",
-"name": "Global Health Ltd.",
+"symbol": "MINDACORP",
+"name": "Minda Corporation Ltd.",
 "fno": false,
 "indices": [
 "Nifty 500"
 ],
-"sector": "Medical Care Facilities",
-"mcap_cr": 42074
+"sector": "Auto Parts",
+"mcap_cr": 19818
 },
 {
-"symbol": "PPLPHARMA",
-"name": "Piramal Pharma Ltd.",
+"symbol": "RKFORGE",
+"name": "Ramkrishna Forgings Ltd.",
 "fno": false,
 "indices": [
 "Nifty 500"
 ],
-"sector": "Drug Manufacturers - Specialty & Generic",
-"mcap_cr": 35770
-},
-{
-"symbol": "SRF",
-"name": "SRF Ltd.",
-"fno": true,
-"indices": [
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Conglomerates",
-"mcap_cr": 78305
+"sector": "Metal Fabrication",
+"mcap_cr": 16369
 },
 {
 "symbol": "STARHEALTH",
@@ -735,7 +637,105 @@
 "Nifty 500"
 ],
 "sector": "Insurance - Life",
-"mcap_cr": 37199
+"mcap_cr": 37461
+},
+{
+"symbol": "TORNTPHARM",
+"name": "Torrent Pharmaceuticals Ltd.",
+"fno": true,
+"indices": [
+"Nifty Next 50",
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Drug Manufacturers - Specialty & Generic",
+"mcap_cr": 194178
+},
+{
+"symbol": "URBANCO",
+"name": "Urban Company Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Software - Application",
+"mcap_cr": 32628
+},
+{
+"symbol": "WELSPUNLIV",
+"name": "Welspun Living Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Textile Manufacturing",
+"mcap_cr": 24591
+},
+{
+"symbol": "ZYDUSLIFE",
+"name": "Zydus Lifesciences Ltd.",
+"fno": true,
+"indices": [
+"Nifty Next 50",
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Drug Manufacturers - Specialty & Generic",
+"mcap_cr": 133047
+},
+{
+"symbol": "ASAHIINDIA",
+"name": "Asahi India Glass Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Auto Parts",
+"mcap_cr": 29844
+},
+{
+"symbol": "BANKBARODA",
+"name": "Bank of Baroda",
+"fno": true,
+"indices": [
+"Nifty Next 50",
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Banks - Regional",
+"mcap_cr": 150125
+},
+{
+"symbol": "DLF",
+"name": "DLF Ltd.",
+"fno": true,
+"indices": [
+"Nifty Next 50",
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Real Estate - Development",
+"mcap_cr": 194832
+},
+{
+"symbol": "ENGINERSIN",
+"name": "Engineers India Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Engineering & Construction",
+"mcap_cr": 18418
+},
+{
+"symbol": "PETRONET",
+"name": "Petronet LNG Ltd.",
+"fno": true,
+"indices": [
+"Nifty 500"
+],
+"sector": "Oil & Gas Refining & Marketing",
+"mcap_cr": 50625
 },
 {
 "symbol": "TCS",
@@ -750,221 +750,16 @@
 "mcap_cr": null
 },
 {
-"symbol": "WELSPUNLIV",
-"name": "Welspun Living Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Textile Manufacturing",
-"mcap_cr": 25923
-},
-{
-"symbol": "ZYDUSLIFE",
-"name": "Zydus Lifesciences Ltd.",
-"fno": true,
-"indices": [
-"Nifty Next 50",
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Drug Manufacturers - Specialty & Generic",
-"mcap_cr": 132668
-},
-{
-"symbol": "360ONE",
-"name": "360 ONE WAM Ltd.",
-"fno": true,
-"indices": [
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Asset Management",
-"mcap_cr": 55019
-},
-{
-"symbol": "ASAHIINDIA",
-"name": "Asahi India Glass Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Auto Parts",
-"mcap_cr": 30171
-},
-{
-"symbol": "DLF",
-"name": "DLF Ltd.",
-"fno": true,
-"indices": [
-"Nifty Next 50",
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Real Estate - Development",
-"mcap_cr": 195822
-},
-{
-"symbol": "DRREDDY",
-"name": "Dr. Reddy's Laboratories Ltd.",
+"symbol": "TRENT",
+"name": "Trent Ltd.",
 "fno": true,
 "indices": [
 "Nifty 50",
 "Nifty 200",
 "Nifty 500"
 ],
-"sector": "Drug Manufacturers - Specialty & Generic",
-"mcap_cr": 110631
-},
-{
-"symbol": "EMCURE",
-"name": "Emcure Pharmaceuticals Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Drug Manufacturers - Specialty & Generic",
-"mcap_cr": 42051
-},
-{
-"symbol": "ENGINERSIN",
-"name": "Engineers India Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Engineering & Construction",
-"mcap_cr": 18303
-},
-{
-"symbol": "GABRIEL",
-"name": "Gabriel India Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Auto Parts",
-"mcap_cr": 28310
-},
-{
-"symbol": "GLAND",
-"name": "Gland Pharma Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Drug Manufacturers - Specialty & Generic",
-"mcap_cr": 54273
-},
-{
-"symbol": "INDIGO",
-"name": "InterGlobe Aviation Ltd.",
-"fno": true,
-"indices": [
-"Nifty 50",
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Airlines",
-"mcap_cr": 214407
-},
-{
-"symbol": "LEMONTREE",
-"name": "Lemon Tree Hotels Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Lodging",
-"mcap_cr": 9221
-},
-{
-"symbol": "PNB",
-"name": "Punjab National Bank",
-"fno": true,
-"indices": [
-"Nifty Next 50",
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Banks - Regional",
-"mcap_cr": 162303
-},
-{
-"symbol": "SAILIFE",
-"name": "Sai Life Sciences Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Diagnostics & Research",
-"mcap_cr": 45737
-},
-{
-"symbol": "SYNGENE",
-"name": "Syngene International Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Diagnostics & Research",
-"mcap_cr": 17228
-},
-{
-"symbol": "TATACONSUM",
-"name": "Tata Consumer Products Ltd.",
-"fno": true,
-"indices": [
-"Nifty 50",
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Packaged Foods",
-"mcap_cr": 114302
-},
-{
-"symbol": "UNIONBANK",
-"name": "Union Bank of India",
-"fno": true,
-"indices": [
-"Nifty Next 50",
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Banks - Regional",
-"mcap_cr": 148939
-},
-{
-"symbol": "UNOMINDA",
-"name": "UNO Minda Ltd.",
-"fno": true,
-"indices": [
-"Nifty 500"
-],
-"sector": "Auto Parts",
-"mcap_cr": 77334
-},
-{
-"symbol": "URBANCO",
-"name": "Urban Company Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Software - Application",
-"mcap_cr": 33521
-},
-{
-"symbol": "APOLLOHOSP",
-"name": "Apollo Hospitals Enterprise Ltd.",
-"fno": true,
-"indices": [
-"Nifty 50",
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Medical Care Facilities",
-"mcap_cr": 137976
+"sector": "Apparel Retail",
+"mcap_cr": 171978
 },
 {
 "symbol": "ATHERENERG",
@@ -974,19 +769,7 @@
 "Nifty 500"
 ],
 "sector": "Auto Manufacturers",
-"mcap_cr": 87621
-},
-{
-"symbol": "BOSCHLTD",
-"name": "Bosch Ltd.",
-"fno": true,
-"indices": [
-"Nifty Next 50",
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Auto Parts",
-"mcap_cr": null
+"mcap_cr": 85833
 },
 {
 "symbol": "DATAPATTNS",
@@ -996,70 +779,28 @@
 "Nifty 500"
 ],
 "sector": "Aerospace & Defense",
-"mcap_cr": 29060
+"mcap_cr": 29504
 },
 {
-"symbol": "INDHOTEL",
-"name": "Indian Hotels Co. Ltd.",
+"symbol": "PHOENIXLTD",
+"name": "Phoenix Mills Ltd.",
 "fno": true,
 "indices": [
 "Nifty 200",
 "Nifty 500"
 ],
-"sector": "Lodging",
-"mcap_cr": 127518
+"sector": "Real Estate - Diversified",
+"mcap_cr": 79660
 },
 {
-"symbol": "MAXHEALTH",
-"name": "Max Healthcare Institute Ltd.",
-"fno": true,
-"indices": [
-"Nifty 50",
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Medical Care Facilities",
-"mcap_cr": 110663
-},
-{
-"symbol": "MINDACORP",
-"name": "Minda Corporation Ltd.",
+"symbol": "SAILIFE",
+"name": "Sai Life Sciences Ltd.",
 "fno": false,
 "indices": [
 "Nifty 500"
 ],
-"sector": "Auto Parts",
-"mcap_cr": 19929
-},
-{
-"symbol": "NAVINFLUOR",
-"name": "Navin Fluorine International Ltd.",
-"fno": true,
-"indices": [
-"Nifty 500"
-],
-"sector": "Chemicals",
-"mcap_cr": 60243
-},
-{
-"symbol": "PRIVISCL",
-"name": "Privi Speciality Chemicals Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Specialty Chemicals",
-"mcap_cr": 16333
-},
-{
-"symbol": "RKFORGE",
-"name": "Ramkrishna Forgings Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Metal Fabrication",
-"mcap_cr": 16851
+"sector": "Diagnostics & Research",
+"mcap_cr": 45027
 },
 {
 "symbol": "ABB",
@@ -1071,28 +812,7 @@
 "Nifty 500"
 ],
 "sector": "Electrical Equipment & Parts",
-"mcap_cr": 159673
-},
-{
-"symbol": "ABCAPITAL",
-"name": "Aditya Birla Capital Ltd.",
-"fno": true,
-"indices": [
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Financial Conglomerates",
-"mcap_cr": 111225
-},
-{
-"symbol": "ABDL",
-"name": "Allied Blenders and Distillers Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Beverages - Wineries & Distilleries",
-"mcap_cr": 21939
+"mcap_cr": 159133
 },
 {
 "symbol": "AEGISLOG",
@@ -1102,19 +822,39 @@
 "Nifty 500"
 ],
 "sector": "Oil & Gas Refining & Marketing",
-"mcap_cr": 56191
+"mcap_cr": 56301
 },
 {
-"symbol": "AXISBANK",
-"name": "Axis Bank Ltd.",
+"symbol": "ANANDRATHI",
+"name": "Anand Rathi Wealth Ltd.",
+"fno": true,
+"indices": [
+"Nifty 500"
+],
+"sector": "Asset Management",
+"mcap_cr": 41309
+},
+{
+"symbol": "APOLLOHOSP",
+"name": "Apollo Hospitals Enterprise Ltd.",
 "fno": true,
 "indices": [
 "Nifty 50",
 "Nifty 200",
 "Nifty 500"
 ],
-"sector": "Banks - Regional",
-"mcap_cr": 433929
+"sector": "Medical Care Facilities",
+"mcap_cr": 138199
+},
+{
+"symbol": "ASTERDM",
+"name": "Aster DM Quality Care Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Medical Care Facilities",
+"mcap_cr": 76167
 },
 {
 "symbol": "BAJAJHLDNG",
@@ -1126,7 +866,19 @@
 "Nifty 500"
 ],
 "sector": "Asset Management",
-"mcap_cr": 129991
+"mcap_cr": 128355
+},
+{
+"symbol": "BEL",
+"name": "Bharat Electronics Ltd.",
+"fno": true,
+"indices": [
+"Nifty 50",
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Aerospace & Defense",
+"mcap_cr": 311397
 },
 {
 "symbol": "BHEL",
@@ -1137,7 +889,7 @@
 "Nifty 500"
 ],
 "sector": "Specialty Industrial Machinery",
-"mcap_cr": 157529
+"mcap_cr": 155840
 },
 {
 "symbol": "CIPLA",
@@ -1149,7 +901,7 @@
 "Nifty 500"
 ],
 "sector": "Drug Manufacturers - Specialty & Generic",
-"mcap_cr": 123252
+"mcap_cr": 122266
 },
 {
 "symbol": "COROMANDEL",
@@ -1159,7 +911,7 @@
 "Nifty 500"
 ],
 "sector": "Agricultural Inputs",
-"mcap_cr": 60828
+"mcap_cr": 59649
 },
 {
 "symbol": "ENDURANCE",
@@ -1169,7 +921,7 @@
 "Nifty 500"
 ],
 "sector": "Auto Parts",
-"mcap_cr": 40253
+"mcap_cr": 41062
 },
 {
 "symbol": "ENRIN",
@@ -1181,7 +933,17 @@
 "Nifty 500"
 ],
 "sector": "Electrical Equipment & Parts",
-"mcap_cr": 123278
+"mcap_cr": 119585
+},
+{
+"symbol": "FRACTAL",
+"name": "Fractal Analytics Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Software - Infrastructure",
+"mcap_cr": 14573
 },
 {
 "symbol": "FSL",
@@ -1191,7 +953,19 @@
 "Nifty 500"
 ],
 "sector": "Information Technology Services",
-"mcap_cr": 20687
+"mcap_cr": 21096
+},
+{
+"symbol": "HAL",
+"name": "Hindustan Aeronautics Ltd.",
+"fno": true,
+"indices": [
+"Nifty Next 50",
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Aerospace & Defense",
+"mcap_cr": 384546
 },
 {
 "symbol": "HDFCAMC",
@@ -1203,7 +977,439 @@
 "Nifty 500"
 ],
 "sector": "Asset Management",
-"mcap_cr": 117161
+"mcap_cr": 114684
+},
+{
+"symbol": "HINDUNILVR",
+"name": "Hindustan Unilever Ltd.",
+"fno": true,
+"indices": [
+"Nifty 50",
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Household & Personal Products",
+"mcap_cr": 505750
+},
+{
+"symbol": "KFINTECH",
+"name": "Kfin Technologies Ltd.",
+"fno": true,
+"indices": [
+"Nifty 500"
+],
+"sector": "Software - Application",
+"mcap_cr": 16887
+},
+{
+"symbol": "KPRMILL",
+"name": "K.P.R. Mill Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Textile Manufacturing",
+"mcap_cr": 41935
+},
+{
+"symbol": "LODHA",
+"name": "Lodha Developers Ltd.",
+"fno": true,
+"indices": [
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Real Estate - Development",
+"mcap_cr": 126275
+},
+{
+"symbol": "LT",
+"name": "Larsen & Toubro Ltd.",
+"fno": true,
+"indices": [
+"Nifty 50",
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Engineering & Construction",
+"mcap_cr": 585990
+},
+{
+"symbol": "MAXHEALTH",
+"name": "Max Healthcare Institute Ltd.",
+"fno": true,
+"indices": [
+"Nifty 50",
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Medical Care Facilities",
+"mcap_cr": 110030
+},
+{
+"symbol": "PWL",
+"name": "Physicswallah Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Education & Training Services",
+"mcap_cr": 41539
+},
+{
+"symbol": "SHYAMMETL",
+"name": "Shyam Metalics and Energy Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Steel",
+"mcap_cr": 35196
+},
+{
+"symbol": "SOLARINDS",
+"name": "Solar Industries India Ltd.",
+"fno": true,
+"indices": [
+"Nifty Next 50",
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Specialty Chemicals",
+"mcap_cr": 178899
+},
+{
+"symbol": "ACE",
+"name": "Action Construction Equipment Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Farm & Heavy Construction Machinery",
+"mcap_cr": 15712
+},
+{
+"symbol": "BIOCON",
+"name": "Biocon Ltd.",
+"fno": true,
+"indices": [
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Biotechnology",
+"mcap_cr": 70784
+},
+{
+"symbol": "BLS",
+"name": "BLS International Services Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Specialty Business Services",
+"mcap_cr": 11418
+},
+{
+"symbol": "FORCEMOT",
+"name": "Force Motors Ltd.",
+"fno": true,
+"indices": [
+"Nifty 500"
+],
+"sector": "Auto Manufacturers",
+"mcap_cr": 34680
+},
+{
+"symbol": "INOXINDIA",
+"name": "INOX India Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Specialty Industrial Machinery",
+"mcap_cr": 24635
+},
+{
+"symbol": "MEDANTA",
+"name": "Global Health Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Medical Care Facilities",
+"mcap_cr": 41789
+},
+{
+"symbol": "SOBHA",
+"name": "Sobha Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Real Estate - Development",
+"mcap_cr": 13607
+},
+{
+"symbol": "WOCKPHARMA",
+"name": "Wockhardt Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Drug Manufacturers - Specialty & Generic",
+"mcap_cr": 37269
+},
+{
+"symbol": "AXISBANK",
+"name": "Axis Bank Ltd.",
+"fno": true,
+"indices": [
+"Nifty 50",
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Banks - Regional",
+"mcap_cr": 434708
+},
+{
+"symbol": "BANKINDIA",
+"name": "Bank of India",
+"fno": true,
+"indices": [
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Banks - Regional",
+"mcap_cr": 74117
+},
+{
+"symbol": "BELRISE",
+"name": "Belrise Industries Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Auto Parts",
+"mcap_cr": 26968
+},
+{
+"symbol": "CHOICEIN",
+"name": "Choice International Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Capital Markets",
+"mcap_cr": 16947
+},
+{
+"symbol": "EMCURE",
+"name": "Emcure Pharmaceuticals Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Drug Manufacturers - Specialty & Generic",
+"mcap_cr": 42053
+},
+{
+"symbol": "FORTIS",
+"name": "Fortis Healthcare Ltd.",
+"fno": true,
+"indices": [
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Medical Care Facilities",
+"mcap_cr": 66512
+},
+{
+"symbol": "INDIGO",
+"name": "InterGlobe Aviation Ltd.",
+"fno": true,
+"indices": [
+"Nifty 50",
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Airlines",
+"mcap_cr": 211623
+},
+{
+"symbol": "INDUSINDBK",
+"name": "IndusInd Bank Ltd.",
+"fno": true,
+"indices": [
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Banks - Regional",
+"mcap_cr": 77202
+},
+{
+"symbol": "NAUKRI",
+"name": "Info Edge (India) Ltd.",
+"fno": true,
+"indices": [
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Internet Content & Information",
+"mcap_cr": 79070
+},
+{
+"symbol": "NH",
+"name": "Narayana Hrudayalaya Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Medical Care Facilities",
+"mcap_cr": 40003
+},
+{
+"symbol": "RAINBOW",
+"name": "Rainbow Childrens Medicare Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Medical Care Facilities",
+"mcap_cr": 13323
+},
+{
+"symbol": "RBLBANK",
+"name": "RBL Bank Ltd.",
+"fno": true,
+"indices": [
+"Nifty 500"
+],
+"sector": "Banks - Regional",
+"mcap_cr": 62918
+},
+{
+"symbol": "TRIDENT",
+"name": "Trident Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Textile Manufacturing",
+"mcap_cr": 12459
+},
+{
+"symbol": "ZENTEC",
+"name": "Zen Technologies Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Aerospace & Defense",
+"mcap_cr": 17521
+},
+{
+"symbol": "APOLLOTYRE",
+"name": "Apollo Tyres Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Auto Parts",
+"mcap_cr": 27271
+},
+{
+"symbol": "AZAD",
+"name": "Azad Engineering Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Specialty Industrial Machinery",
+"mcap_cr": 18538
+},
+{
+"symbol": "BAJFINANCE",
+"name": "Bajaj Finance Ltd.",
+"fno": true,
+"indices": [
+"Nifty 50",
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Credit Services",
+"mcap_cr": 676714
+},
+{
+"symbol": "CEMPRO",
+"name": "Cemindia Projects Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Engineering & Construction",
+"mcap_cr": 26022
+},
+{
+"symbol": "DELHIVERY",
+"name": "Delhivery Ltd.",
+"fno": true,
+"indices": [
+"Nifty 500"
+],
+"sector": "Integrated Freight & Logistics",
+"mcap_cr": 34471
+},
+{
+"symbol": "EMAMILTD",
+"name": "Emami Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Household & Personal Products",
+"mcap_cr": 17597
+},
+{
+"symbol": "GABRIEL",
+"name": "Gabriel India Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Auto Parts",
+"mcap_cr": 27770
+},
+{
+"symbol": "GESHIP",
+"name": "Great Eastern Shipping Co. Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Marine Shipping",
+"mcap_cr": 21032
+},
+{
+"symbol": "HDFCLIFE",
+"name": "HDFC Life Insurance Company Ltd.",
+"fno": true,
+"indices": [
+"Nifty 50",
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Insurance - Life",
+"mcap_cr": 127625
+},
+{
+"symbol": "HEGAM",
+"name": "HEG Advanced Materials Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Electrical Equipment & Parts",
+"mcap_cr": 11055
 },
 {
 "symbol": "IOC",
@@ -1227,19 +1433,7 @@
 "Nifty 500"
 ],
 "sector": "Tobacco",
-"mcap_cr": 377242
-},
-{
-"symbol": "LT",
-"name": "Larsen & Toubro Ltd.",
-"fno": true,
-"indices": [
-"Nifty 50",
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Engineering & Construction",
-"mcap_cr": 590256
+"mcap_cr": 378370
 },
 {
 "symbol": "M&M",
@@ -1251,7 +1445,7 @@
 "Nifty 500"
 ],
 "sector": "Auto Manufacturers",
-"mcap_cr": 418418
+"mcap_cr": 417649
 },
 {
 "symbol": "MARUTI",
@@ -1263,305 +1457,39 @@
 "Nifty 500"
 ],
 "sector": "Auto Manufacturers",
-"mcap_cr": 428814
+"mcap_cr": 428373
 },
 {
-"symbol": "PWL",
-"name": "Physicswallah Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Education & Training Services",
-"mcap_cr": 42226
-},
-{
-"symbol": "RUBICON",
-"name": "Rubicon Research Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Drug Manufacturers - General",
-"mcap_cr": 34422
-},
-{
-"symbol": "SBILIFE",
-"name": "SBI Life Insurance Company Ltd.",
+"symbol": "TATACONSUM",
+"name": "Tata Consumer Products Ltd.",
 "fno": true,
 "indices": [
 "Nifty 50",
 "Nifty 200",
 "Nifty 500"
 ],
-"sector": "Insurance - Life",
-"mcap_cr": 179740
+"sector": "Packaged Foods",
+"mcap_cr": 112243
 },
 {
-"symbol": "SHRIPISTON",
-"name": "SPR Auto Technologies Ltd.",
+"symbol": "ABBOTINDIA",
+"name": "Abbott India Ltd.",
 "fno": false,
 "indices": [
-"Nifty 500"
-],
-"sector": "Auto Parts",
-"mcap_cr": 20964
-},
-{
-"symbol": "SYRMA",
-"name": "Syrma SGS Technology Ltd.",
-"fno": true,
-"indices": [
-"Nifty 500"
-],
-"sector": "Electronic Components",
-"mcap_cr": 32034
-},
-{
-"symbol": "BEL",
-"name": "Bharat Electronics Ltd.",
-"fno": true,
-"indices": [
-"Nifty 50",
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Aerospace & Defense",
-"mcap_cr": 311506
-},
-{
-"symbol": "DELHIVERY",
-"name": "Delhivery Ltd.",
-"fno": true,
-"indices": [
-"Nifty 500"
-],
-"sector": "Integrated Freight & Logistics",
-"mcap_cr": 34876
-},
-{
-"symbol": "FORCEMOT",
-"name": "Force Motors Ltd.",
-"fno": true,
-"indices": [
-"Nifty 500"
-],
-"sector": "Auto Manufacturers",
-"mcap_cr": 34219
-},
-{
-"symbol": "KFINTECH",
-"name": "Kfin Technologies Ltd.",
-"fno": true,
-"indices": [
-"Nifty 500"
-],
-"sector": "Software - Application",
-"mcap_cr": 17362
-},
-{
-"symbol": "NH",
-"name": "Narayana Hrudayalaya Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Medical Care Facilities",
-"mcap_cr": 40163
-},
-{
-"symbol": "PHOENIXLTD",
-"name": "Phoenix Mills Ltd.",
-"fno": true,
-"indices": [
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Real Estate - Diversified",
-"mcap_cr": 80018
-},
-{
-"symbol": "TORNTPHARM",
-"name": "Torrent Pharmaceuticals Ltd.",
-"fno": true,
-"indices": [
-"Nifty Next 50",
-"Nifty 200",
 "Nifty 500"
 ],
 "sector": "Drug Manufacturers - Specialty & Generic",
-"mcap_cr": 194920
+"mcap_cr": 56396
 },
 {
-"symbol": "BLS",
-"name": "BLS International Services Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Specialty Business Services",
-"mcap_cr": 12118
-},
-{
-"symbol": "CHOICEIN",
-"name": "Choice International Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Capital Markets",
-"mcap_cr": 17541
-},
-{
-"symbol": "FACT",
-"name": "Fertilisers and Chemicals Travancore Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Agricultural Inputs",
-"mcap_cr": 52717
-},
-{
-"symbol": "GAIL",
-"name": "GAIL (India) Ltd.",
-"fno": true,
-"indices": [
-"Nifty Next 50",
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Utilities - Regulated Gas",
-"mcap_cr": 122625
-},
-{
-"symbol": "GRAPHITE",
-"name": "Graphite India Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Electrical Equipment & Parts",
-"mcap_cr": 16070
-},
-{
-"symbol": "INOXINDIA",
-"name": "INOX India Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Specialty Industrial Machinery",
-"mcap_cr": 24410
-},
-{
-"symbol": "MOTHERSON",
-"name": "Samvardhana Motherson International Ltd.",
-"fno": true,
-"indices": [
-"Nifty Next 50",
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Auto Parts",
-"mcap_cr": 175182
-},
-{
-"symbol": "PARADEEP",
-"name": "Paradeep Phosphates Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Agricultural Inputs",
-"mcap_cr": 15433
-},
-{
-"symbol": "PRESTIGE",
-"name": "Prestige Estates Projects Ltd.",
-"fno": true,
-"indices": [
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Real Estate - Diversified",
-"mcap_cr": 70821
-},
-{
-"symbol": "TRIDENT",
-"name": "Trident Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Textile Manufacturing",
-"mcap_cr": 12877
-},
-{
-"symbol": "TVSMOTOR",
-"name": "TVS Motor Company Ltd.",
-"fno": true,
-"indices": [
-"Nifty Next 50",
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Auto Manufacturers",
-"mcap_cr": null
-},
-{
-"symbol": "BAJFINANCE",
-"name": "Bajaj Finance Ltd.",
-"fno": true,
-"indices": [
-"Nifty 50",
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Credit Services",
-"mcap_cr": 687678
-},
-{
-"symbol": "CEATLTD",
-"name": "Ceat Ltd.",
+"symbol": "BALKRISIND",
+"name": "Balkrishna Industries Ltd.",
 "fno": false,
 "indices": [
 "Nifty 500"
 ],
 "sector": "Auto Parts",
-"mcap_cr": 14046
-},
-{
-"symbol": "CENTRALBK",
-"name": "Central Bank of India",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Banks - Regional",
-"mcap_cr": 28838
-},
-{
-"symbol": "HDFCLIFE",
-"name": "HDFC Life Insurance Company Ltd.",
-"fno": true,
-"indices": [
-"Nifty 50",
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Insurance - Life",
-"mcap_cr": 128234
-},
-{
-"symbol": "HEGAM",
-"name": "HEG Advanced Materials Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Electrical Equipment & Parts",
-"mcap_cr": 11404
+"mcap_cr": 45147
 },
 {
 "symbol": "HINDPETRO",
@@ -1572,103 +1500,39 @@
 "Nifty 500"
 ],
 "sector": "Oil & Gas Refining & Marketing",
-"mcap_cr": 83038
+"mcap_cr": 83592
 },
 {
-"symbol": "JSWSTEEL",
-"name": "JSW Steel Ltd.",
+"symbol": "PNB",
+"name": "Punjab National Bank",
 "fno": true,
 "indices": [
-"Nifty 50",
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Steel",
-"mcap_cr": 317567
-},
-{
-"symbol": "KPRMILL",
-"name": "K.P.R. Mill Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Textile Manufacturing",
-"mcap_cr": 42415
-},
-{
-"symbol": "LODHA",
-"name": "Lodha Developers Ltd.",
-"fno": true,
-"indices": [
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Real Estate - Development",
-"mcap_cr": 124906
-},
-{
-"symbol": "LUPIN",
-"name": "Lupin Ltd.",
-"fno": true,
-"indices": [
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Drug Manufacturers - Specialty & Generic",
-"mcap_cr": 99184
-},
-{
-"symbol": "SBIN",
-"name": "State Bank of India",
-"fno": true,
-"indices": [
-"Nifty 50",
+"Nifty Next 50",
 "Nifty 200",
 "Nifty 500"
 ],
 "sector": "Banks - Regional",
-"mcap_cr": 999676
+"mcap_cr": 162889
 },
 {
-"symbol": "SHYAMMETL",
-"name": "Shyam Metalics and Energy Ltd.",
+"symbol": "ABREL",
+"name": "Aditya Birla Real Estate Ltd.",
 "fno": false,
 "indices": [
 "Nifty 500"
 ],
-"sector": "Steel",
-"mcap_cr": 36012
+"sector": "Real Estate Services",
+"mcap_cr": 14252
 },
 {
-"symbol": "SOBHA",
-"name": "Sobha Ltd.",
+"symbol": "AEGISVOPAK",
+"name": "Aegis Vopak Terminals Ltd.",
 "fno": false,
 "indices": [
 "Nifty 500"
 ],
-"sector": "Real Estate - Development",
-"mcap_cr": 14094
-},
-{
-"symbol": "VIJAYA",
-"name": "Vijaya Diagnostic Centre Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Diagnostics & Research",
-"mcap_cr": 15890
-},
-{
-"symbol": "ZENTEC",
-"name": "Zen Technologies Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Aerospace & Defense",
-"mcap_cr": 17241
+"sector": "Oil & Gas Equipment & Services",
+"mcap_cr": 34447
 },
 {
 "symbol": "CAMS",
@@ -1678,88 +1542,119 @@
 "Nifty 500"
 ],
 "sector": "Information Technology Services",
-"mcap_cr": 18494
+"mcap_cr": 17910
 },
 {
-"symbol": "CEMPRO",
-"name": "Cemindia Projects Ltd.",
+"symbol": "DEEPAKNTR",
+"name": "Deepak Nitrite Ltd.",
 "fno": false,
 "indices": [
 "Nifty 500"
 ],
-"sector": "Engineering & Construction",
-"mcap_cr": 25799
+"sector": "Chemicals",
+"mcap_cr": 21575
 },
 {
-"symbol": "LENSKART",
-"name": "Lenskart Solutions Ltd.",
-"fno": false,
-"indices": [
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Medical Instruments & Supplies",
-"mcap_cr": 123532
-},
-{
-"symbol": "POLYMED",
-"name": "Poly Medicure Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Medical Instruments & Supplies",
-"mcap_cr": 19115
-},
-{
-"symbol": "ABBOTINDIA",
-"name": "Abbott India Ltd.",
+"symbol": "GLAND",
+"name": "Gland Pharma Ltd.",
 "fno": false,
 "indices": [
 "Nifty 500"
 ],
 "sector": "Drug Manufacturers - Specialty & Generic",
-"mcap_cr": 56863
+"mcap_cr": 54920
 },
 {
-"symbol": "ANANDRATHI",
-"name": "Anand Rathi Wealth Ltd.",
-"fno": true,
+"symbol": "GRANULES",
+"name": "Granules India Ltd.",
+"fno": false,
 "indices": [
 "Nifty 500"
 ],
-"sector": "Asset Management",
-"mcap_cr": 41676
+"sector": "Drug Manufacturers - Specialty & Generic",
+"mcap_cr": 23331
 },
 {
-"symbol": "AZAD",
-"name": "Azad Engineering Ltd.",
+"symbol": "KIMS",
+"name": "Krishna Institute of Medical Sciences Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Medical Care Facilities",
+"mcap_cr": 32271
+},
+{
+"symbol": "MTARTECH",
+"name": "MTAR Technologies Ltd.",
 "fno": false,
 "indices": [
 "Nifty 500"
 ],
 "sector": "Specialty Industrial Machinery",
-"mcap_cr": 18501
+"mcap_cr": 22550
 },
 {
-"symbol": "CARBORUNIV",
-"name": "Carborundum Universal Ltd.",
+"symbol": "NEULANDLAB",
+"name": "Neuland Laboratories Ltd.",
 "fno": false,
 "indices": [
 "Nifty 500"
 ],
-"sector": "Tools & Accessories",
-"mcap_cr": 20286
+"sector": "Drug Manufacturers - Specialty & Generic",
+"mcap_cr": 29156
 },
 {
-"symbol": "CDSL",
-"name": "Central Depository Services (India) Ltd.",
-"fno": true,
+"symbol": "SHRIPISTON",
+"name": "SPR Auto Technologies Ltd.",
+"fno": false,
 "indices": [
 "Nifty 500"
 ],
-"sector": "Capital Markets",
-"mcap_cr": 29335
+"sector": "Auto Parts",
+"mcap_cr": 20752
+},
+{
+"symbol": "SYNGENE",
+"name": "Syngene International Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Diagnostics & Research",
+"mcap_cr": 17320
+},
+{
+"symbol": "WELCORP",
+"name": "Welspun Corp Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Steel",
+"mcap_cr": 60499
+},
+{
+"symbol": "WIPRO",
+"name": "Wipro Ltd.",
+"fno": true,
+"indices": [
+"Nifty Next 50",
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Information Technology Services",
+"mcap_cr": 187351
+},
+{
+"symbol": "ABDL",
+"name": "Allied Blenders and Distillers Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Beverages - Wineries & Distilleries",
+"mcap_cr": 22545
 },
 {
 "symbol": "CMPDI",
@@ -1772,372 +1667,35 @@
 "mcap_cr": null
 },
 {
-"symbol": "DEEPAKNTR",
-"name": "Deepak Nitrite Ltd.",
+"symbol": "POLYMED",
+"name": "Poly Medicure Ltd.",
 "fno": false,
 "indices": [
 "Nifty 500"
 ],
-"sector": "Chemicals",
-"mcap_cr": 22242
+"sector": "Medical Instruments & Supplies",
+"mcap_cr": 19542
 },
 {
-"symbol": "GRANULES",
-"name": "Granules India Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Drug Manufacturers - Specialty & Generic",
-"mcap_cr": 23534
-},
-{
-"symbol": "GRASIM",
-"name": "Grasim Industries Ltd.",
-"fno": true,
-"indices": [
-"Nifty 50",
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Building Materials",
-"mcap_cr": 210934
-},
-{
-"symbol": "KPIL",
-"name": "Kalpataru Projects International Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Engineering & Construction",
-"mcap_cr": 22373
-},
-{
-"symbol": "LICI",
-"name": "Life Insurance Corporation of India",
+"symbol": "SRF",
+"name": "SRF Ltd.",
 "fno": true,
 "indices": [
 "Nifty 200",
 "Nifty 500"
 ],
-"sector": "Insurance - Life",
-"mcap_cr": 514855
+"sector": "Conglomerates",
+"mcap_cr": 74843
 },
 {
-"symbol": "MRF",
-"name": "MRF Ltd.",
-"fno": false,
-"indices": [
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Auto Parts",
-"mcap_cr": 55177
-},
-{
-"symbol": "MTARTECH",
-"name": "MTAR Technologies Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Specialty Industrial Machinery",
-"mcap_cr": 22451
-},
-{
-"symbol": "NAUKRI",
-"name": "Info Edge (India) Ltd.",
-"fno": true,
-"indices": [
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Internet Content & Information",
-"mcap_cr": 80171
-},
-{
-"symbol": "PGEL",
-"name": "PG Electroplast Ltd.",
+"symbol": "SYRMA",
+"name": "Syrma SGS Technology Ltd.",
 "fno": true,
 "indices": [
 "Nifty 500"
 ],
 "sector": "Electronic Components",
-"mcap_cr": 15526
-},
-{
-"symbol": "PIDILITIND",
-"name": "Pidilite Industries Ltd.",
-"fno": true,
-"indices": [
-"Nifty Next 50",
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Specialty Chemicals",
-"mcap_cr": 162827
-},
-{
-"symbol": "RBLBANK",
-"name": "RBL Bank Ltd.",
-"fno": true,
-"indices": [
-"Nifty 500"
-],
-"sector": "Banks - Regional",
-"mcap_cr": 63454
-},
-{
-"symbol": "SIGNATURE",
-"name": "Signatureglobal (India) Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Real Estate - Development",
-"mcap_cr": 11488
-},
-{
-"symbol": "SOLARINDS",
-"name": "Solar Industries India Ltd.",
-"fno": true,
-"indices": [
-"Nifty Next 50",
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Specialty Chemicals",
-"mcap_cr": 180166
-},
-{
-"symbol": "TATACOMM",
-"name": "Tata Communications Ltd.",
-"fno": false,
-"indices": [
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Telecom Services",
-"mcap_cr": 50003
-},
-{
-"symbol": "ULTRACEMCO",
-"name": "UltraTech Cement Ltd.",
-"fno": true,
-"indices": [
-"Nifty 50",
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Building Materials",
-"mcap_cr": 346702
-},
-{
-"symbol": "AEGISVOPAK",
-"name": "Aegis Vopak Terminals Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Oil & Gas Equipment & Services",
-"mcap_cr": 34641
-},
-{
-"symbol": "APARINDS",
-"name": "Apar Industries Ltd.",
-"fno": true,
-"indices": [
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Electrical Equipment & Parts",
-"mcap_cr": 65467
-},
-{
-"symbol": "DEEPAKFERT",
-"name": "Deepak Fertilisers & Petrochemicals Corp. Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Chemicals",
-"mcap_cr": 17595
-},
-{
-"symbol": "FORTIS",
-"name": "Fortis Healthcare Ltd.",
-"fno": true,
-"indices": [
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Medical Care Facilities",
-"mcap_cr": 67474
-},
-{
-"symbol": "INDIANB",
-"name": "Indian Bank",
-"fno": true,
-"indices": [
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Banks - Regional",
-"mcap_cr": 117718
-},
-{
-"symbol": "MAHABANK",
-"name": "Bank of Maharashtra",
-"fno": true,
-"indices": [
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Banks - Regional",
-"mcap_cr": 67563
-},
-{
-"symbol": "NEULANDLAB",
-"name": "Neuland Laboratories Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Drug Manufacturers - Specialty & Generic",
-"mcap_cr": 29323
-},
-{
-"symbol": "OBEROIRLTY",
-"name": "Oberoi Realty Ltd.",
-"fno": true,
-"indices": [
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Real Estate - Development",
-"mcap_cr": 65557
-},
-{
-"symbol": "POWERINDIA",
-"name": "Hitachi Energy India Ltd.",
-"fno": true,
-"indices": [
-"Nifty Next 50",
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Electrical Equipment & Parts",
-"mcap_cr": 142008
-},
-{
-"symbol": "TRENT",
-"name": "Trent Ltd.",
-"fno": true,
-"indices": [
-"Nifty 50",
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Apparel Retail",
-"mcap_cr": 172501
-},
-{
-"symbol": "VBL",
-"name": "Varun Beverages Ltd.",
-"fno": true,
-"indices": [
-"Nifty Next 50",
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Beverages - Non-Alcoholic",
-"mcap_cr": 144773
-},
-{
-"symbol": "VOLTAS",
-"name": "Voltas Ltd.",
-"fno": true,
-"indices": [
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Furnishings, Fixtures & Appliances",
-"mcap_cr": 38922
-},
-{
-"symbol": "CGCL",
-"name": "Capri Global Capital Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Credit Services",
-"mcap_cr": 26747
-},
-{
-"symbol": "LALPATHLAB",
-"name": "Dr. Lal Path Labs Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Diagnostics & Research",
-"mcap_cr": 32705
-},
-{
-"symbol": "NETWEB",
-"name": "Netweb Technologies India Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Computer Hardware",
-"mcap_cr": 26600
-},
-{
-"symbol": "SIEMENS",
-"name": "Siemens Ltd.",
-"fno": true,
-"indices": [
-"Nifty Next 50",
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Specialty Industrial Machinery",
-"mcap_cr": 135312
-},
-{
-"symbol": "TITAN",
-"name": "Titan Company Ltd.",
-"fno": true,
-"indices": [
-"Nifty 50",
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Luxury Goods",
-"mcap_cr": 420764
-},
-{
-"symbol": "AJANTPHARM",
-"name": "Ajanta Pharmaceuticals Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Drug Manufacturers - Specialty & Generic",
-"mcap_cr": 41621
-},
-{
-"symbol": "ALKEM",
-"name": "Alkem Laboratories Ltd.",
-"fno": true,
-"indices": [
-"Nifty 500"
-],
-"sector": "Drug Manufacturers - Specialty & Generic",
-"mcap_cr": 63017
+"mcap_cr": 32557
 },
 {
 "symbol": "BAJAJFINSV",
@@ -2149,59 +1707,7 @@
 "Nifty 500"
 ],
 "sector": "Financial Conglomerates",
-"mcap_cr": 293645
-},
-{
-"symbol": "DEVYANI",
-"name": "Devyani International Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Restaurants",
-"mcap_cr": 15251
-},
-{
-"symbol": "DIXON",
-"name": "Dixon Technologies (India) Ltd.",
-"fno": true,
-"indices": [
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Consumer Electronics",
-"mcap_cr": 77931
-},
-{
-"symbol": "ELGIEQUIP",
-"name": "Elgi Equipments Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Specialty Industrial Machinery",
-"mcap_cr": 17148
-},
-{
-"symbol": "EMAMILTD",
-"name": "Emami Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Household & Personal Products",
-"mcap_cr": 17537
-},
-{
-"symbol": "EXIDEIND",
-"name": "Exide Industries Ltd.",
-"fno": false,
-"indices": [
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Auto Parts",
-"mcap_cr": 34085
+"mcap_cr": 290764
 },
 {
 "symbol": "GLAXO",
@@ -2211,143 +1717,115 @@
 "Nifty 500"
 ],
 "sector": "Drug Manufacturers - General",
-"mcap_cr": 46954
+"mcap_cr": 46627
 },
 {
-"symbol": "IPCALAB",
-"name": "Ipca Laboratories Ltd.",
+"symbol": "GRAPHITE",
+"name": "Graphite India Ltd.",
 "fno": false,
 "indices": [
 "Nifty 500"
 ],
-"sector": "Drug Manufacturers - Specialty & Generic",
-"mcap_cr": 46131
+"sector": "Electrical Equipment & Parts",
+"mcap_cr": 15590
 },
 {
-"symbol": "KIMS",
-"name": "Krishna Institute of Medical Sciences Ltd.",
+"symbol": "LICI",
+"name": "Life Insurance Corporation of India",
+"fno": true,
+"indices": [
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Insurance - Life",
+"mcap_cr": 519282
+},
+{
+"symbol": "NETWEB",
+"name": "Netweb Technologies India Ltd.",
 "fno": false,
 "indices": [
 "Nifty 500"
 ],
-"sector": "Medical Care Facilities",
-"mcap_cr": 32067
+"sector": "Computer Hardware",
+"mcap_cr": 26081
 },
 {
-"symbol": "LTFOODS",
-"name": "LT Foods Ltd.",
+"symbol": "PARADEEP",
+"name": "Paradeep Phosphates Ltd.",
 "fno": false,
 "indices": [
 "Nifty 500"
 ],
-"sector": "Packaged Foods",
-"mcap_cr": 14935
+"sector": "Agricultural Inputs",
+"mcap_cr": 15225
 },
 {
-"symbol": "NATCOPHARM",
-"name": "NATCO Pharma Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Drug Manufacturers - Specialty & Generic",
-"mcap_cr": 16748
-},
-{
-"symbol": "TATACAP",
-"name": "Tata Capital Ltd.",
-"fno": false,
+"symbol": "POWERINDIA",
+"name": "Hitachi Energy India Ltd.",
+"fno": true,
 "indices": [
 "Nifty Next 50",
 "Nifty 200",
 "Nifty 500"
 ],
-"sector": "Credit Services",
-"mcap_cr": 142060
+"sector": "Electrical Equipment & Parts",
+"mcap_cr": 138174
 },
 {
-"symbol": "TENNIND",
-"name": "Tenneco Clean Air India Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Auto Parts",
-"mcap_cr": 18897
-},
-{
-"symbol": "UNITDSPR",
-"name": "United Spirits Ltd.",
+"symbol": "PRESTIGE",
+"name": "Prestige Estates Projects Ltd.",
 "fno": true,
 "indices": [
 "Nifty 200",
 "Nifty 500"
 ],
-"sector": "Beverages - Wineries & Distilleries",
-"mcap_cr": 99607
+"sector": "Real Estate - Diversified",
+"mcap_cr": 71282
 },
 {
-"symbol": "GODREJPROP",
-"name": "Godrej Properties Ltd.",
+"symbol": "SIEMENS",
+"name": "Siemens Ltd.",
+"fno": true,
+"indices": [
+"Nifty Next 50",
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Specialty Industrial Machinery",
+"mcap_cr": 132032
+},
+{
+"symbol": "TATACOMM",
+"name": "Tata Communications Ltd.",
+"fno": false,
+"indices": [
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Telecom Services",
+"mcap_cr": 48520
+},
+{
+"symbol": "APARINDS",
+"name": "Apar Industries Ltd.",
 "fno": true,
 "indices": [
 "Nifty 200",
 "Nifty 500"
 ],
-"sector": "Real Estate - Development",
-"mcap_cr": 54673
+"sector": "Electrical Equipment & Parts",
+"mcap_cr": 63646
 },
 {
-"symbol": "MGL",
-"name": "Mahanagar Gas Ltd.",
+"symbol": "AVANTIFEED",
+"name": "Avanti Feeds Ltd.",
 "fno": false,
 "indices": [
 "Nifty 500"
 ],
-"sector": "Utilities - Regulated Gas",
-"mcap_cr": 11056
-},
-{
-"symbol": "EMBASSY",
-"name": "EMBASSY OFFICE PARKS REIT",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Unknown",
-"mcap_cr": 35064
-},
-{
-"symbol": "HEROMOTOCO",
-"name": "Hero MotoCorp Ltd.",
-"fno": true,
-"indices": [
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Auto Manufacturers",
-"mcap_cr": 106366
-},
-{
-"symbol": "IDFCFIRSTB",
-"name": "IDFC First Bank Ltd.",
-"fno": true,
-"indices": [
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Banks - Regional",
-"mcap_cr": 69250
-},
-{
-"symbol": "BELRISE",
-"name": "Belrise Industries Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Auto Parts",
-"mcap_cr": 27048
+"sector": "Packaged Foods",
+"mcap_cr": 11109
 },
 {
 "symbol": "BHARATFORG",
@@ -2361,16 +1839,317 @@
 "mcap_cr": 91870
 },
 {
-"symbol": "BRITANNIA",
-"name": "Britannia Industries Ltd.",
+"symbol": "BHARTIARTL",
+"name": "Bharti Airtel Ltd.",
+"fno": true,
+"indices": [
+"Nifty 50",
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Telecom Services",
+"mcap_cr": 1241650
+},
+{
+"symbol": "BLUESTARCO",
+"name": "Blue Star Ltd.",
+"fno": true,
+"indices": [
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Building Products & Equipment",
+"mcap_cr": 34910
+},
+{
+"symbol": "CARBORUNIV",
+"name": "Carborundum Universal Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Tools & Accessories",
+"mcap_cr": 19748
+},
+{
+"symbol": "CLEANMAX",
+"name": "Clean Max Enviro Energy Solutions Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Utilities - Renewable",
+"mcap_cr": 15757
+},
+{
+"symbol": "EXIDEIND",
+"name": "Exide Industries Ltd.",
+"fno": false,
+"indices": [
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Auto Parts",
+"mcap_cr": 33779
+},
+{
+"symbol": "FACT",
+"name": "Fertilisers and Chemicals Travancore Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Agricultural Inputs",
+"mcap_cr": 52044
+},
+{
+"symbol": "GAIL",
+"name": "GAIL (India) Ltd.",
 "fno": true,
 "indices": [
 "Nifty Next 50",
 "Nifty 200",
 "Nifty 500"
 ],
+"sector": "Utilities - Regulated Gas",
+"mcap_cr": 120074
+},
+{
+"symbol": "GILLETTE",
+"name": "Gillette India Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Household & Personal Products",
+"mcap_cr": 24330
+},
+{
+"symbol": "GODREJPROP",
+"name": "Godrej Properties Ltd.",
+"fno": true,
+"indices": [
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Real Estate - Development",
+"mcap_cr": 53938
+},
+{
+"symbol": "LTFOODS",
+"name": "LT Foods Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
 "sector": "Packaged Foods",
-"mcap_cr": 116508
+"mcap_cr": 14414
+},
+{
+"symbol": "MGL",
+"name": "Mahanagar Gas Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Utilities - Regulated Gas",
+"mcap_cr": 11012
+},
+{
+"symbol": "SBIN",
+"name": "State Bank of India",
+"fno": true,
+"indices": [
+"Nifty 50",
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Banks - Regional",
+"mcap_cr": 1002630
+},
+{
+"symbol": "TITAN",
+"name": "Titan Company Ltd.",
+"fno": true,
+"indices": [
+"Nifty 50",
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Luxury Goods",
+"mcap_cr": 425910
+},
+{
+"symbol": "AFFLE",
+"name": "Affle 3i Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Advertising Agencies",
+"mcap_cr": 22203
+},
+{
+"symbol": "DEEPAKFERT",
+"name": "Deepak Fertilisers & Petrochemicals Corp. Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Chemicals",
+"mcap_cr": 17272
+},
+{
+"symbol": "LENSKART",
+"name": "Lenskart Solutions Ltd.",
+"fno": false,
+"indices": [
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Medical Instruments & Supplies",
+"mcap_cr": 123368
+},
+{
+"symbol": "MRF",
+"name": "MRF Ltd.",
+"fno": false,
+"indices": [
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Auto Parts",
+"mcap_cr": 54961
+},
+{
+"symbol": "PIDILITIND",
+"name": "Pidilite Industries Ltd.",
+"fno": true,
+"indices": [
+"Nifty Next 50",
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Specialty Chemicals",
+"mcap_cr": 160983
+},
+{
+"symbol": "ABCAPITAL",
+"name": "Aditya Birla Capital Ltd.",
+"fno": true,
+"indices": [
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Financial Conglomerates",
+"mcap_cr": 109485
+},
+{
+"symbol": "ASIANPAINT",
+"name": "Asian Paints Ltd.",
+"fno": true,
+"indices": [
+"Nifty 50",
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Specialty Chemicals",
+"mcap_cr": 238178
+},
+{
+"symbol": "CEATLTD",
+"name": "Ceat Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Auto Parts",
+"mcap_cr": 13727
+},
+{
+"symbol": "CGCL",
+"name": "Capri Global Capital Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Credit Services",
+"mcap_cr": 22338
+},
+{
+"symbol": "DIXON",
+"name": "Dixon Technologies (India) Ltd.",
+"fno": true,
+"indices": [
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Consumer Electronics",
+"mcap_cr": 77106
+},
+{
+"symbol": "EMBASSY",
+"name": "EMBASSY OFFICE PARKS REIT",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Unknown",
+"mcap_cr": 35064
+},
+{
+"symbol": "GRASIM",
+"name": "Grasim Industries Ltd.",
+"fno": true,
+"indices": [
+"Nifty 50",
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Building Materials",
+"mcap_cr": 207658
+},
+{
+"symbol": "MOTHERSON",
+"name": "Samvardhana Motherson International Ltd.",
+"fno": true,
+"indices": [
+"Nifty Next 50",
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Auto Parts",
+"mcap_cr": 174576
+},
+{
+"symbol": "SIGNATURE",
+"name": "Signatureglobal (India) Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Real Estate - Development",
+"mcap_cr": 11417
+},
+{
+"symbol": "VIJAYA",
+"name": "Vijaya Diagnostic Centre Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Diagnostics & Research",
+"mcap_cr": 16143
+},
+{
+"symbol": "AJANTPHARM",
+"name": "Ajanta Pharmaceuticals Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Drug Manufacturers - Specialty & Generic",
+"mcap_cr": 41005
 },
 {
 "symbol": "CESC",
@@ -2380,17 +2159,17 @@
 "Nifty 500"
 ],
 "sector": "Utilities - Regulated Electric",
-"mcap_cr": 17438
+"mcap_cr": 17191
 },
 {
-"symbol": "GESHIP",
-"name": "Great Eastern Shipping Co. Ltd.",
+"symbol": "CIEINDIA",
+"name": "CIE Automotive India Ltd.",
 "fno": false,
 "indices": [
 "Nifty 500"
 ],
-"sector": "Marine Shipping",
-"mcap_cr": 20965
+"sector": "Auto Parts",
+"mcap_cr": 14270
 },
 {
 "symbol": "JSWCEMENT",
@@ -2400,17 +2179,40 @@
 "Nifty 500"
 ],
 "sector": "Building Materials",
-"mcap_cr": 16716
+"mcap_cr": 16501
 },
 {
-"symbol": "KIRLOSBROS",
-"name": "Kirloskar Brothers Ltd.",
+"symbol": "JSWSTEEL",
+"name": "JSW Steel Ltd.",
+"fno": true,
+"indices": [
+"Nifty 50",
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Steel",
+"mcap_cr": 321156
+},
+{
+"symbol": "MFSL",
+"name": "Max Financial Services Ltd.",
+"fno": true,
+"indices": [
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Insurance - Life",
+"mcap_cr": 48244
+},
+{
+"symbol": "NATCOPHARM",
+"name": "NATCO Pharma Ltd.",
 "fno": false,
 "indices": [
 "Nifty 500"
 ],
-"sector": "Specialty Industrial Machinery",
-"mcap_cr": 12909
+"sector": "Drug Manufacturers - Specialty & Generic",
+"mcap_cr": 16503
 },
 {
 "symbol": "NESTLEIND",
@@ -2433,7 +2235,19 @@
 "Nifty 500"
 ],
 "sector": "Insurance Brokers",
-"mcap_cr": 57840
+"mcap_cr": 56900
+},
+{
+"symbol": "POWERGRID",
+"name": "Power Grid Corporation of India Ltd.",
+"fno": true,
+"indices": [
+"Nifty 50",
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Utilities - Regulated Electric",
+"mcap_cr": 249675
 },
 {
 "symbol": "SUMICHEM",
@@ -2443,59 +2257,69 @@
 "Nifty 500"
 ],
 "sector": "Agricultural Inputs",
-"mcap_cr": 18488
+"mcap_cr": 17815
 },
 {
-"symbol": "TATACHEM",
-"name": "Tata Chemicals Ltd.",
+"symbol": "TRITURBINE",
+"name": "Triveni Turbine Ltd.",
 "fno": false,
 "indices": [
 "Nifty 500"
 ],
-"sector": "Chemicals",
-"mcap_cr": 16594
+"sector": "Specialty Industrial Machinery",
+"mcap_cr": 15569
 },
 {
-"symbol": "TMCV",
-"name": "Tata Motors Ltd.",
-"fno": false,
-"indices": [
-"Nifty Next 50",
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Auto Manufacturers",
-"mcap_cr": 152047
-},
-{
-"symbol": "CIEINDIA",
-"name": "CIE Automotive India Ltd.",
-"fno": false,
+"symbol": "UNOMINDA",
+"name": "UNO Minda Ltd.",
+"fno": true,
 "indices": [
 "Nifty 500"
 ],
 "sector": "Auto Parts",
-"mcap_cr": 14683
+"mcap_cr": 77496
 },
 {
-"symbol": "CLEANMAX",
-"name": "Clean Max Enviro Energy Solutions Ltd.",
+"symbol": "CDSL",
+"name": "Central Depository Services (India) Ltd.",
+"fno": true,
+"indices": [
+"Nifty 500"
+],
+"sector": "Capital Markets",
+"mcap_cr": 28909
+},
+{
+"symbol": "LUPIN",
+"name": "Lupin Ltd.",
+"fno": true,
+"indices": [
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Drug Manufacturers - Specialty & Generic",
+"mcap_cr": 98100
+},
+{
+"symbol": "OBEROIRLTY",
+"name": "Oberoi Realty Ltd.",
+"fno": true,
+"indices": [
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Real Estate - Development",
+"mcap_cr": 64085
+},
+{
+"symbol": "TECHNOE",
+"name": "Techno Electric & Engineering Company Ltd.",
 "fno": false,
 "indices": [
 "Nifty 500"
 ],
-"sector": "Utilities - Renewable",
-"mcap_cr": 15431
-},
-{
-"symbol": "RAINBOW",
-"name": "Rainbow Childrens Medicare Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Medical Care Facilities",
-"mcap_cr": 13584
+"sector": "Engineering & Construction",
+"mcap_cr": 11003
 },
 {
 "symbol": "YESBANK",
@@ -2506,136 +2330,7 @@
 "Nifty 500"
 ],
 "sector": "Banks - Regional",
-"mcap_cr": 57982
-},
-{
-"symbol": "ASIANPAINT",
-"name": "Asian Paints Ltd.",
-"fno": true,
-"indices": [
-"Nifty 50",
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Specialty Chemicals",
-"mcap_cr": 244408
-},
-{
-"symbol": "AVANTIFEED",
-"name": "Avanti Feeds Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Packaged Foods",
-"mcap_cr": 11190
-},
-{
-"symbol": "BHARTIARTL",
-"name": "Bharti Airtel Ltd.",
-"fno": true,
-"indices": [
-"Nifty 50",
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Telecom Services",
-"mcap_cr": 1258434
-},
-{
-"symbol": "BRIGADE",
-"name": "Brigade Enterprises Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Real Estate - Development",
-"mcap_cr": 18599
-},
-{
-"symbol": "CANBK",
-"name": "Canara Bank",
-"fno": true,
-"indices": [
-"Nifty Next 50",
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Banks - Regional",
-"mcap_cr": 112630
-},
-{
-"symbol": "CHOLAFIN",
-"name": "Cholamandalam Investment and Finance Company Ltd.",
-"fno": true,
-"indices": [
-"Nifty Next 50",
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Credit Services",
-"mcap_cr": 149520
-},
-{
-"symbol": "KPITTECH",
-"name": "KPIT Technologies Ltd.",
-"fno": true,
-"indices": [
-"Nifty 500"
-],
-"sector": "Software - Application",
-"mcap_cr": 15292
-},
-{
-"symbol": "SUNTV",
-"name": "Sun TV Network Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Broadcasting",
-"mcap_cr": 22636
-},
-{
-"symbol": "SWANCORP",
-"name": "Swan Corp Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Conglomerates",
-"mcap_cr": 8393
-},
-{
-"symbol": "SWIGGY",
-"name": "Swiggy Ltd.",
-"fno": true,
-"indices": [
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Internet Retail",
-"mcap_cr": 55864
-},
-{
-"symbol": "TATAELXSI",
-"name": "Tata Elxsi Ltd.",
-"fno": true,
-"indices": [
-"Nifty 500"
-],
-"sector": "Software - Application",
-"mcap_cr": 23677
-},
-{
-"symbol": "ABREL",
-"name": "Aditya Birla Real Estate Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Real Estate Services",
-"mcap_cr": 14242
+"mcap_cr": 57511
 },
 {
 "symbol": "BDL",
@@ -2646,7 +2341,168 @@
 "Nifty 500"
 ],
 "sector": "Aerospace & Defense",
-"mcap_cr": 41773
+"mcap_cr": 41696
+},
+{
+"symbol": "BRITANNIA",
+"name": "Britannia Industries Ltd.",
+"fno": true,
+"indices": [
+"Nifty Next 50",
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Packaged Foods",
+"mcap_cr": 114774
+},
+{
+"symbol": "GRSE",
+"name": "Garden Reach Shipbuilders & Engineers Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Aerospace & Defense",
+"mcap_cr": 25153
+},
+{
+"symbol": "HINDALCO",
+"name": "Hindalco Industries Ltd.",
+"fno": true,
+"indices": [
+"Nifty 50",
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Aluminum",
+"mcap_cr": 204558
+},
+{
+"symbol": "ICICILIFE",
+"name": "ICICI Life Insurance Ltd.",
+"fno": true,
+"indices": [
+"Nifty 500"
+],
+"sector": "Insurance - Life",
+"mcap_cr": 64870
+},
+{
+"symbol": "JSWINFRA",
+"name": "JSW Infrastructure Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Marine Shipping",
+"mcap_cr": 75459
+},
+{
+"symbol": "KPIL",
+"name": "Kalpataru Projects International Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Engineering & Construction",
+"mcap_cr": 22310
+},
+{
+"symbol": "KPITTECH",
+"name": "KPIT Technologies Ltd.",
+"fno": true,
+"indices": [
+"Nifty 500"
+],
+"sector": "Software - Application",
+"mcap_cr": 15220
+},
+{
+"symbol": "LEMONTREE",
+"name": "Lemon Tree Hotels Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Lodging",
+"mcap_cr": 8982
+},
+{
+"symbol": "NTPC",
+"name": "NTPC Ltd.",
+"fno": true,
+"indices": [
+"Nifty 50",
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Utilities - Regulated Electric",
+"mcap_cr": 308257
+},
+{
+"symbol": "SBILIFE",
+"name": "SBI Life Insurance Company Ltd.",
+"fno": true,
+"indices": [
+"Nifty 50",
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Insurance - Life",
+"mcap_cr": 175395
+},
+{
+"symbol": "SUNTV",
+"name": "Sun TV Network Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Broadcasting",
+"mcap_cr": 22008
+},
+{
+"symbol": "SWANCORP",
+"name": "Swan Corp Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Conglomerates",
+"mcap_cr": 8358
+},
+{
+"symbol": "SWIGGY",
+"name": "Swiggy Ltd.",
+"fno": true,
+"indices": [
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Internet Retail",
+"mcap_cr": 54183
+},
+{
+"symbol": "TENNIND",
+"name": "Tenneco Clean Air India Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Auto Parts",
+"mcap_cr": 18380
+},
+{
+"symbol": "ULTRACEMCO",
+"name": "UltraTech Cement Ltd.",
+"fno": true,
+"indices": [
+"Nifty 50",
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Building Materials",
+"mcap_cr": 348290
 },
 {
 "symbol": "BIRET",
@@ -2659,24 +2515,16 @@
 "mcap_cr": 21867
 },
 {
-"symbol": "CHOLAHLDNG",
-"name": "Cholamandalam Financial Holdings Ltd.",
-"fno": false,
+"symbol": "CHOLAFIN",
+"name": "Cholamandalam Investment and Finance Company Ltd.",
+"fno": true,
 "indices": [
+"Nifty Next 50",
+"Nifty 200",
 "Nifty 500"
 ],
 "sector": "Credit Services",
-"mcap_cr": 26079
-},
-{
-"symbol": "CROMPTON",
-"name": "Crompton Greaves Consumer Electricals Ltd.",
-"fno": true,
-"indices": [
-"Nifty 500"
-],
-"sector": "Furnishings, Fixtures & Appliances",
-"mcap_cr": 14585
+"mcap_cr": 148130
 },
 {
 "symbol": "DMART",
@@ -2688,31 +2536,29 @@
 "Nifty 500"
 ],
 "sector": "Discount Stores",
-"mcap_cr": 230920
+"mcap_cr": 225642
 },
 {
-"symbol": "HINDALCO",
-"name": "Hindalco Industries Ltd.",
+"symbol": "GVT&D",
+"name": "GE Vernova T&D India Ltd.",
 "fno": true,
 "indices": [
-"Nifty 50",
 "Nifty 200",
 "Nifty 500"
 ],
-"sector": "Aluminum",
-"mcap_cr": 204225
+"sector": "Specialty Industrial Machinery",
+"mcap_cr": 106080
 },
 {
-"symbol": "HINDZINC",
-"name": "Hindustan Zinc Ltd.",
-"fno": true,
+"symbol": "ICICIAMC",
+"name": "ICICI Prudential Asset Management Company Ltd.",
+"fno": false,
 "indices": [
-"Nifty Next 50",
 "Nifty 200",
 "Nifty 500"
 ],
-"sector": "Other Industrial Metals & Mining",
-"mcap_cr": 226688
+"sector": "Asset Management",
+"mcap_cr": 146646
 },
 {
 "symbol": "JUBLFOOD",
@@ -2726,92 +2572,106 @@
 "mcap_cr": null
 },
 {
-"symbol": "LICHSGFIN",
-"name": "LIC Housing Finance Ltd.",
-"fno": true,
-"indices": [
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Mortgage Finance",
-"mcap_cr": 30226
-},
-{
-"symbol": "MFSL",
-"name": "Max Financial Services Ltd.",
-"fno": true,
-"indices": [
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Insurance - Life",
-"mcap_cr": 49213
-},
-{
-"symbol": "NTPC",
-"name": "NTPC Ltd.",
-"fno": true,
-"indices": [
-"Nifty 50",
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Utilities - Regulated Electric",
-"mcap_cr": 309372
-},
-{
-"symbol": "POWERGRID",
-"name": "Power Grid Corporation of India Ltd.",
-"fno": true,
-"indices": [
-"Nifty 50",
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Utilities - Regulated Electric",
-"mcap_cr": 248047
-},
-{
-"symbol": "TECHNOE",
-"name": "Techno Electric & Engineering Company Ltd.",
+"symbol": "SCHAEFFLER",
+"name": "Schaeffler India Ltd.",
 "fno": false,
 "indices": [
 "Nifty 500"
 ],
-"sector": "Engineering & Construction",
-"mcap_cr": 11333
+"sector": "Auto Parts",
+"mcap_cr": 58067
 },
 {
-"symbol": "WELCORP",
-"name": "Welspun Corp Ltd.",
+"symbol": "TATAELXSI",
+"name": "Tata Elxsi Ltd.",
+"fno": true,
+"indices": [
+"Nifty 500"
+],
+"sector": "Software - Application",
+"mcap_cr": 23521
+},
+{
+"symbol": "TIMKEN",
+"name": "Timken India Ltd.",
 "fno": false,
 "indices": [
 "Nifty 500"
 ],
-"sector": "Steel",
-"mcap_cr": 62297
+"sector": "Tools & Accessories",
+"mcap_cr": 23334
 },
 {
-"symbol": "WIPRO",
-"name": "Wipro Ltd.",
+"symbol": "VBL",
+"name": "Varun Beverages Ltd.",
 "fno": true,
 "indices": [
 "Nifty Next 50",
 "Nifty 200",
 "Nifty 500"
 ],
-"sector": "Information Technology Services",
-"mcap_cr": 187598
+"sector": "Beverages - Non-Alcoholic",
+"mcap_cr": 144520
 },
 {
-"symbol": "GILLETTE",
-"name": "Gillette India Ltd.",
+"symbol": "AARTIIND",
+"name": "Aarti Industries Ltd.",
 "fno": false,
 "indices": [
 "Nifty 500"
 ],
-"sector": "Household & Personal Products",
-"mcap_cr": 24139
+"sector": "Specialty Chemicals",
+"mcap_cr": 15864
+},
+{
+"symbol": "ACMESOLAR",
+"name": "ACME Solar Holdings Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Utilities - Renewable",
+"mcap_cr": 28190
+},
+{
+"symbol": "ALKEM",
+"name": "Alkem Laboratories Ltd.",
+"fno": true,
+"indices": [
+"Nifty 500"
+],
+"sector": "Drug Manufacturers - Specialty & Generic",
+"mcap_cr": 62993
+},
+{
+"symbol": "CANFINHOME",
+"name": "Can Fin Homes Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Mortgage Finance",
+"mcap_cr": 10050
+},
+{
+"symbol": "CROMPTON",
+"name": "Crompton Greaves Consumer Electricals Ltd.",
+"fno": true,
+"indices": [
+"Nifty 500"
+],
+"sector": "Furnishings, Fixtures & Appliances",
+"mcap_cr": 14459
+},
+{
+"symbol": "LALPATHLAB",
+"name": "Dr. Lal Path Labs Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Diagnostics & Research",
+"mcap_cr": 32392
 },
 {
 "symbol": "SARDAEN",
@@ -2821,27 +2681,7 @@
 "Nifty 500"
 ],
 "sector": "Steel",
-"mcap_cr": 16347
-},
-{
-"symbol": "SCHAEFFLER",
-"name": "Schaeffler India Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Auto Parts",
-"mcap_cr": 57865
-},
-{
-"symbol": "TRITURBINE",
-"name": "Triveni Turbine Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Specialty Industrial Machinery",
-"mcap_cr": 15771
+"mcap_cr": 15956
 },
 {
 "symbol": "UBL",
@@ -2851,135 +2691,62 @@
 "Nifty 500"
 ],
 "sector": "Beverages - Brewers",
-"mcap_cr": 32741
+"mcap_cr": 32969
 },
 {
-"symbol": "ADANIPORTS",
-"name": "Adani Ports and Special Economic Zone Ltd.",
+"symbol": "UNITDSPR",
+"name": "United Spirits Ltd.",
+"fno": true,
+"indices": [
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Beverages - Wineries & Distilleries",
+"mcap_cr": 99259
+},
+{
+"symbol": "DEVYANI",
+"name": "Devyani International Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Restaurants",
+"mcap_cr": 14882
+},
+{
+"symbol": "DRREDDY",
+"name": "Dr. Reddy's Laboratories Ltd.",
 "fno": true,
 "indices": [
 "Nifty 50",
 "Nifty 200",
 "Nifty 500"
 ],
-"sector": "Marine Shipping",
-"mcap_cr": 418445
+"sector": "Drug Manufacturers - Specialty & Generic",
+"mcap_cr": 110147
 },
 {
-"symbol": "AUBANK",
-"name": "AU Small Finance Bank Ltd.",
-"fno": true,
-"indices": [
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Banks - Regional",
-"mcap_cr": 77449
-},
-{
-"symbol": "CASTROLIND",
-"name": "Castrol India Ltd.",
+"symbol": "IPCALAB",
+"name": "Ipca Laboratories Ltd.",
 "fno": false,
 "indices": [
 "Nifty 500"
 ],
-"sector": "Oil & Gas Refining & Marketing",
-"mcap_cr": 18893
+"sector": "Drug Manufacturers - Specialty & Generic",
+"mcap_cr": 46324
 },
 {
-"symbol": "COLPAL",
-"name": "Colgate Palmolive (India) Ltd.",
-"fno": true,
-"indices": [
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Household & Personal Products",
-"mcap_cr": 45830
-},
-{
-"symbol": "GICRE",
-"name": "General Insurance Corporation of India",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Insurance - Reinsurance",
-"mcap_cr": 56895
-},
-{
-"symbol": "GODREJCP",
-"name": "Godrej Consumer Products Ltd.",
+"symbol": "MAZDOCK",
+"name": "Mazagoan Dock Shipbuilders Ltd.",
 "fno": true,
 "indices": [
 "Nifty Next 50",
 "Nifty 200",
 "Nifty 500"
 ],
-"sector": "Household & Personal Products",
-"mcap_cr": 89655
-},
-{
-"symbol": "ICICIAMC",
-"name": "ICICI Prudential Asset Management Company Ltd.",
-"fno": false,
-"indices": [
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Asset Management",
-"mcap_cr": 145317
-},
-{
-"symbol": "ICICIGI",
-"name": "ICICI Lombard General Insurance Company Ltd.",
-"fno": true,
-"indices": [
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Insurance - Diversified",
-"mcap_cr": 81848
-},
-{
-"symbol": "IEX",
-"name": "Indian Energy Exchange Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Capital Markets",
-"mcap_cr": 9618
-},
-{
-"symbol": "IRCON",
-"name": "IRCON International Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Engineering & Construction",
-"mcap_cr": 9914
-},
-{
-"symbol": "J&KBANK",
-"name": "Jammu & Kashmir Bank Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Banks - Regional",
-"mcap_cr": 15121
-},
-{
-"symbol": "JSWINFRA",
-"name": "JSW Infrastructure Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Marine Shipping",
-"mcap_cr": 77948
+"sector": "Aerospace & Defense",
+"mcap_cr": 77308
 },
 {
 "symbol": "MPHASIS",
@@ -2990,257 +2757,7 @@
 "Nifty 500"
 ],
 "sector": "Information Technology Services",
-"mcap_cr": 46188
-},
-{
-"symbol": "NHPC",
-"name": "NHPC Ltd.",
-"fno": true,
-"indices": [
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Utilities - Renewable",
-"mcap_cr": 75981
-},
-{
-"symbol": "NUVOCO",
-"name": "Nuvoco Vistas Corporation Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Building Materials",
-"mcap_cr": 11806
-},
-{
-"symbol": "TATAINVEST",
-"name": "Tata Investment Corporation Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Asset Management",
-"mcap_cr": 29988
-},
-{
-"symbol": "VTL",
-"name": "Vardhman Textiles Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Textile Manufacturing",
-"mcap_cr": 15013
-},
-{
-"symbol": "CARTRADE",
-"name": "Cartrade Tech Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Auto & Truck Dealerships",
-"mcap_cr": 12252
-},
-{
-"symbol": "CONCORDBIO",
-"name": "Concord Biotech Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Biotechnology",
-"mcap_cr": 12096
-},
-{
-"symbol": "DABUR",
-"name": "Dabur India Ltd.",
-"fno": true,
-"indices": [
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Household & Personal Products",
-"mcap_cr": 68701
-},
-{
-"symbol": "GODREJIND",
-"name": "Godrej Industries Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Conglomerates",
-"mcap_cr": 35838
-},
-{
-"symbol": "GVT&D",
-"name": "GE Vernova T&D India Ltd.",
-"fno": true,
-"indices": [
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Specialty Industrial Machinery",
-"mcap_cr": 108705
-},
-{
-"symbol": "SAMMAANCAP",
-"name": "Sammaan Capital Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Mortgage Finance",
-"mcap_cr": 15411
-},
-{
-"symbol": "TIMKEN",
-"name": "Timken India Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Tools & Accessories",
-"mcap_cr": 23375
-},
-{
-"symbol": "BALRAMCHIN",
-"name": "Balrampur Chini Mills Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Confectioners",
-"mcap_cr": 13585
-},
-{
-"symbol": "HFCL",
-"name": "HFCL Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Communication Equipment",
-"mcap_cr": 26897
-},
-{
-"symbol": "ICICILIFE",
-"name": "ICICI Life Insurance Ltd.",
-"fno": true,
-"indices": [
-"Nifty 500"
-],
-"sector": "Insurance - Life",
-"mcap_cr": 66009
-},
-{
-"symbol": "JINDALSTEL",
-"name": "Jindal Steel Ltd.",
-"fno": true,
-"indices": [
-"Nifty Next 50",
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Steel",
-"mcap_cr": 111193
-},
-{
-"symbol": "RADICO",
-"name": "Radico Khaitan Ltd",
-"fno": true,
-"indices": [
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Beverages - Wineries & Distilleries",
-"mcap_cr": 57053
-},
-{
-"symbol": "TDPOWERSYS",
-"name": "TD Power Systems Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Specialty Industrial Machinery",
-"mcap_cr": 19737
-},
-{
-"symbol": "ACMESOLAR",
-"name": "ACME Solar Holdings Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Utilities - Renewable",
-"mcap_cr": 28265
-},
-{
-"symbol": "ATUL",
-"name": "Atul Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Specialty Chemicals",
-"mcap_cr": 14429
-},
-{
-"symbol": "COALINDIA",
-"name": "Coal India Ltd.",
-"fno": true,
-"indices": [
-"Nifty 50",
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Thermal Coal",
-"mcap_cr": 238436
-},
-{
-"symbol": "GRSE",
-"name": "Garden Reach Shipbuilders & Engineers Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Aerospace & Defense",
-"mcap_cr": 25164
-},
-{
-"symbol": "IGL",
-"name": "Indraprastha Gas Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Utilities - Regulated Gas",
-"mcap_cr": 20336
-},
-{
-"symbol": "JSWENERGY",
-"name": "JSW Energy Ltd.",
-"fno": true,
-"indices": [
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Utilities - Independent Power Producers",
-"mcap_cr": 89057
-},
-{
-"symbol": "LTF",
-"name": "L&T Finance Ltd.",
-"fno": true,
-"indices": [
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Credit Services",
-"mcap_cr": 66163
+"mcap_cr": 45523
 },
 {
 "symbol": "NUVAMA",
@@ -3250,37 +2767,61 @@
 "Nifty 500"
 ],
 "sector": "Asset Management",
-"mcap_cr": 32607
+"mcap_cr": 32306
 },
 {
-"symbol": "SHREECEM",
-"name": "Shree Cement Ltd.",
-"fno": true,
-"indices": [
-"Nifty 500"
-],
-"sector": "Building Materials",
-"mcap_cr": 80983
-},
-{
-"symbol": "SUNDARMFIN",
-"name": "Sundaram Finance Ltd.",
+"symbol": "TATACAP",
+"name": "Tata Capital Ltd.",
 "fno": false,
 "indices": [
+"Nifty Next 50",
+"Nifty 200",
 "Nifty 500"
 ],
 "sector": "Credit Services",
-"mcap_cr": 45409
+"mcap_cr": 141597
 },
 {
-"symbol": "AARTIIND",
-"name": "Aarti Industries Ltd.",
+"symbol": "TATACHEM",
+"name": "Tata Chemicals Ltd.",
 "fno": false,
 "indices": [
 "Nifty 500"
 ],
-"sector": "Specialty Chemicals",
-"mcap_cr": 16706
+"sector": "Chemicals",
+"mcap_cr": 16485
+},
+{
+"symbol": "TITAGARH",
+"name": "Titagarh Rail Systems Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Railroads",
+"mcap_cr": 9495
+},
+{
+"symbol": "UNIONBANK",
+"name": "Union Bank of India",
+"fno": true,
+"indices": [
+"Nifty Next 50",
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Banks - Regional",
+"mcap_cr": 147863
+},
+{
+"symbol": "CASTROLIND",
+"name": "Castrol India Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Oil & Gas Refining & Marketing",
+"mcap_cr": 18789
 },
 {
 "symbol": "CUMMINSIND",
@@ -3292,7 +2833,185 @@
 "Nifty 500"
 ],
 "sector": "Specialty Industrial Machinery",
-"mcap_cr": 120058
+"mcap_cr": 118032
+},
+{
+"symbol": "GODREJIND",
+"name": "Godrej Industries Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Conglomerates",
+"mcap_cr": 35575
+},
+{
+"symbol": "JSL",
+"name": "Jindal Stainless Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Steel",
+"mcap_cr": 57897
+},
+{
+"symbol": "BRIGADE",
+"name": "Brigade Enterprises Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Real Estate - Development",
+"mcap_cr": 18003
+},
+{
+"symbol": "FEDERALBNK",
+"name": "Federal Bank Ltd.",
+"fno": true,
+"indices": [
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Banks - Regional",
+"mcap_cr": 83519
+},
+{
+"symbol": "ITI",
+"name": "ITI Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Communication Equipment",
+"mcap_cr": 23729
+},
+{
+"symbol": "LGEINDIA",
+"name": "LG Electronics India Ltd.",
+"fno": false,
+"indices": [
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Consumer Electronics",
+"mcap_cr": 112656
+},
+{
+"symbol": "MAHABANK",
+"name": "Bank of Maharashtra",
+"fno": true,
+"indices": [
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Banks - Regional",
+"mcap_cr": 64894
+},
+{
+"symbol": "RADICO",
+"name": "Radico Khaitan Ltd",
+"fno": true,
+"indices": [
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Beverages - Wineries & Distilleries",
+"mcap_cr": 56811
+},
+{
+"symbol": "SAGILITY",
+"name": "Sagility Ltd.",
+"fno": true,
+"indices": [
+"Nifty 500"
+],
+"sector": "Health Information Services",
+"mcap_cr": 20125
+},
+{
+"symbol": "TVSMOTOR",
+"name": "TVS Motor Company Ltd.",
+"fno": true,
+"indices": [
+"Nifty Next 50",
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Auto Manufacturers",
+"mcap_cr": null
+},
+{
+"symbol": "AAVAS",
+"name": "Aavas Financiers Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Mortgage Finance",
+"mcap_cr": 8646
+},
+{
+"symbol": "BALRAMCHIN",
+"name": "Balrampur Chini Mills Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Confectioners",
+"mcap_cr": 13428
+},
+{
+"symbol": "ECLERX",
+"name": "eClerx Services Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Information Technology Services",
+"mcap_cr": 14770
+},
+{
+"symbol": "HEROMOTOCO",
+"name": "Hero MotoCorp Ltd.",
+"fno": true,
+"indices": [
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Auto Manufacturers",
+"mcap_cr": 105615
+},
+{
+"symbol": "HEXT",
+"name": "Hexaware Technologies Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Information Technology Services",
+"mcap_cr": 29398
+},
+{
+"symbol": "ICICIGI",
+"name": "ICICI Lombard General Insurance Company Ltd.",
+"fno": true,
+"indices": [
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Insurance - Diversified",
+"mcap_cr": 82717
+},
+{
+"symbol": "IGL",
+"name": "Indraprastha Gas Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Utilities - Regulated Gas",
+"mcap_cr": 20415
 },
 {
 "symbol": "INFY",
@@ -3304,7 +3023,80 @@
 "Nifty 500"
 ],
 "sector": "Information Technology Services",
-"mcap_cr": 451649
+"mcap_cr": 452904
+},
+{
+"symbol": "CONCORDBIO",
+"name": "Concord Biotech Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Biotechnology",
+"mcap_cr": 12147
+},
+{
+"symbol": "KIRLOSBROS",
+"name": "Kirloskar Brothers Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Specialty Industrial Machinery",
+"mcap_cr": 12912
+},
+{
+"symbol": "TBOTEK",
+"name": "TBO Tek Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Travel Services",
+"mcap_cr": 16050
+},
+{
+"symbol": "VOLTAS",
+"name": "Voltas Ltd.",
+"fno": true,
+"indices": [
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Furnishings, Fixtures & Appliances",
+"mcap_cr": 39508
+},
+{
+"symbol": "ZYDUSWELL",
+"name": "Zydus Wellness Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Packaged Foods",
+"mcap_cr": 14071
+},
+{
+"symbol": "ADANIPORTS",
+"name": "Adani Ports and Special Economic Zone Ltd.",
+"fno": true,
+"indices": [
+"Nifty 50",
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Marine Shipping",
+"mcap_cr": 418837
+},
+{
+"symbol": "ATUL",
+"name": "Atul Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Specialty Chemicals",
+"mcap_cr": 14145
 },
 {
 "symbol": "CCL",
@@ -3314,38 +3106,59 @@
 "Nifty 500"
 ],
 "sector": "Packaged Foods",
-"mcap_cr": 12706
+"mcap_cr": 12470
 },
 {
-"symbol": "FEDERALBNK",
-"name": "Federal Bank Ltd.",
+"symbol": "CENTRALBK",
+"name": "Central Bank of India",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Banks - Regional",
+"mcap_cr": 28593
+},
+{
+"symbol": "IDFCFIRSTB",
+"name": "IDFC First Bank Ltd.",
 "fno": true,
 "indices": [
 "Nifty 200",
 "Nifty 500"
 ],
 "sector": "Banks - Regional",
-"mcap_cr": 83222
+"mcap_cr": 69897
 },
 {
-"symbol": "JKTYRE",
-"name": "JK Tyre & Industries Ltd.",
+"symbol": "INDIANB",
+"name": "Indian Bank",
+"fno": true,
+"indices": [
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Banks - Regional",
+"mcap_cr": 118903
+},
+{
+"symbol": "NAVA",
+"name": "Nava Ltd.",
 "fno": false,
 "indices": [
 "Nifty 500"
 ],
-"sector": "Auto Parts",
-"mcap_cr": 9896
+"sector": "Conglomerates",
+"mcap_cr": 14384
 },
 {
-"symbol": "KARURVYSYA",
-"name": "Karur Vysya Bank Ltd.",
-"fno": true,
+"symbol": "NUVOCO",
+"name": "Nuvoco Vistas Corporation Ltd.",
+"fno": false,
 "indices": [
 "Nifty 500"
 ],
-"sector": "Banks - Regional",
-"mcap_cr": 30450
+"sector": "Building Materials",
+"mcap_cr": 11972
 },
 {
 "symbol": "PAYTM",
@@ -3356,7 +3169,7 @@
 "Nifty 500"
 ],
 "sector": "Software - Infrastructure",
-"mcap_cr": 105574
+"mcap_cr": 104867
 },
 {
 "symbol": "PNBHOUSING",
@@ -3366,57 +3179,29 @@
 "Nifty 500"
 ],
 "sector": "Mortgage Finance",
-"mcap_cr": 28420
+"mcap_cr": 27924
 },
 {
-"symbol": "REDINGTON",
-"name": "Redington Ltd.",
+"symbol": "SCHNEIDER",
+"name": "Schneider Electric Infrastructure Ltd.",
 "fno": false,
 "indices": [
 "Nifty 500"
 ],
-"sector": "Information Technology Services",
-"mcap_cr": 23973
+"sector": "Electrical Equipment & Parts",
+"mcap_cr": 24668
 },
 {
-"symbol": "SAGILITY",
-"name": "Sagility Ltd.",
-"fno": true,
-"indices": [
-"Nifty 500"
-],
-"sector": "Health Information Services",
-"mcap_cr": 20242
-},
-{
-"symbol": "THERMAX",
-"name": "Thermax Ltd.",
+"symbol": "VAML",
+"name": "Vedanta Aluminium Metal Ltd.",
 "fno": false,
 "indices": [
+"Nifty Next 50",
+"Nifty 200",
 "Nifty 500"
 ],
-"sector": "Conglomerates",
-"mcap_cr": 30518
-},
-{
-"symbol": "VISL",
-"name": "Vedanta Iron and Steel Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Steel",
-"mcap_cr": 8511
-},
-{
-"symbol": "AAVAS",
-"name": "Aavas Financiers Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Mortgage Finance",
-"mcap_cr": 8695
+"sector": "Aluminum",
+"mcap_cr": 134244
 },
 {
 "symbol": "BAJAJHFL",
@@ -3426,19 +3211,17 @@
 "Nifty 500"
 ],
 "sector": "Mortgage Finance",
-"mcap_cr": 65807
+"mcap_cr": 64475
 },
 {
-"symbol": "BPCL",
-"name": "Bharat Petroleum Corporation Ltd.",
-"fno": true,
+"symbol": "CARTRADE",
+"name": "Cartrade Tech Ltd.",
+"fno": false,
 "indices": [
-"Nifty Next 50",
-"Nifty 200",
 "Nifty 500"
 ],
-"sector": "Oil & Gas Refining & Marketing",
-"mcap_cr": 128854
+"sector": "Auto & Truck Dealerships",
+"mcap_cr": 12251
 },
 {
 "symbol": "CGPOWER",
@@ -3450,57 +3233,63 @@
 "Nifty 500"
 ],
 "sector": "Electrical Equipment & Parts",
-"mcap_cr": 126563
+"mcap_cr": 124483
 },
 {
-"symbol": "ECLERX",
-"name": "eClerx Services Ltd.",
+"symbol": "CHOLAHLDNG",
+"name": "Cholamandalam Financial Holdings Ltd.",
 "fno": false,
 "indices": [
 "Nifty 500"
 ],
-"sector": "Information Technology Services",
-"mcap_cr": 14480
+"sector": "Credit Services",
+"mcap_cr": 25726
 },
 {
-"symbol": "HEXT",
-"name": "Hexaware Technologies Ltd.",
-"fno": false,
+"symbol": "COALINDIA",
+"name": "Coal India Ltd.",
+"fno": true,
 "indices": [
+"Nifty 50",
+"Nifty 200",
 "Nifty 500"
 ],
-"sector": "Information Technology Services",
-"mcap_cr": 30253
+"sector": "Thermal Coal",
+"mcap_cr": 239330
 },
 {
-"symbol": "HSCL",
-"name": "Himadri Speciality Chemical Ltd.",
-"fno": false,
+"symbol": "HINDZINC",
+"name": "Hindustan Zinc Ltd.",
+"fno": true,
 "indices": [
+"Nifty Next 50",
+"Nifty 200",
 "Nifty 500"
 ],
-"sector": "Specialty Chemicals",
-"mcap_cr": 28206
+"sector": "Other Industrial Metals & Mining",
+"mcap_cr": 222252
 },
 {
-"symbol": "JKCEMENT",
-"name": "J.K. Cement Ltd.",
-"fno": false,
+"symbol": "LICHSGFIN",
+"name": "LIC Housing Finance Ltd.",
+"fno": true,
 "indices": [
+"Nifty 200",
 "Nifty 500"
 ],
-"sector": "Building Materials",
-"mcap_cr": 38522
+"sector": "Mortgage Finance",
+"mcap_cr": 29142
 },
 {
-"symbol": "JUBLINGREA",
-"name": "Jubilant Ingrevia Ltd.",
-"fno": false,
+"symbol": "NATIONALUM",
+"name": "National Aluminium Co. Ltd.",
+"fno": true,
 "indices": [
+"Nifty 200",
 "Nifty 500"
 ],
-"sector": "Specialty Chemicals",
-"mcap_cr": 9149
+"sector": "Aluminum",
+"mcap_cr": 54530
 },
 {
 "symbol": "OIL",
@@ -3511,49 +3300,27 @@
 "Nifty 500"
 ],
 "sector": "Oil & Gas Integrated",
-"mcap_cr": 69212
+"mcap_cr": 67586
 },
 {
-"symbol": "PIRAMALFIN",
-"name": "Piramal Finance Ltd.",
+"symbol": "REDINGTON",
+"name": "Redington Ltd.",
 "fno": false,
 "indices": [
 "Nifty 500"
 ],
-"sector": "Credit Services",
-"mcap_cr": 43001
+"sector": "Information Technology Services",
+"mcap_cr": 25099
 },
 {
-"symbol": "TBOTEK",
-"name": "TBO Tek Ltd.",
+"symbol": "VTL",
+"name": "Vardhman Textiles Ltd.",
 "fno": false,
 "indices": [
 "Nifty 500"
 ],
-"sector": "Travel Services",
-"mcap_cr": 16255
-},
-{
-"symbol": "NLCINDIA",
-"name": "NLC India Ltd.",
-"fno": false,
-"indices": [
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Utilities - Regulated Electric",
-"mcap_cr": 31029
-},
-{
-"symbol": "SBICARD",
-"name": "SBI Cards and Payment Services Ltd.",
-"fno": true,
-"indices": [
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Credit Services",
-"mcap_cr": 52107
+"sector": "Textile Manufacturing",
+"mcap_cr": 14621
 },
 {
 "symbol": "WHIRLPOOL",
@@ -3563,7 +3330,47 @@
 "Nifty 500"
 ],
 "sector": "Furnishings, Fixtures & Appliances",
-"mcap_cr": 9922
+"mcap_cr": 9633
+},
+{
+"symbol": "CHENNPETRO",
+"name": "Chennai Petroleum Corporation Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Oil & Gas Refining & Marketing",
+"mcap_cr": 17662
+},
+{
+"symbol": "JUBLINGREA",
+"name": "Jubilant Ingrevia Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Specialty Chemicals",
+"mcap_cr": 8825
+},
+{
+"symbol": "PINELABS",
+"name": "Pine Labs Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Software - Infrastructure",
+"mcap_cr": 18320
+},
+{
+"symbol": "ABSLAMC",
+"name": "Aditya Birla Sun Life AMC Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Asset Management",
+"mcap_cr": 25306
 },
 {
 "symbol": "ACC",
@@ -3573,7 +3380,7 @@
 "Nifty 500"
 ],
 "sector": "Building Materials",
-"mcap_cr": 19725
+"mcap_cr": 19333
 },
 {
 "symbol": "AIAENG",
@@ -3586,645 +3393,6 @@
 "mcap_cr": null
 },
 {
-"symbol": "APLAPOLLO",
-"name": "APL Apollo Tubes Ltd.",
-"fno": true,
-"indices": [
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Steel",
-"mcap_cr": 45522
-},
-{
-"symbol": "ARE&M",
-"name": "Amara Raja Energy & Mobility Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Electrical Equipment & Parts",
-"mcap_cr": 12826
-},
-{
-"symbol": "BATAINDIA",
-"name": "Bata India Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Footwear & Accessories",
-"mcap_cr": 7654
-},
-{
-"symbol": "BHARATCOAL",
-"name": "Bharat Coking Coal Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Coking Coal",
-"mcap_cr": null
-},
-{
-"symbol": "BHARTIHEXA",
-"name": "Bharti Hexacom Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Telecom Services",
-"mcap_cr": 73760
-},
-{
-"symbol": "GALLANTT",
-"name": "Gallantt Ispat Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Steel",
-"mcap_cr": 12778
-},
-{
-"symbol": "GMRAIRPORT",
-"name": "GMR Airports Ltd.",
-"fno": true,
-"indices": [
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Airports & Air Services",
-"mcap_cr": 99286
-},
-{
-"symbol": "HDBFS",
-"name": "HDB Financial Services Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Credit Services",
-"mcap_cr": 42413
-},
-{
-"symbol": "HYUNDAI",
-"name": "Hyundai Motor India Ltd.",
-"fno": true,
-"indices": [
-"Nifty Next 50",
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Auto Manufacturers",
-"mcap_cr": 151718
-},
-{
-"symbol": "IKS",
-"name": "Inventurus Knowledge Solutions Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Health Information Services",
-"mcap_cr": 25471
-},
-{
-"symbol": "INDUSTOWER",
-"name": "Indus Towers Ltd.",
-"fno": true,
-"indices": [
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Telecom Services",
-"mcap_cr": 98080
-},
-{
-"symbol": "IOB",
-"name": "Indian Overseas Bank",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Banks - Regional",
-"mcap_cr": 54515
-},
-{
-"symbol": "IRCTC",
-"name": "Indian Railway Catering And Tourism Corporation Ltd.",
-"fno": false,
-"indices": [
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Travel Services",
-"mcap_cr": 34640
-},
-{
-"symbol": "JMFINANCIL",
-"name": "JM Financial Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Capital Markets",
-"mcap_cr": 10311
-},
-{
-"symbol": "JSL",
-"name": "Jindal Stainless Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Steel",
-"mcap_cr": 58949
-},
-{
-"symbol": "LINDEINDIA",
-"name": "Linde India Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Specialty Chemicals",
-"mcap_cr": 52437
-},
-{
-"symbol": "LTM",
-"name": "LTM Ltd.",
-"fno": true,
-"indices": [
-"Nifty Next 50",
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Information Technology Services",
-"mcap_cr": 124143
-},
-{
-"symbol": "M&MFIN",
-"name": "Mahindra & Mahindra Financial Services Ltd.",
-"fno": false,
-"indices": [
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Credit Services",
-"mcap_cr": 35873
-},
-{
-"symbol": "MUTHOOTFIN",
-"name": "Muthoot Finance Ltd.",
-"fno": true,
-"indices": [
-"Nifty Next 50",
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Credit Services",
-"mcap_cr": 98910
-},
-{
-"symbol": "NCC",
-"name": "NCC Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Engineering & Construction",
-"mcap_cr": 7194
-},
-{
-"symbol": "ONGC",
-"name": "Oil & Natural Gas Corporation Ltd.",
-"fno": true,
-"indices": [
-"Nifty 50",
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Oil & Gas Integrated",
-"mcap_cr": 272829
-},
-{
-"symbol": "POLYCAB",
-"name": "Polycab India Ltd.",
-"fno": true,
-"indices": [
-"Nifty Next 50",
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Electrical Equipment & Parts",
-"mcap_cr": 110762
-},
-{
-"symbol": "SAIL",
-"name": "Steel Authority of India Ltd.",
-"fno": true,
-"indices": [
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Steel",
-"mcap_cr": 63585
-},
-{
-"symbol": "SHRIRAMFIN",
-"name": "Shriram Finance Ltd.",
-"fno": true,
-"indices": [
-"Nifty 50",
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Credit Services",
-"mcap_cr": 207996
-},
-{
-"symbol": "TATATECH",
-"name": "Tata Technologies Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Information Technology Services",
-"mcap_cr": 26952
-},
-{
-"symbol": "TEGA",
-"name": "Tega Industries Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Specialty Industrial Machinery",
-"mcap_cr": 10776
-},
-{
-"symbol": "TMPV",
-"name": "Tata Motors Passenger Vehicles Ltd.",
-"fno": true,
-"indices": [
-"Nifty 50",
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Auto Manufacturers",
-"mcap_cr": 92500
-},
-{
-"symbol": "UPL",
-"name": "UPL Ltd.",
-"fno": true,
-"indices": [
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Agricultural Inputs",
-"mcap_cr": 42137
-},
-{
-"symbol": "UTIAMC",
-"name": "UTI Asset Management Company Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Asset Management",
-"mcap_cr": 10512
-},
-{
-"symbol": "VEDL",
-"name": "Vedanta Ltd.",
-"fno": true,
-"indices": [
-"Nifty Next 50",
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Other Industrial Metals & Mining",
-"mcap_cr": 87956
-},
-{
-"symbol": "VEDPOWER",
-"name": "Vedanta Power Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Utilities - Independent Power Producers",
-"mcap_cr": 12497
-},
-{
-"symbol": "VOGL",
-"name": "Vedanta Oil and Gas Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Other Industrial Metals & Mining",
-"mcap_cr": 9616
-},
-{
-"symbol": "ZFCVINDIA",
-"name": "ZF Commercial Vehicle Control Systems India Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Auto Parts",
-"mcap_cr": 22754
-},
-{
-"symbol": "ABSLAMC",
-"name": "Aditya Birla Sun Life AMC Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Asset Management",
-"mcap_cr": 25447
-},
-{
-"symbol": "ASTRAL",
-"name": "Astral Ltd.",
-"fno": true,
-"indices": [
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Building Products & Equipment",
-"mcap_cr": 32302
-},
-{
-"symbol": "CRISIL",
-"name": "CRISIL Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Financial Data & Stock Exchanges",
-"mcap_cr": 28955
-},
-{
-"symbol": "ESCORTS",
-"name": "Escorts Kubota Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Farm & Heavy Construction Machinery",
-"mcap_cr": 26432
-},
-{
-"symbol": "GPIL",
-"name": "Godawari Power & Ispat Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Steel",
-"mcap_cr": 13473
-},
-{
-"symbol": "HUDCO",
-"name": "Housing & Urban Development Corporation Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Credit Services",
-"mcap_cr": 30185
-},
-{
-"symbol": "INDIAMART",
-"name": "Indiamart Intermesh Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Internet Retail",
-"mcap_cr": 8896
-},
-{
-"symbol": "JAINREC",
-"name": "Jain Resource Recycling Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Other Industrial Metals & Mining",
-"mcap_cr": 9559
-},
-{
-"symbol": "KIRLOSENG",
-"name": "Kirloskar Oil Eng Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Specialty Industrial Machinery",
-"mcap_cr": 24399
-},
-{
-"symbol": "NATIONALUM",
-"name": "National Aluminium Co. Ltd.",
-"fno": true,
-"indices": [
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Aluminum",
-"mcap_cr": 55475
-},
-{
-"symbol": "PFOCUS",
-"name": "Prime Focus Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Entertainment",
-"mcap_cr": 19570
-},
-{
-"symbol": "PINELABS",
-"name": "Pine Labs Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Software - Infrastructure",
-"mcap_cr": 18779
-},
-{
-"symbol": "RHIM",
-"name": "RHI MAGNESITA INDIA LTD.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Metal Fabrication",
-"mcap_cr": 7094
-},
-{
-"symbol": "SCHNEIDER",
-"name": "Schneider Electric Infrastructure Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Electrical Equipment & Parts",
-"mcap_cr": 24979
-},
-{
-"symbol": "VAML",
-"name": "Vedanta Aluminium Metal Ltd.",
-"fno": false,
-"indices": [
-"Nifty Next 50",
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Aluminum",
-"mcap_cr": 134752
-},
-{
-"symbol": "AMBER",
-"name": "Amber Enterprises India Ltd.",
-"fno": true,
-"indices": [
-"Nifty 500"
-],
-"sector": "Furnishings, Fixtures & Appliances",
-"mcap_cr": 22680
-},
-{
-"symbol": "BAJAJ-AUTO",
-"name": "Bajaj Auto Ltd.",
-"fno": true,
-"indices": [
-"Nifty 50",
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Auto Manufacturers",
-"mcap_cr": 285246
-},
-{
-"symbol": "JWL",
-"name": "Jupiter Wagons Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Railroads",
-"mcap_cr": 8515
-},
-{
-"symbol": "NAM-INDIA",
-"name": "Nippon Life India Asset Management Ltd.",
-"fno": true,
-"indices": [
-"Nifty 500"
-],
-"sector": "Asset Management",
-"mcap_cr": 64155
-},
-{
-"symbol": "AADHARHFC",
-"name": "Aadhar Housing Finance Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Mortgage Finance",
-"mcap_cr": 17315
-},
-{
-"symbol": "ADANIENSOL",
-"name": "Adani Energy Solutions Ltd.",
-"fno": true,
-"indices": [
-"Nifty Next 50",
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Utilities - Independent Power Producers",
-"mcap_cr": 155279
-},
-{
-"symbol": "ADANIENT",
-"name": "Adani Enterprises Ltd.",
-"fno": true,
-"indices": [
-"Nifty 50",
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Thermal Coal",
-"mcap_cr": 306726
-},
-{
-"symbol": "ADANIGREEN",
-"name": "Adani Green Energy Ltd.",
-"fno": true,
-"indices": [
-"Nifty Next 50",
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Utilities - Renewable",
-"mcap_cr": 180316
-},
-{
-"symbol": "ADANIPOWER",
-"name": "Adani Power Ltd.",
-"fno": true,
-"indices": [
-"Nifty Next 50",
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Utilities - Independent Power Producers",
-"mcap_cr": 360296
-},
-{
-"symbol": "AFCONS",
-"name": "Afcons Infrastructure Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Engineering & Construction",
-"mcap_cr": 7216
-},
-{
-"symbol": "AMBUJACEM",
-"name": "Ambuja Cements Ltd.",
-"fno": true,
-"indices": [
-"Nifty Next 50",
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Building Materials",
-"mcap_cr": 80570
-},
-{
-"symbol": "ANANTRAJ",
-"name": "Anant Raj Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Real Estate - Development",
-"mcap_cr": 14570
-},
-{
 "symbol": "APTUS",
 "name": "Aptus Value Housing Finance India Ltd.",
 "fno": false,
@@ -4232,7 +3400,7 @@
 "Nifty 500"
 ],
 "sector": "Mortgage Finance",
-"mcap_cr": 7914
+"mcap_cr": 7780
 },
 {
 "symbol": "ASHOKLEY",
@@ -4246,35 +3414,24 @@
 "mcap_cr": null
 },
 {
-"symbol": "ATGL",
-"name": "Adani Total Gas Ltd.",
-"fno": false,
-"indices": [
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Utilities - Regulated Gas",
-"mcap_cr": 55650
-},
-{
-"symbol": "BANDHANBNK",
-"name": "Bandhan Bank Ltd.",
-"fno": true,
-"indices": [
-"Nifty 500"
-],
-"sector": "Banks - Regional",
-"mcap_cr": 24627
-},
-{
-"symbol": "BERGEPAINT",
-"name": "Berger Paints India Ltd.",
+"symbol": "BATAINDIA",
+"name": "Bata India Ltd.",
 "fno": false,
 "indices": [
 "Nifty 500"
 ],
-"sector": "Specialty Chemicals",
-"mcap_cr": 51217
+"sector": "Footwear & Accessories",
+"mcap_cr": 7512
+},
+{
+"symbol": "BHARTIHEXA",
+"name": "Bharti Hexacom Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Telecom Services",
+"mcap_cr": 75420
 },
 {
 "symbol": "BSOFT",
@@ -4284,37 +3441,7 @@
 "Nifty 500"
 ],
 "sector": "Information Technology Services",
-"mcap_cr": 7457
-},
-{
-"symbol": "CANFINHOME",
-"name": "Can Fin Homes Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Mortgage Finance",
-"mcap_cr": 10388
-},
-{
-"symbol": "CANHLIFE",
-"name": "Canara HSBC Life Insurance Company Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Insurance - Life",
-"mcap_cr": 11665
-},
-{
-"symbol": "CAPLIPOINT",
-"name": "Caplin Point Laboratories Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Drug Manufacturers - Specialty & Generic",
-"mcap_cr": 15324
+"mcap_cr": 7467
 },
 {
 "symbol": "CLEAN",
@@ -4324,27 +3451,28 @@
 "Nifty 500"
 ],
 "sector": "Specialty Chemicals",
-"mcap_cr": 6604
+"mcap_cr": 6507
 },
 {
-"symbol": "CREDITACC",
-"name": "CreditAccess Grameen Ltd.",
+"symbol": "DABUR",
+"name": "Dabur India Ltd.",
+"fno": true,
+"indices": [
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Household & Personal Products",
+"mcap_cr": 67015
+},
+{
+"symbol": "EIDPARRY",
+"name": "E.I.D. Parry (India) Ltd.",
 "fno": false,
 "indices": [
 "Nifty 500"
 ],
-"sector": "Credit Services",
-"mcap_cr": 14475
-},
-{
-"symbol": "DALBHARAT",
-"name": "Dalmia Bharat Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Building Materials",
-"mcap_cr": 24504
+"sector": "Agricultural Inputs",
+"mcap_cr": 11144
 },
 {
 "symbol": "ELECON",
@@ -4354,27 +3482,27 @@
 "Nifty 500"
 ],
 "sector": "Specialty Industrial Machinery",
-"mcap_cr": 9439
+"mcap_cr": 9360
 },
 {
-"symbol": "EMMVEE",
-"name": "Emmvee Photovoltaic Power Ltd.",
+"symbol": "ELGIEQUIP",
+"name": "Elgi Equipments Ltd.",
 "fno": false,
 "indices": [
 "Nifty 500"
 ],
-"sector": "Solar",
-"mcap_cr": 15495
+"sector": "Specialty Industrial Machinery",
+"mcap_cr": 17069
 },
 {
-"symbol": "FIRSTCRY",
-"name": "Brainbees Solutions Ltd.",
+"symbol": "ESCORTS",
+"name": "Escorts Kubota Ltd.",
 "fno": false,
 "indices": [
 "Nifty 500"
 ],
-"sector": "Internet Retail",
-"mcap_cr": 7972
+"sector": "Farm & Heavy Construction Machinery",
+"mcap_cr": 25848
 },
 {
 "symbol": "FIVESTAR",
@@ -4384,17 +3512,686 @@
 "Nifty 500"
 ],
 "sector": "Credit Services",
-"mcap_cr": 10021
+"mcap_cr": 10247
 },
 {
-"symbol": "GMDCLTD",
-"name": "Gujarat Mineral Development Corporation Ltd.",
+"symbol": "GICRE",
+"name": "General Insurance Corporation of India",
 "fno": false,
 "indices": [
 "Nifty 500"
 ],
+"sector": "Insurance - Reinsurance",
+"mcap_cr": 57053
+},
+{
+"symbol": "GODREJCP",
+"name": "Godrej Consumer Products Ltd.",
+"fno": true,
+"indices": [
+"Nifty Next 50",
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Household & Personal Products",
+"mcap_cr": 89394
+},
+{
+"symbol": "HDBFS",
+"name": "HDB Financial Services Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Credit Services",
+"mcap_cr": 41618
+},
+{
+"symbol": "HFCL",
+"name": "HFCL Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Communication Equipment",
+"mcap_cr": 26627
+},
+{
+"symbol": "IKS",
+"name": "Inventurus Knowledge Solutions Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Health Information Services",
+"mcap_cr": 25021
+},
+{
+"symbol": "INDUSTOWER",
+"name": "Indus Towers Ltd.",
+"fno": true,
+"indices": [
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Telecom Services",
+"mcap_cr": 96194
+},
+{
+"symbol": "JINDALSTEL",
+"name": "Jindal Steel Ltd.",
+"fno": true,
+"indices": [
+"Nifty Next 50",
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Steel",
+"mcap_cr": 111784
+},
+{
+"symbol": "JMFINANCIL",
+"name": "JM Financial Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Capital Markets",
+"mcap_cr": 10284
+},
+{
+"symbol": "JWL",
+"name": "Jupiter Wagons Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Railroads",
+"mcap_cr": 8453
+},
+{
+"symbol": "KAJARIACER",
+"name": "Kajaria Ceramics Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Building Products & Equipment",
+"mcap_cr": 17639
+},
+{
+"symbol": "KEC",
+"name": "Kec International Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Engineering & Construction",
+"mcap_cr": 8186
+},
+{
+"symbol": "KIRLOSENG",
+"name": "Kirloskar Oil Eng Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Specialty Industrial Machinery",
+"mcap_cr": 23809
+},
+{
+"symbol": "LTM",
+"name": "LTM Ltd.",
+"fno": true,
+"indices": [
+"Nifty Next 50",
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Information Technology Services",
+"mcap_cr": 124324
+},
+{
+"symbol": "M&MFIN",
+"name": "Mahindra & Mahindra Financial Services Ltd.",
+"fno": false,
+"indices": [
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Credit Services",
+"mcap_cr": 35609
+},
+{
+"symbol": "MUTHOOTFIN",
+"name": "Muthoot Finance Ltd.",
+"fno": true,
+"indices": [
+"Nifty Next 50",
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Credit Services",
+"mcap_cr": 97368
+},
+{
+"symbol": "PAGEIND",
+"name": "Page Industries Ltd.",
+"fno": true,
+"indices": [
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Apparel Manufacturing",
+"mcap_cr": 33350
+},
+{
+"symbol": "PIRAMALFIN",
+"name": "Piramal Finance Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Credit Services",
+"mcap_cr": 42816
+},
+{
+"symbol": "POLYCAB",
+"name": "Polycab India Ltd.",
+"fno": true,
+"indices": [
+"Nifty Next 50",
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Electrical Equipment & Parts",
+"mcap_cr": 109413
+},
+{
+"symbol": "RHIM",
+"name": "RHI MAGNESITA INDIA LTD.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Metal Fabrication",
+"mcap_cr": 7092
+},
+{
+"symbol": "SAIL",
+"name": "Steel Authority of India Ltd.",
+"fno": true,
+"indices": [
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Steel",
+"mcap_cr": 63362
+},
+{
+"symbol": "SHRIRAMFIN",
+"name": "Shriram Finance Ltd.",
+"fno": true,
+"indices": [
+"Nifty 50",
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Credit Services",
+"mcap_cr": 203996
+},
+{
+"symbol": "TATAINVEST",
+"name": "Tata Investment Corporation Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Asset Management",
+"mcap_cr": 29401
+},
+{
+"symbol": "TEGA",
+"name": "Tega Industries Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Specialty Industrial Machinery",
+"mcap_cr": 10477
+},
+{
+"symbol": "THERMAX",
+"name": "Thermax Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Conglomerates",
+"mcap_cr": 30474
+},
+{
+"symbol": "VEDPOWER",
+"name": "Vedanta Power Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Utilities - Independent Power Producers",
+"mcap_cr": 12509
+},
+{
+"symbol": "VISL",
+"name": "Vedanta Iron and Steel Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Steel",
+"mcap_cr": 8308
+},
+{
+"symbol": "VOGL",
+"name": "Vedanta Oil and Gas Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Other Industrial Metals & Mining",
+"mcap_cr": 9257
+},
+{
+"symbol": "AUBANK",
+"name": "AU Small Finance Bank Ltd.",
+"fno": true,
+"indices": [
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Banks - Regional",
+"mcap_cr": 76645
+},
+{
+"symbol": "BAJAJ-AUTO",
+"name": "Bajaj Auto Ltd.",
+"fno": true,
+"indices": [
+"Nifty 50",
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Auto Manufacturers",
+"mcap_cr": 284669
+},
+{
+"symbol": "GALLANTT",
+"name": "Gallantt Ispat Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Steel",
+"mcap_cr": 12705
+},
+{
+"symbol": "HSCL",
+"name": "Himadri Speciality Chemical Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Specialty Chemicals",
+"mcap_cr": 27989
+},
+{
+"symbol": "JAINREC",
+"name": "Jain Resource Recycling Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Other Industrial Metals & Mining",
+"mcap_cr": 9457
+},
+{
+"symbol": "NAM-INDIA",
+"name": "Nippon Life India Asset Management Ltd.",
+"fno": true,
+"indices": [
+"Nifty 500"
+],
+"sector": "Asset Management",
+"mcap_cr": 62241
+},
+{
+"symbol": "NHPC",
+"name": "NHPC Ltd.",
+"fno": true,
+"indices": [
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Utilities - Renewable",
+"mcap_cr": 77447
+},
+{
+"symbol": "OFSS",
+"name": "Oracle Financial Services Software Ltd.",
+"fno": true,
+"indices": [
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Software - Infrastructure",
+"mcap_cr": 82802
+},
+{
+"symbol": "PFOCUS",
+"name": "Prime Focus Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Entertainment",
+"mcap_cr": 19258
+},
+{
+"symbol": "SAMMAANCAP",
+"name": "Sammaan Capital Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Mortgage Finance",
+"mcap_cr": 14717
+},
+{
+"symbol": "TEJASNET",
+"name": "Tejas Networks Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Communication Equipment",
+"mcap_cr": 7054
+},
+{
+"symbol": "TORNTPOWER",
+"name": "Torrent Power Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Utilities - Independent Power Producers",
+"mcap_cr": 58473
+},
+{
+"symbol": "USHAMART",
+"name": "Usha Martin Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Steel",
+"mcap_cr": 13176
+},
+{
+"symbol": "BPCL",
+"name": "Bharat Petroleum Corporation Ltd.",
+"fno": true,
+"indices": [
+"Nifty Next 50",
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Oil & Gas Refining & Marketing",
+"mcap_cr": 128441
+},
+{
+"symbol": "FIRSTCRY",
+"name": "Brainbees Solutions Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Internet Retail",
+"mcap_cr": 7994
+},
+{
+"symbol": "ADANIENT",
+"name": "Adani Enterprises Ltd.",
+"fno": true,
+"indices": [
+"Nifty 50",
+"Nifty 200",
+"Nifty 500"
+],
 "sector": "Thermal Coal",
-"mcap_cr": 13402
+"mcap_cr": 307065
+},
+{
+"symbol": "ADANIGREEN",
+"name": "Adani Green Energy Ltd.",
+"fno": true,
+"indices": [
+"Nifty Next 50",
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Utilities - Renewable",
+"mcap_cr": 173596
+},
+{
+"symbol": "ADANIPOWER",
+"name": "Adani Power Ltd.",
+"fno": true,
+"indices": [
+"Nifty Next 50",
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Utilities - Independent Power Producers",
+"mcap_cr": 360200
+},
+{
+"symbol": "AFCONS",
+"name": "Afcons Infrastructure Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Engineering & Construction",
+"mcap_cr": 6986
+},
+{
+"symbol": "AMBUJACEM",
+"name": "Ambuja Cements Ltd.",
+"fno": true,
+"indices": [
+"Nifty Next 50",
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Building Materials",
+"mcap_cr": 80434
+},
+{
+"symbol": "APLAPOLLO",
+"name": "APL Apollo Tubes Ltd.",
+"fno": true,
+"indices": [
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Steel",
+"mcap_cr": 44870
+},
+{
+"symbol": "ARE&M",
+"name": "Amara Raja Energy & Mobility Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Electrical Equipment & Parts",
+"mcap_cr": 12690
+},
+{
+"symbol": "ASTRAL",
+"name": "Astral Ltd.",
+"fno": true,
+"indices": [
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Building Products & Equipment",
+"mcap_cr": 31454
+},
+{
+"symbol": "ATGL",
+"name": "Adani Total Gas Ltd.",
+"fno": false,
+"indices": [
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Utilities - Regulated Gas",
+"mcap_cr": 54089
+},
+{
+"symbol": "AWL",
+"name": "AWL Agri Business Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Packaged Foods",
+"mcap_cr": 19873
+},
+{
+"symbol": "BANDHANBNK",
+"name": "Bandhan Bank Ltd.",
+"fno": true,
+"indices": [
+"Nifty 500"
+],
+"sector": "Banks - Regional",
+"mcap_cr": 24088
+},
+{
+"symbol": "BERGEPAINT",
+"name": "Berger Paints India Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Specialty Chemicals",
+"mcap_cr": 50610
+},
+{
+"symbol": "CANBK",
+"name": "Canara Bank",
+"fno": true,
+"indices": [
+"Nifty Next 50",
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Banks - Regional",
+"mcap_cr": 112340
+},
+{
+"symbol": "CANHLIFE",
+"name": "Canara HSBC Life Insurance Company Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Insurance - Life",
+"mcap_cr": 11457
+},
+{
+"symbol": "CAPLIPOINT",
+"name": "Caplin Point Laboratories Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Drug Manufacturers - Specialty & Generic",
+"mcap_cr": 15067
+},
+{
+"symbol": "COCHINSHIP",
+"name": "Cochin Shipyard Ltd.",
+"fno": true,
+"indices": [
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Aerospace & Defense",
+"mcap_cr": 28515
+},
+{
+"symbol": "CONCOR",
+"name": "Container Corporation of India Ltd.",
+"fno": true,
+"indices": [
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Railroads",
+"mcap_cr": 30906
+},
+{
+"symbol": "CREDITACC",
+"name": "CreditAccess Grameen Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Credit Services",
+"mcap_cr": 14223
+},
+{
+"symbol": "DALBHARAT",
+"name": "Dalmia Bharat Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Building Materials",
+"mcap_cr": 24461
+},
+{
+"symbol": "EMMVEE",
+"name": "Emmvee Photovoltaic Power Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Solar",
+"mcap_cr": 15578
+},
+{
+"symbol": "FINCABLES",
+"name": "Finolex Cables Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Electrical Equipment & Parts",
+"mcap_cr": 15666
+},
+{
+"symbol": "GMRAIRPORT",
+"name": "GMR Airports Ltd.",
+"fno": true,
+"indices": [
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Airports & Air Services",
+"mcap_cr": 96535
 },
 {
 "symbol": "GODFRYPHLP",
@@ -4405,7 +4202,7 @@
 "Nifty 500"
 ],
 "sector": "Tobacco",
-"mcap_cr": 25422
+"mcap_cr": 25204
 },
 {
 "symbol": "GRAVITA",
@@ -4415,7 +4212,7 @@
 "Nifty 500"
 ],
 "sector": "Metal Fabrication",
-"mcap_cr": 9869
+"mcap_cr": 9763
 },
 {
 "symbol": "HBLENGINE",
@@ -4425,7 +4222,18 @@
 "Nifty 500"
 ],
 "sector": "Electrical Equipment & Parts",
-"mcap_cr": 19977
+"mcap_cr": 19801
+},
+{
+"symbol": "HINDCOPPER",
+"name": "Hindustan Copper Ltd.",
+"fno": false,
+"indices": [
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Copper",
+"mcap_cr": 36283
 },
 {
 "symbol": "HOMEFIRST",
@@ -4435,7 +4243,39 @@
 "Nifty 500"
 ],
 "sector": "Mortgage Finance",
-"mcap_cr": 9450
+"mcap_cr": 9427
+},
+{
+"symbol": "HONAUT",
+"name": "Honeywell Automation India Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Electrical Equipment & Parts",
+"mcap_cr": 24896
+},
+{
+"symbol": "HUDCO",
+"name": "Housing & Urban Development Corporation Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Credit Services",
+"mcap_cr": 29784
+},
+{
+"symbol": "HYUNDAI",
+"name": "Hyundai Motor India Ltd.",
+"fno": true,
+"indices": [
+"Nifty Next 50",
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Auto Manufacturers",
+"mcap_cr": 148963
 },
 {
 "symbol": "IDBI",
@@ -4445,7 +4285,17 @@
 "Nifty 500"
 ],
 "sector": "Banks - Regional",
-"mcap_cr": 78869
+"mcap_cr": 77869
+},
+{
+"symbol": "IEX",
+"name": "Indian Energy Exchange Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Capital Markets",
+"mcap_cr": 9565
 },
 {
 "symbol": "INDIACEM",
@@ -4455,7 +4305,17 @@
 "Nifty 500"
 ],
 "sector": "Building Materials",
-"mcap_cr": 8090
+"mcap_cr": 7936
+},
+{
+"symbol": "INDIAMART",
+"name": "Indiamart Intermesh Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Internet Retail",
+"mcap_cr": 8813
 },
 {
 "symbol": "INOXWIND",
@@ -4465,17 +4325,48 @@
 "Nifty 500"
 ],
 "sector": "Specialty Industrial Machinery",
-"mcap_cr": 8356
+"mcap_cr": 8565
 },
 {
-"symbol": "IRB",
-"name": "IRB Infrastructure Developers Ltd.",
+"symbol": "INTELLECT",
+"name": "Intellect Design Arena Ltd.",
 "fno": false,
 "indices": [
 "Nifty 500"
 ],
-"sector": "Infrastructure Operations",
-"mcap_cr": 19192
+"sector": "Software - Application",
+"mcap_cr": 6815
+},
+{
+"symbol": "IOB",
+"name": "Indian Overseas Bank",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Banks - Regional",
+"mcap_cr": 52725
+},
+{
+"symbol": "IRCON",
+"name": "IRCON International Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Engineering & Construction",
+"mcap_cr": 9953
+},
+{
+"symbol": "IRCTC",
+"name": "Indian Railway Catering And Tourism Corporation Ltd.",
+"fno": false,
+"indices": [
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Travel Services",
+"mcap_cr": 34324
 },
 {
 "symbol": "IREDA",
@@ -4486,7 +4377,27 @@
 "Nifty 500"
 ],
 "sector": "Credit Services",
-"mcap_cr": 31725
+"mcap_cr": 30840
+},
+{
+"symbol": "J&KBANK",
+"name": "Jammu & Kashmir Bank Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Banks - Regional",
+"mcap_cr": 14997
+},
+{
+"symbol": "JBMA",
+"name": "JBM Auto Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Auto Parts",
+"mcap_cr": 9706
 },
 {
 "symbol": "JINDALSAW",
@@ -4496,7 +4407,7 @@
 "Nifty 500"
 ],
 "sector": "Steel",
-"mcap_cr": 14742
+"mcap_cr": 14563
 },
 {
 "symbol": "JIOFIN",
@@ -4508,7 +4419,27 @@
 "Nifty 500"
 ],
 "sector": "Asset Management",
-"mcap_cr": 140147
+"mcap_cr": 138283
+},
+{
+"symbol": "JKCEMENT",
+"name": "J.K. Cement Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Building Materials",
+"mcap_cr": 38441
+},
+{
+"symbol": "JKTYRE",
+"name": "JK Tyre & Industries Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Auto Parts",
+"mcap_cr": 9802
 },
 {
 "symbol": "JPPOWER",
@@ -4518,446 +4449,28 @@
 "Nifty 500"
 ],
 "sector": "Utilities - Independent Power Producers",
-"mcap_cr": 7594
+"mcap_cr": 7532
 },
 {
-"symbol": "KAJARIACER",
-"name": "Kajaria Ceramics Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Building Products & Equipment",
-"mcap_cr": 17759
-},
-{
-"symbol": "KSB",
-"name": "KSB Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Specialty Industrial Machinery",
-"mcap_cr": 10622
-},
-{
-"symbol": "MAZDOCK",
-"name": "Mazagoan Dock Shipbuilders Ltd.",
+"symbol": "JSWENERGY",
+"name": "JSW Energy Ltd.",
 "fno": true,
 "indices": [
-"Nifty Next 50",
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Aerospace & Defense",
-"mcap_cr": 76804
-},
-{
-"symbol": "MMTC",
-"name": "MMTC Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Conglomerates",
-"mcap_cr": 7384
-},
-{
-"symbol": "NAVA",
-"name": "Nava Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Conglomerates",
-"mcap_cr": 14671
-},
-{
-"symbol": "NTPCGREEN",
-"name": "NTPC Green Energy Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Utilities - Renewable",
-"mcap_cr": 67486
-},
-{
-"symbol": "OFSS",
-"name": "Oracle Financial Services Software Ltd.",
-"fno": true,
-"indices": [
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Software - Infrastructure",
-"mcap_cr": 83029
-},
-{
-"symbol": "PAGEIND",
-"name": "Page Industries Ltd.",
-"fno": true,
-"indices": [
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Apparel Manufacturing",
-"mcap_cr": 33735
-},
-{
-"symbol": "PCBL",
-"name": "PCBL Chemical Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Specialty Chemicals",
-"mcap_cr": 9351
-},
-{
-"symbol": "PFC",
-"name": "Power Finance Corporation Ltd.",
-"fno": true,
-"indices": [
-"Nifty Next 50",
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Credit Services",
-"mcap_cr": 101775
-},
-{
-"symbol": "PIIND",
-"name": "PI Industries Ltd.",
-"fno": true,
-"indices": [
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Agricultural Inputs",
-"mcap_cr": 20054
-},
-{
-"symbol": "RELIANCE",
-"name": "Reliance Industries Ltd.",
-"fno": true,
-"indices": [
-"Nifty 50",
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Oil & Gas Refining & Marketing",
-"mcap_cr": 1671945
-},
-{
-"symbol": "RITES",
-"name": "RITES Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Engineering & Construction",
-"mcap_cr": 8531
-},
-{
-"symbol": "RVNL",
-"name": "Rail Vikas Nigam Ltd.",
-"fno": true,
-"indices": [
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Engineering & Construction",
-"mcap_cr": 37927
-},
-{
-"symbol": "SJVN",
-"name": "SJVN Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Utilities - Renewable",
-"mcap_cr": 20903
-},
-{
-"symbol": "STLTECH",
-"name": "Sterlite Technologies Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Communication Equipment",
-"mcap_cr": 27569
-},
-{
-"symbol": "SUPREMEIND",
-"name": "Supreme Industries Ltd.",
-"fno": true,
-"indices": [
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Building Products & Equipment",
-"mcap_cr": 37743
-},
-{
-"symbol": "SUZLON",
-"name": "Suzlon Energy Ltd.",
-"fno": true,
-"indices": [
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Specialty Industrial Machinery",
-"mcap_cr": 43963
-},
-{
-"symbol": "TARIL",
-"name": "Transformers And Rectifiers (India) Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Electrical Equipment & Parts",
-"mcap_cr": 8414
-},
-{
-"symbol": "TATAPOWER",
-"name": "Tata Power Co. Ltd.",
-"fno": true,
-"indices": [
-"Nifty Next 50",
 "Nifty 200",
 "Nifty 500"
 ],
 "sector": "Utilities - Independent Power Producers",
-"mcap_cr": 103666
+"mcap_cr": 88443
 },
 {
-"symbol": "TATASTEEL",
-"name": "Tata Steel Ltd.",
-"fno": true,
-"indices": [
-"Nifty 50",
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Steel",
-"mcap_cr": 200684
-},
-{
-"symbol": "THANGAMAYL",
-"name": "Thangamayil Jewellery Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Luxury Goods",
-"mcap_cr": 10903
-},
-{
-"symbol": "TIINDIA",
-"name": "Tube Investments of India Ltd.",
-"fno": true,
-"indices": [
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Conglomerates",
-"mcap_cr": 39922
-},
-{
-"symbol": "TTML",
-"name": "Tata Teleservices (Maharashtra) Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Telecom Services",
-"mcap_cr": 5818
-},
-{
-"symbol": "UCOBANK",
-"name": "UCO Bank",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Banks - Regional",
-"mcap_cr": 28653
-},
-{
-"symbol": "UJJIVANSFB",
-"name": "UJJIVANSFB",
-"fno": true,
-"indices": [],
-"sector": "Banks - Regional",
-"mcap_cr": 10245
-},
-{
-"symbol": "VMM",
-"name": "Vishal Mega Mart Ltd.",
-"fno": true,
-"indices": [
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Department Stores",
-"mcap_cr": 39953
-},
-{
-"symbol": "ZEEL",
-"name": "Zee Entertainment Enterprises Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Broadcasting",
-"mcap_cr": 5919
-},
-{
-"symbol": "AFFLE",
-"name": "Affle 3i Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Advertising Agencies",
-"mcap_cr": 22719
-},
-{
-"symbol": "AIIL",
-"name": "Authum Investment & Infrastructure Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Capital Markets",
-"mcap_cr": 43595
-},
-{
-"symbol": "AWL",
-"name": "AWL Agri Business Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Packaged Foods",
-"mcap_cr": 20271
-},
-{
-"symbol": "CHAMBLFERT",
-"name": "Chambal Fertilizers & Chemicals Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Agricultural Inputs",
-"mcap_cr": 13660
-},
-{
-"symbol": "CONCOR",
-"name": "Container Corporation of India Ltd.",
-"fno": true,
-"indices": [
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Railroads",
-"mcap_cr": 30488
-},
-{
-"symbol": "CUB",
-"name": "City Union Bank Ltd.",
+"symbol": "KARURVYSYA",
+"name": "Karur Vysya Bank Ltd.",
 "fno": true,
 "indices": [
 "Nifty 500"
 ],
 "sector": "Banks - Regional",
-"mcap_cr": 19122
-},
-{
-"symbol": "EIDPARRY",
-"name": "E.I.D. Parry (India) Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Agricultural Inputs",
-"mcap_cr": 11277
-},
-{
-"symbol": "FINCABLES",
-"name": "Finolex Cables Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Electrical Equipment & Parts",
-"mcap_cr": 16057
-},
-{
-"symbol": "HAVELLS",
-"name": "Havells India Ltd.",
-"fno": true,
-"indices": [
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Electrical Equipment & Parts",
-"mcap_cr": 66019
-},
-{
-"symbol": "HINDCOPPER",
-"name": "Hindustan Copper Ltd.",
-"fno": false,
-"indices": [
-"Nifty 200",
-"Nifty 500"
-],
-"sector": "Copper",
-"mcap_cr": 36674
-},
-{
-"symbol": "HONAUT",
-"name": "Honeywell Automation India Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Electrical Equipment & Parts",
-"mcap_cr": 25339
-},
-{
-"symbol": "IIFL",
-"name": "IIFL Finance Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Credit Services",
-"mcap_cr": 19570
-},
-{
-"symbol": "INTELLECT",
-"name": "Intellect Design Arena Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Software - Application",
-"mcap_cr": 7091
-},
-{
-"symbol": "JBMA",
-"name": "JBM Auto Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Auto Parts",
-"mcap_cr": 10104
+"mcap_cr": 29773
 },
 {
 "symbol": "KEI",
@@ -4968,7 +4481,17 @@
 "Nifty 500"
 ],
 "sector": "Electrical Equipment & Parts",
-"mcap_cr": 35360
+"mcap_cr": 34719
+},
+{
+"symbol": "KSB",
+"name": "KSB Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Specialty Industrial Machinery",
+"mcap_cr": 10518
 },
 {
 "symbol": "LLOYDSME",
@@ -4978,7 +4501,7 @@
 "Nifty 500"
 ],
 "sector": "Steel",
-"mcap_cr": 86132
+"mcap_cr": 85355
 },
 {
 "symbol": "MANAPPURAM",
@@ -4988,7 +4511,58 @@
 "Nifty 500"
 ],
 "sector": "Credit Services",
-"mcap_cr": 23192
+"mcap_cr": 22450
+},
+{
+"symbol": "MMTC",
+"name": "MMTC Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Conglomerates",
+"mcap_cr": 7255
+},
+{
+"symbol": "NBCC",
+"name": "NBCC (India) Ltd.",
+"fno": true,
+"indices": [
+"Nifty 500"
+],
+"sector": "Engineering & Construction",
+"mcap_cr": 19264
+},
+{
+"symbol": "NCC",
+"name": "NCC Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Engineering & Construction",
+"mcap_cr": 6983
+},
+{
+"symbol": "NIACL",
+"name": "The New India Assurance Company Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Insurance - Diversified",
+"mcap_cr": 22587
+},
+{
+"symbol": "NLCINDIA",
+"name": "NLC India Ltd.",
+"fno": false,
+"indices": [
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Utilities - Regulated Electric",
+"mcap_cr": 30604
 },
 {
 "symbol": "NMDC",
@@ -4999,17 +4573,7 @@
 "Nifty 500"
 ],
 "sector": "Steel",
-"mcap_cr": 57850
-},
-{
-"symbol": "NSLNISP",
-"name": "NMDC Steel Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Steel",
-"mcap_cr": 10196
+"mcap_cr": 57147
 },
 {
 "symbol": "OLECTRA",
@@ -5019,7 +4583,7 @@
 "Nifty 500"
 ],
 "sector": "Farm & Heavy Construction Machinery",
-"mcap_cr": 7661
+"mcap_cr": 7360
 },
 {
 "symbol": "ONESOURCE",
@@ -5029,7 +4593,30 @@
 "Nifty 500"
 ],
 "sector": "Biotechnology",
-"mcap_cr": 15509
+"mcap_cr": 15085
+},
+{
+"symbol": "ONGC",
+"name": "Oil & Natural Gas Corporation Ltd.",
+"fno": true,
+"indices": [
+"Nifty 50",
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Oil & Gas Integrated",
+"mcap_cr": 273042
+},
+{
+"symbol": "PIIND",
+"name": "PI Industries Ltd.",
+"fno": true,
+"indices": [
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Agricultural Inputs",
+"mcap_cr": 19267
 },
 {
 "symbol": "PREMIERENE",
@@ -5040,17 +4627,7 @@
 "Nifty 500"
 ],
 "sector": "Solar",
-"mcap_cr": 31302
-},
-{
-"symbol": "RAMCOCEM",
-"name": "The Ramco Cements Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Building Materials",
-"mcap_cr": 17489
+"mcap_cr": 31485
 },
 {
 "symbol": "RECLTD",
@@ -5064,77 +4641,497 @@
 "mcap_cr": null
 },
 {
-"symbol": "SCI",
-"name": "Shipping Corporation of India Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Marine Shipping",
-"mcap_cr": 9610
-},
-{
-"symbol": "TORNTPOWER",
-"name": "Torrent Power Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Utilities - Independent Power Producers",
-"mcap_cr": 58624
-},
-{
-"symbol": "USHAMART",
-"name": "Usha Martin Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Steel",
-"mcap_cr": 13523
-},
-{
-"symbol": "ZYDUSWELL",
-"name": "Zydus Wellness Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Packaged Foods",
-"mcap_cr": 14586
-},
-{
-"symbol": "CHENNPETRO",
-"name": "Chennai Petroleum Corporation Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Oil & Gas Refining & Marketing",
-"mcap_cr": 17942
-},
-{
-"symbol": "COCHINSHIP",
-"name": "Cochin Shipyard Ltd.",
+"symbol": "SBICARD",
+"name": "SBI Cards and Payment Services Ltd.",
 "fno": true,
 "indices": [
 "Nifty 200",
 "Nifty 500"
 ],
-"sector": "Aerospace & Defense",
-"mcap_cr": 28663
+"sector": "Credit Services",
+"mcap_cr": 50903
 },
 {
-"symbol": "IDEA",
-"name": "Vodafone Idea Ltd.",
+"symbol": "SHREECEM",
+"name": "Shree Cement Ltd.",
+"fno": true,
+"indices": [
+"Nifty 500"
+],
+"sector": "Building Materials",
+"mcap_cr": 80009
+},
+{
+"symbol": "STLTECH",
+"name": "Sterlite Technologies Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Communication Equipment",
+"mcap_cr": 27788
+},
+{
+"symbol": "SUZLON",
+"name": "Suzlon Energy Ltd.",
+"fno": true,
+"indices": [
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Specialty Industrial Machinery",
+"mcap_cr": 42644
+},
+{
+"symbol": "TARIL",
+"name": "Transformers And Rectifiers (India) Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Electrical Equipment & Parts",
+"mcap_cr": 8131
+},
+{
+"symbol": "TATAPOWER",
+"name": "Tata Power Co. Ltd.",
 "fno": true,
 "indices": [
 "Nifty Next 50",
 "Nifty 200",
 "Nifty 500"
 ],
+"sector": "Utilities - Independent Power Producers",
+"mcap_cr": 103090
+},
+{
+"symbol": "TATASTEEL",
+"name": "Tata Steel Ltd.",
+"fno": true,
+"indices": [
+"Nifty 50",
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Steel",
+"mcap_cr": 199051
+},
+{
+"symbol": "TATATECH",
+"name": "Tata Technologies Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Information Technology Services",
+"mcap_cr": 26925
+},
+{
+"symbol": "TDPOWERSYS",
+"name": "TD Power Systems Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Specialty Industrial Machinery",
+"mcap_cr": 19641
+},
+{
+"symbol": "THANGAMAYL",
+"name": "Thangamayil Jewellery Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Luxury Goods",
+"mcap_cr": 10703
+},
+{
+"symbol": "TIINDIA",
+"name": "Tube Investments of India Ltd.",
+"fno": true,
+"indices": [
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Conglomerates",
+"mcap_cr": 39003
+},
+{
+"symbol": "TMCV",
+"name": "Tata Motors Ltd.",
+"fno": false,
+"indices": [
+"Nifty Next 50",
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Auto Manufacturers",
+"mcap_cr": 148309
+},
+{
+"symbol": "TMPV",
+"name": "Tata Motors Passenger Vehicles Ltd.",
+"fno": true,
+"indices": [
+"Nifty 50",
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Auto Manufacturers",
+"mcap_cr": 92316
+},
+{
+"symbol": "TTML",
+"name": "Tata Teleservices (Maharashtra) Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
 "sector": "Telecom Services",
-"mcap_cr": 118852
+"mcap_cr": 5749
+},
+{
+"symbol": "UCOBANK",
+"name": "UCO Bank",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Banks - Regional",
+"mcap_cr": 28302
+},
+{
+"symbol": "UJJIVANSFB",
+"name": "UJJIVANSFB",
+"fno": true,
+"indices": [],
+"sector": "Banks - Regional",
+"mcap_cr": 10112
+},
+{
+"symbol": "UPL",
+"name": "UPL Ltd.",
+"fno": true,
+"indices": [
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Agricultural Inputs",
+"mcap_cr": 41334
+},
+{
+"symbol": "VEDL",
+"name": "Vedanta Ltd.",
+"fno": true,
+"indices": [
+"Nifty Next 50",
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Other Industrial Metals & Mining",
+"mcap_cr": 87132
+},
+{
+"symbol": "VMM",
+"name": "Vishal Mega Mart Ltd.",
+"fno": true,
+"indices": [
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Department Stores",
+"mcap_cr": 38547
+},
+{
+"symbol": "ZEEL",
+"name": "Zee Entertainment Enterprises Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Broadcasting",
+"mcap_cr": 5754
+},
+{
+"symbol": "ZFCVINDIA",
+"name": "ZF Commercial Vehicle Control Systems India Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Auto Parts",
+"mcap_cr": 22092
+},
+{
+"symbol": "AADHARHFC",
+"name": "Aadhar Housing Finance Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Mortgage Finance",
+"mcap_cr": 17519
+},
+{
+"symbol": "ADANIENSOL",
+"name": "Adani Energy Solutions Ltd.",
+"fno": true,
+"indices": [
+"Nifty Next 50",
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Utilities - Independent Power Producers",
+"mcap_cr": 154765
+},
+{
+"symbol": "AIIL",
+"name": "Authum Investment & Infrastructure Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Capital Markets",
+"mcap_cr": 43230
+},
+{
+"symbol": "ANANTRAJ",
+"name": "Anant Raj Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Real Estate - Development",
+"mcap_cr": 14665
+},
+{
+"symbol": "BHARATCOAL",
+"name": "Bharat Coking Coal Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Coking Coal",
+"mcap_cr": null
+},
+{
+"symbol": "CHAMBLFERT",
+"name": "Chambal Fertilizers & Chemicals Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Agricultural Inputs",
+"mcap_cr": 13448
+},
+{
+"symbol": "COLPAL",
+"name": "Colgate Palmolive (India) Ltd.",
+"fno": true,
+"indices": [
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Household & Personal Products",
+"mcap_cr": 44170
+},
+{
+"symbol": "CRISIL",
+"name": "CRISIL Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Financial Data & Stock Exchanges",
+"mcap_cr": 28959
+},
+{
+"symbol": "CUB",
+"name": "City Union Bank Ltd.",
+"fno": true,
+"indices": [
+"Nifty 500"
+],
+"sector": "Banks - Regional",
+"mcap_cr": 19201
+},
+{
+"symbol": "GMDCLTD",
+"name": "Gujarat Mineral Development Corporation Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Thermal Coal",
+"mcap_cr": 13599
+},
+{
+"symbol": "GPIL",
+"name": "Godawari Power & Ispat Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Steel",
+"mcap_cr": 13847
+},
+{
+"symbol": "HAVELLS",
+"name": "Havells India Ltd.",
+"fno": true,
+"indices": [
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Electrical Equipment & Parts",
+"mcap_cr": 65448
+},
+{
+"symbol": "IIFL",
+"name": "IIFL Finance Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Credit Services",
+"mcap_cr": 18963
+},
+{
+"symbol": "IRB",
+"name": "IRB Infrastructure Developers Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Infrastructure Operations",
+"mcap_cr": 19325
+},
+{
+"symbol": "LINDEINDIA",
+"name": "Linde India Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Specialty Chemicals",
+"mcap_cr": 52309
+},
+{
+"symbol": "LTF",
+"name": "L&T Finance Ltd.",
+"fno": true,
+"indices": [
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Credit Services",
+"mcap_cr": 65173
+},
+{
+"symbol": "NSLNISP",
+"name": "NMDC Steel Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Steel",
+"mcap_cr": 10193
+},
+{
+"symbol": "NTPCGREEN",
+"name": "NTPC Green Energy Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Utilities - Renewable",
+"mcap_cr": 66627
+},
+{
+"symbol": "PCBL",
+"name": "PCBL Chemical Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Specialty Chemicals",
+"mcap_cr": 9258
+},
+{
+"symbol": "PFC",
+"name": "Power Finance Corporation Ltd.",
+"fno": true,
+"indices": [
+"Nifty Next 50",
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Credit Services",
+"mcap_cr": 99828
+},
+{
+"symbol": "RAMCOCEM",
+"name": "The Ramco Cements Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Building Materials",
+"mcap_cr": 17014
+},
+{
+"symbol": "RELIANCE",
+"name": "Reliance Industries Ltd.",
+"fno": true,
+"indices": [
+"Nifty 50",
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Oil & Gas Refining & Marketing",
+"mcap_cr": 1671269
+},
+{
+"symbol": "SUNDARMFIN",
+"name": "Sundaram Finance Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Credit Services",
+"mcap_cr": 45184
+},
+{
+"symbol": "SUPREMEIND",
+"name": "Supreme Industries Ltd.",
+"fno": true,
+"indices": [
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Building Products & Equipment",
+"mcap_cr": 37492
+},
+{
+"symbol": "UTIAMC",
+"name": "UTI Asset Management Company Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Asset Management",
+"mcap_cr": 10370
+},
+{
+"symbol": "AMBER",
+"name": "Amber Enterprises India Ltd.",
+"fno": true,
+"indices": [
+"Nifty 500"
+],
+"sector": "Furnishings, Fixtures & Appliances",
+"mcap_cr": 22413
 },
 {
 "symbol": "IFCI",
@@ -5144,7 +5141,7 @@
 "Nifty 500"
 ],
 "sector": "Credit Services",
-"mcap_cr": 13781
+"mcap_cr": 13515
 },
 {
 "symbol": "IRFC",
@@ -5156,7 +5153,7 @@
 "Nifty 500"
 ],
 "sector": "Credit Services",
-"mcap_cr": 99817
+"mcap_cr": 99804
 },
 {
 "symbol": "KAYNES",
@@ -5166,17 +5163,7 @@
 "Nifty 500"
 ],
 "sector": "Electronic Components",
-"mcap_cr": 17693
-},
-{
-"symbol": "KEC",
-"name": "Kec International Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Engineering & Construction",
-"mcap_cr": 8108
+"mcap_cr": 17397
 },
 {
 "symbol": "MRPL",
@@ -5186,27 +5173,7 @@
 "Nifty 500"
 ],
 "sector": "Oil & Gas Refining & Marketing",
-"mcap_cr": 26787
-},
-{
-"symbol": "NBCC",
-"name": "NBCC (India) Ltd.",
-"fno": true,
-"indices": [
-"Nifty 500"
-],
-"sector": "Engineering & Construction",
-"mcap_cr": 19405
-},
-{
-"symbol": "NIACL",
-"name": "The New India Assurance Company Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Insurance - Diversified",
-"mcap_cr": 22930
+"mcap_cr": 26161
 },
 {
 "symbol": "OLAELEC",
@@ -5216,7 +5183,7 @@
 "Nifty 500"
 ],
 "sector": "Auto Manufacturers",
-"mcap_cr": 14223
+"mcap_cr": 14099
 },
 {
 "symbol": "PATANJALI",
@@ -5227,7 +5194,17 @@
 "Nifty 500"
 ],
 "sector": "Packaged Foods",
-"mcap_cr": 33296
+"mcap_cr": 32730
+},
+{
+"symbol": "RITES",
+"name": "RITES Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Engineering & Construction",
+"mcap_cr": 8556
 },
 {
 "symbol": "RPOWER",
@@ -5237,7 +5214,7 @@
 "Nifty 500"
 ],
 "sector": "Utilities - Independent Power Producers",
-"mcap_cr": 6394
+"mcap_cr": 6440
 },
 {
 "symbol": "RRKABEL",
@@ -5247,47 +5224,18 @@
 "Nifty 500"
 ],
 "sector": "Electrical Equipment & Parts",
-"mcap_cr": 18233
+"mcap_cr": 17806
 },
 {
-"symbol": "TITAGARH",
-"name": "Titagarh Rail Systems Ltd.",
-"fno": false,
+"symbol": "RVNL",
+"name": "Rail Vikas Nigam Ltd.",
+"fno": true,
 "indices": [
+"Nifty 200",
 "Nifty 500"
 ],
-"sector": "Railroads",
-"mcap_cr": 9821
-},
-{
-"symbol": "ITI",
-"name": "ITI Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Communication Equipment",
-"mcap_cr": 24322
-},
-{
-"symbol": "RAILTEL",
-"name": "Railtel Corporation Of India Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Telecom Services",
-"mcap_cr": 7600
-},
-{
-"symbol": "TEJASNET",
-"name": "Tejas Networks Ltd.",
-"fno": false,
-"indices": [
-"Nifty 500"
-],
-"sector": "Communication Equipment",
-"mcap_cr": 7289
+"sector": "Engineering & Construction",
+"mcap_cr": 37864
 },
 {
 "symbol": "WAAREEENER",
@@ -5298,7 +5246,59 @@
 "Nifty 500"
 ],
 "sector": "Solar",
-"mcap_cr": 57530
+"mcap_cr": 55330
+},
+{
+"symbol": "IDEA",
+"name": "Vodafone Idea Ltd.",
+"fno": true,
+"indices": [
+"Nifty Next 50",
+"Nifty 200",
+"Nifty 500"
+],
+"sector": "Telecom Services",
+"mcap_cr": 117336
+},
+{
+"symbol": "PGEL",
+"name": "PG Electroplast Ltd.",
+"fno": true,
+"indices": [
+"Nifty 500"
+],
+"sector": "Electronic Components",
+"mcap_cr": 15565
+},
+{
+"symbol": "RAILTEL",
+"name": "Railtel Corporation Of India Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Telecom Services",
+"mcap_cr": 7515
+},
+{
+"symbol": "SCI",
+"name": "Shipping Corporation of India Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Marine Shipping",
+"mcap_cr": 10847
+},
+{
+"symbol": "SJVN",
+"name": "SJVN Ltd.",
+"fno": false,
+"indices": [
+"Nifty 500"
+],
+"sector": "Utilities - Renewable",
+"mcap_cr": 25080
 }
 ]
 }
