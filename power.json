@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T20:06:43.015528Z",
+ "updated": "2026-12-24T20:10:46.848887Z",
  "note": "Power score = momentum ranked within sector (up to 50) + latest results (up to 20) + valuation (up to 15) + bias (up to 15), minus 5 if overbought. Rule-based, not advice.",
  "top": [
   {
@@ -19,66 +19,67 @@
    ]
   },
   {
-   "symbol": "HEGAM",
-   "name": "HEG Advanced Materials Ltd.",
-   "sector": "Electrical Equipment & Parts",
-   "fno": false,
-   "score": 100,
-   "bias": "UPSIDE",
-   "val": "LOW",
-   "results": "GOOD",
-   "why": [
-    "Momentum in top 1% of Electrical Equipment & Parts",
-    "Latest results: GOOD",
-    "Valuation: LOW",
-    "Bias: UPSIDE"
-   ]
-  },
-  {
-   "symbol": "JSWSTEEL",
-   "name": "JSW Steel Ltd.",
-   "sector": "Steel",
-   "fno": true,
-   "score": 97.1,
-   "bias": "UPSIDE",
-   "val": "LOW",
-   "results": "GOOD",
-   "why": [
-    "Momentum in top 6% of Steel",
-    "Latest results: GOOD",
-    "Valuation: LOW",
-    "Bias: UPSIDE"
-   ]
-  },
-  {
    "symbol": "BANKBARODA",
    "name": "Bank of Baroda",
    "sector": "Banks - Regional",
    "fno": true,
-   "score": 94.4,
+   "score": 98.1,
    "bias": "UPSIDE",
    "val": "LOW",
    "results": "GOOD",
    "why": [
-    "Momentum in top 11% of Banks - Regional",
+    "Momentum in top 4% of Banks - Regional",
     "Latest results: GOOD",
     "Valuation: LOW",
     "Bias: UPSIDE"
    ]
   },
   {
-   "symbol": "IGIL",
-   "name": "International Gemological Institute Ltd.",
-   "sector": "Other Precious Metals & Mining",
+   "symbol": "SJVN",
+   "name": "SJVN Ltd.",
+   "sector": "Utilities - Renewable",
    "fno": false,
-   "score": 93.0,
+   "score": 95.0,
    "bias": "UPSIDE",
-   "val": "OK",
+   "val": "LOW",
    "results": "GOOD",
    "why": [
-    "Momentum in top 1% of Other Precious Metals & Mining",
+    "Momentum in top 1% of Utilities - Renewable",
     "Latest results: GOOD",
-    "Valuation: OK",
+    "Valuation: LOW",
+    "Bias: UPSIDE",
+    "RSI above 75: overbought, pullback risk"
+   ]
+  },
+  {
+   "symbol": "PVRINOX",
+   "name": "PVR INOX Ltd.",
+   "sector": "Entertainment",
+   "fno": false,
+   "score": 94.2,
+   "bias": "UPSIDE",
+   "val": "LOW",
+   "results": "GOOD",
+   "why": [
+    "Momentum in top 12% of Entertainment",
+    "Latest results: GOOD",
+    "Valuation: LOW",
+    "Bias: UPSIDE"
+   ]
+  },
+  {
+   "symbol": "HEGAM",
+   "name": "HEG Advanced Materials Ltd.",
+   "sector": "Electrical Equipment & Parts",
+   "fno": false,
+   "score": 94.1,
+   "bias": "UPSIDE",
+   "val": "LOW",
+   "results": "GOOD",
+   "why": [
+    "Momentum in top 12% of Electrical Equipment & Parts",
+    "Latest results: GOOD",
+    "Valuation: LOW",
     "Bias: UPSIDE"
    ]
   },
@@ -99,48 +100,32 @@
    ]
   },
   {
-   "symbol": "ATHERENERG",
-   "name": "Ather Energy Ltd.",
-   "sector": "Auto Manufacturers",
-   "fno": true,
-   "score": 93.0,
-   "bias": "UPSIDE",
-   "val": "NA",
-   "results": "GOOD",
-   "why": [
-    "Momentum in top 1% of Auto Manufacturers",
-    "Latest results: GOOD",
-    "Valuation: NA",
-    "Bias: UPSIDE"
-   ]
-  },
-  {
-   "symbol": "CPPLUS",
-   "name": "Aditya Infotech Ltd.",
-   "sector": "Building Products & Equipment",
+   "symbol": "HONASA",
+   "name": "Honasa Consumer Ltd.",
+   "sector": "Household & Personal Products",
    "fno": false,
    "score": 93.0,
    "bias": "UPSIDE",
    "val": "OK",
    "results": "GOOD",
    "why": [
-    "Momentum in top 1% of Building Products & Equipment",
+    "Momentum in top 1% of Household & Personal Products",
     "Latest results: GOOD",
     "Valuation: OK",
     "Bias: UPSIDE"
    ]
   },
   {
-   "symbol": "ENGINERSIN",
-   "name": "Engineers India Ltd.",
-   "sector": "Engineering & Construction",
+   "symbol": "LTTS",
+   "name": "L&T Technology Services Ltd.",
+   "sector": "Information Technology Services",
    "fno": false,
    "score": 93.0,
    "bias": "UPSIDE",
    "val": "OK",
    "results": "GOOD",
    "why": [
-    "Momentum in top 1% of Engineering & Construction",
+    "Momentum in top 1% of Information Technology Services",
     "Latest results: GOOD",
     "Valuation: OK",
     "Bias: UPSIDE"
@@ -179,34 +164,98 @@
    ]
   },
   {
-   "symbol": "SHYAMMETL",
-   "name": "Shyam Metalics and Energy Ltd.",
-   "sector": "Steel",
+   "symbol": "CPPLUS",
+   "name": "Aditya Infotech Ltd.",
+   "sector": "Building Products & Equipment",
    "fno": false,
    "score": 93.0,
    "bias": "UPSIDE",
    "val": "OK",
    "results": "GOOD",
    "why": [
-    "Momentum in top 1% of Steel",
+    "Momentum in top 1% of Building Products & Equipment",
     "Latest results: GOOD",
     "Valuation: OK",
     "Bias: UPSIDE"
    ]
   },
   {
-   "symbol": "PVRINOX",
-   "name": "PVR INOX Ltd.",
-   "sector": "Entertainment",
-   "fno": false,
-   "score": 91.7,
+   "symbol": "ATHERENERG",
+   "name": "Ather Energy Ltd.",
+   "sector": "Auto Manufacturers",
+   "fno": true,
+   "score": 93.0,
    "bias": "UPSIDE",
-   "val": "LOW",
+   "val": "NA",
    "results": "GOOD",
    "why": [
-    "Momentum in top 17% of Entertainment",
+    "Momentum in top 1% of Auto Manufacturers",
     "Latest results: GOOD",
-    "Valuation: LOW",
+    "Valuation: NA",
+    "Bias: UPSIDE"
+   ]
+  },
+  {
+   "symbol": "ENGINERSIN",
+   "name": "Engineers India Ltd.",
+   "sector": "Engineering & Construction",
+   "fno": false,
+   "score": 93.0,
+   "bias": "UPSIDE",
+   "val": "OK",
+   "results": "GOOD",
+   "why": [
+    "Momentum in top 1% of Engineering & Construction",
+    "Latest results: GOOD",
+    "Valuation: OK",
+    "Bias: UPSIDE"
+   ]
+  },
+  {
+   "symbol": "MEDANTA",
+   "name": "Global Health Ltd.",
+   "sector": "Medical Care Facilities",
+   "fno": false,
+   "score": 93.0,
+   "bias": "UPSIDE",
+   "val": "OK",
+   "results": "GOOD",
+   "why": [
+    "Momentum in top 1% of Medical Care Facilities",
+    "Latest results: GOOD",
+    "Valuation: OK",
+    "Bias: UPSIDE"
+   ]
+  },
+  {
+   "symbol": "ITCHOTELS",
+   "name": "ITC Hotels Ltd.",
+   "sector": "Resorts & Casinos",
+   "fno": false,
+   "score": 92.9,
+   "bias": "UPSIDE",
+   "val": "OK",
+   "results": "GOOD",
+   "why": [
+    "Momentum in top 1% of Resorts & Casinos",
+    "Latest results: GOOD",
+    "Valuation: OK",
+    "Bias: UPSIDE"
+   ]
+  },
+  {
+   "symbol": "PPLPHARMA",
+   "name": "Piramal Pharma Ltd.",
+   "sector": "Drug Manufacturers - Specialty & Generic",
+   "fno": false,
+   "score": 92.0,
+   "bias": "UPSIDE",
+   "val": "NA",
+   "results": "GOOD",
+   "why": [
+    "Momentum in top 2% of Drug Manufacturers - Specialty & Generic",
+    "Latest results: GOOD",
+    "Valuation: NA",
     "Bias: UPSIDE"
    ]
   },
@@ -215,7 +264,7 @@
    "name": "BSE Ltd.",
    "sector": "Financial Data & Stock Exchanges",
    "fno": true,
-   "score": 91.3,
+   "score": 91.7,
    "bias": "UPSIDE",
    "val": "OK",
    "results": "GOOD",
@@ -227,16 +276,16 @@
    ]
   },
   {
-   "symbol": "ITCHOTELS",
-   "name": "ITC Hotels Ltd.",
-   "sector": "Resorts & Casinos",
+   "symbol": "IGIL",
+   "name": "International Gemological Institute Ltd.",
+   "sector": "Other Precious Metals & Mining",
    "fno": false,
-   "score": 91.3,
+   "score": 91.7,
    "bias": "UPSIDE",
    "val": "OK",
    "results": "GOOD",
    "why": [
-    "Momentum in top 3% of Resorts & Casinos",
+    "Momentum in top 3% of Other Precious Metals & Mining",
     "Latest results: GOOD",
     "Valuation: OK",
     "Bias: UPSIDE"
@@ -247,7 +296,7 @@
    "name": "Multi Commodity Exchange of India Ltd.",
    "sector": "Financial Data & Stock Exchanges",
    "fno": true,
-   "score": 91.3,
+   "score": 91.7,
    "bias": "UPSIDE",
    "val": "OK",
    "results": "GOOD",
@@ -263,7 +312,7 @@
    "name": "Navin Fluorine International Ltd.",
    "sector": "Chemicals",
    "fno": true,
-   "score": 91.3,
+   "score": 91.7,
    "bias": "UPSIDE",
    "val": "OK",
    "results": "GOOD",
@@ -273,110 +322,9 @@
     "Valuation: OK",
     "Bias: UPSIDE"
    ]
-  },
-  {
-   "symbol": "ICICIBANK",
-   "name": "ICICI Bank Ltd.",
-   "sector": "Banks - Regional",
-   "fno": true,
-   "score": 91.1,
-   "bias": "UPSIDE",
-   "val": "OK",
-   "results": "GOOD",
-   "why": [
-    "Momentum in top 4% of Banks - Regional",
-    "Latest results: GOOD",
-    "Valuation: OK",
-    "Bias: UPSIDE"
-   ]
-  },
-  {
-   "symbol": "KOTAKBANK",
-   "name": "Kotak Mahindra Bank Ltd.",
-   "sector": "Banks - Regional",
-   "fno": true,
-   "score": 91.1,
-   "bias": "UPSIDE",
-   "val": "OK",
-   "results": "GOOD",
-   "why": [
-    "Momentum in top 4% of Banks - Regional",
-    "Latest results: GOOD",
-    "Valuation: OK",
-    "Bias: UPSIDE"
-   ]
-  },
-  {
-   "symbol": "LTTS",
-   "name": "L&T Technology Services Ltd.",
-   "sector": "Information Technology Services",
-   "fno": false,
-   "score": 90.4,
-   "bias": "UPSIDE",
-   "val": "OK",
-   "results": "GOOD",
-   "why": [
-    "Momentum in top 5% of Information Technology Services",
-    "Latest results: GOOD",
-    "Valuation: OK",
-    "Bias: UPSIDE"
-   ]
   }
  ],
  "by_sector": [
-  {
-   "sector": "Electrical Equipment & Parts",
-   "top": [
-    {
-     "symbol": "HEGAM",
-     "name": "HEG Advanced Materials Ltd.",
-     "sector": "Electrical Equipment & Parts",
-     "fno": false,
-     "score": 100.0,
-     "bias": "UPSIDE",
-     "val": "LOW",
-     "results": "GOOD",
-     "why": [
-      "Momentum in top 1% of Electrical Equipment & Parts",
-      "Latest results: GOOD",
-      "Valuation: LOW",
-      "Bias: UPSIDE"
-     ]
-    },
-    {
-     "symbol": "ENRIN",
-     "name": "Siemens Energy India Ltd.",
-     "sector": "Electrical Equipment & Parts",
-     "fno": true,
-     "score": 88.6,
-     "bias": "UPSIDE",
-     "val": "OK",
-     "results": "GOOD",
-     "why": [
-      "Momentum in top 9% of Electrical Equipment & Parts",
-      "Latest results: GOOD",
-      "Valuation: OK",
-      "Bias: UPSIDE"
-     ]
-    },
-    {
-     "symbol": "ABB",
-     "name": "ABB India Ltd.",
-     "sector": "Electrical Equipment & Parts",
-     "fno": true,
-     "score": 80.6,
-     "bias": "UPSIDE",
-     "val": "HIGH",
-     "results": "GOOD",
-     "why": [
-      "Momentum in top 9% of Electrical Equipment & Parts",
-      "Latest results: GOOD",
-      "Valuation: HIGH",
-      "Bias: UPSIDE"
-     ]
-    }
-   ]
-  },
   {
    "sector": "Insurance - Life",
    "top": [
@@ -431,59 +379,6 @@
    ]
   },
   {
-   "sector": "Steel",
-   "top": [
-    {
-     "symbol": "JSWSTEEL",
-     "name": "JSW Steel Ltd.",
-     "sector": "Steel",
-     "fno": true,
-     "score": 97.1,
-     "bias": "UPSIDE",
-     "val": "LOW",
-     "results": "GOOD",
-     "why": [
-      "Momentum in top 6% of Steel",
-      "Latest results: GOOD",
-      "Valuation: LOW",
-      "Bias: UPSIDE"
-     ]
-    },
-    {
-     "symbol": "SHYAMMETL",
-     "name": "Shyam Metalics and Energy Ltd.",
-     "sector": "Steel",
-     "fno": false,
-     "score": 93.0,
-     "bias": "UPSIDE",
-     "val": "OK",
-     "results": "GOOD",
-     "why": [
-      "Momentum in top 1% of Steel",
-      "Latest results: GOOD",
-      "Valuation: OK",
-      "Bias: UPSIDE"
-     ]
-    },
-    {
-     "symbol": "WELCORP",
-     "name": "Welspun Corp Ltd.",
-     "sector": "Steel",
-     "fno": false,
-     "score": 70.1,
-     "bias": "NEUTRAL",
-     "val": "OK",
-     "results": "NEUTRAL",
-     "why": [
-      "Momentum in top 12% of Steel",
-      "Latest results: NEUTRAL",
-      "Valuation: OK",
-      "Bias: NEUTRAL"
-     ]
-    }
-   ]
-  },
-  {
    "sector": "Banks - Regional",
    "top": [
     {
@@ -491,12 +386,12 @@
      "name": "Bank of Baroda",
      "sector": "Banks - Regional",
      "fno": true,
-     "score": 94.4,
+     "score": 98.1,
      "bias": "UPSIDE",
      "val": "LOW",
      "results": "GOOD",
      "why": [
-      "Momentum in top 11% of Banks - Regional",
+      "Momentum in top 4% of Banks - Regional",
       "Latest results: GOOD",
       "Valuation: LOW",
       "Bias: UPSIDE"
@@ -507,12 +402,12 @@
      "name": "ICICI Bank Ltd.",
      "sector": "Banks - Regional",
      "fno": true,
-     "score": 91.1,
+     "score": 87.4,
      "bias": "UPSIDE",
      "val": "OK",
      "results": "GOOD",
      "why": [
-      "Momentum in top 4% of Banks - Regional",
+      "Momentum in top 11% of Banks - Regional",
       "Latest results: GOOD",
       "Valuation: OK",
       "Bias: UPSIDE"
@@ -523,14 +418,121 @@
      "name": "Kotak Mahindra Bank Ltd.",
      "sector": "Banks - Regional",
      "fno": true,
-     "score": 91.1,
+     "score": 87.4,
      "bias": "UPSIDE",
      "val": "OK",
      "results": "GOOD",
      "why": [
-      "Momentum in top 4% of Banks - Regional",
+      "Momentum in top 11% of Banks - Regional",
       "Latest results: GOOD",
       "Valuation: OK",
+      "Bias: UPSIDE"
+     ]
+    }
+   ]
+  },
+  {
+   "sector": "Utilities - Renewable",
+   "top": [
+    {
+     "symbol": "SJVN",
+     "name": "SJVN Ltd.",
+     "sector": "Utilities - Renewable",
+     "fno": false,
+     "score": 95.0,
+     "bias": "UPSIDE",
+     "val": "LOW",
+     "results": "GOOD",
+     "why": [
+      "Momentum in top 1% of Utilities - Renewable",
+      "Latest results: GOOD",
+      "Valuation: LOW",
+      "Bias: UPSIDE",
+      "RSI above 75: overbought, pullback risk"
+     ]
+    },
+    {
+     "symbol": "NHPC",
+     "name": "NHPC Ltd.",
+     "sector": "Utilities - Renewable",
+     "fno": true,
+     "score": 80.5,
+     "bias": "NEUTRAL",
+     "val": "LOW",
+     "results": "GOOD",
+     "why": [
+      "Momentum in top 25% of Utilities - Renewable",
+      "Latest results: GOOD",
+      "Valuation: LOW",
+      "Bias: NEUTRAL"
+     ]
+    },
+    {
+     "symbol": "CLEANMAX",
+     "name": "Clean Max Enviro Energy Solutions Ltd.",
+     "sector": "Utilities - Renewable",
+     "fno": false,
+     "score": 63.5,
+     "bias": "NEUTRAL",
+     "val": "OK",
+     "results": "NEUTRAL",
+     "why": [
+      "Momentum in top 25% of Utilities - Renewable",
+      "Latest results: NEUTRAL",
+      "Valuation: OK",
+      "Bias: NEUTRAL"
+     ]
+    }
+   ]
+  },
+  {
+   "sector": "Electrical Equipment & Parts",
+   "top": [
+    {
+     "symbol": "HEGAM",
+     "name": "HEG Advanced Materials Ltd.",
+     "sector": "Electrical Equipment & Parts",
+     "fno": false,
+     "score": 94.1,
+     "bias": "UPSIDE",
+     "val": "LOW",
+     "results": "GOOD",
+     "why": [
+      "Momentum in top 12% of Electrical Equipment & Parts",
+      "Latest results: GOOD",
+      "Valuation: LOW",
+      "Bias: UPSIDE"
+     ]
+    },
+    {
+     "symbol": "ENRIN",
+     "name": "Siemens Energy India Ltd.",
+     "sector": "Electrical Equipment & Parts",
+     "fno": true,
+     "score": 90.1,
+     "bias": "UPSIDE",
+     "val": "OK",
+     "results": "GOOD",
+     "why": [
+      "Momentum in top 6% of Electrical Equipment & Parts",
+      "Latest results: GOOD",
+      "Valuation: OK",
+      "Bias: UPSIDE"
+     ]
+    },
+    {
+     "symbol": "ABB",
+     "name": "ABB India Ltd.",
+     "sector": "Electrical Equipment & Parts",
+     "fno": true,
+     "score": 85.0,
+     "bias": "UPSIDE",
+     "val": "HIGH",
+     "results": "GOOD",
+     "why": [
+      "Momentum in top 1% of Electrical Equipment & Parts",
+      "Latest results: GOOD",
+      "Valuation: HIGH",
       "Bias: UPSIDE"
      ]
     }
@@ -560,12 +562,12 @@
      "name": "Mahindra & Mahindra Ltd.",
      "sector": "Auto Manufacturers",
      "fno": true,
-     "score": 83.8,
+     "score": 85.8,
      "bias": "UPSIDE",
      "val": "LOW",
      "results": "NEUTRAL",
      "why": [
-      "Momentum in top 12% of Auto Manufacturers",
+      "Momentum in top 8% of Auto Manufacturers",
       "Latest results: NEUTRAL",
       "Valuation: LOW",
       "Bias: UPSIDE"
@@ -576,12 +578,12 @@
      "name": "Eicher Motors Ltd.",
      "sector": "Auto Manufacturers",
      "fno": true,
-     "score": 78.8,
+     "score": 72.5,
      "bias": "UPSIDE",
      "val": "HIGH",
      "results": "GOOD",
      "why": [
-      "Momentum in top 12% of Auto Manufacturers",
+      "Momentum in top 25% of Auto Manufacturers",
       "Latest results: GOOD",
       "Valuation: HIGH",
       "Bias: UPSIDE"
@@ -613,30 +615,30 @@
      "name": "Kajaria Ceramics Ltd.",
      "sector": "Building Products & Equipment",
      "fno": false,
-     "score": 60.0,
+     "score": 65.0,
      "bias": "DOWNSIDE",
      "val": "LOW",
      "results": "GOOD",
      "why": [
-      "Momentum in top 50% of Building Products & Equipment",
+      "Momentum in top 40% of Building Products & Equipment",
       "Latest results: GOOD",
       "Valuation: LOW",
       "Bias: DOWNSIDE"
      ]
     },
     {
-     "symbol": "SUPREMEIND",
-     "name": "Supreme Industries Ltd.",
+     "symbol": "BLUESTARCO",
+     "name": "Blue Star Ltd.",
      "sector": "Building Products & Equipment",
      "fno": true,
-     "score": 60.0,
+     "score": 50.0,
      "bias": "DOWNSIDE",
-     "val": "LOW",
-     "results": "GOOD",
+     "val": "HIGH",
+     "results": "NEUTRAL",
      "why": [
-      "Momentum in top 50% of Building Products & Equipment",
-      "Latest results: GOOD",
-      "Valuation: LOW",
+      "Momentum in top 20% of Building Products & Equipment",
+      "Latest results: NEUTRAL",
+      "Valuation: HIGH",
       "Bias: DOWNSIDE"
      ]
     }
@@ -666,28 +668,28 @@
      "name": "Bajaj Finance Ltd.",
      "sector": "Credit Services",
      "fno": true,
-     "score": 83.9,
-     "bias": "NEUTRAL",
+     "score": 90.9,
+     "bias": "UPSIDE",
      "val": "OK",
      "results": "GOOD",
      "why": [
       "Momentum in top 4% of Credit Services",
       "Latest results: GOOD",
       "Valuation: OK",
-      "Bias: NEUTRAL"
+      "Bias: UPSIDE"
      ]
     },
     {
-     "symbol": "TATACAP",
-     "name": "Tata Capital Ltd.",
+     "symbol": "IREDA",
+     "name": "Indian Renewable Energy Development Agency Ltd.",
      "sector": "Credit Services",
      "fno": false,
-     "score": 72.8,
+     "score": 70.7,
      "bias": "DOWNSIDE",
      "val": "OK",
      "results": "GOOD",
      "why": [
-      "Momentum in top 10% of Credit Services",
+      "Momentum in top 15% of Credit Services",
       "Latest results: GOOD",
       "Valuation: OK",
       "Bias: DOWNSIDE"
@@ -731,123 +733,123 @@
      ]
     },
     {
-     "symbol": "KPIL",
-     "name": "Kalpataru Projects International Ltd.",
+     "symbol": "TECHNOE",
+     "name": "Techno Electric & Engineering Company Ltd.",
      "sector": "Engineering & Construction",
      "fno": false,
-     "score": 70.5,
+     "score": 73.5,
      "bias": "NEUTRAL",
-     "val": "LOW",
-     "results": "NEUTRAL",
+     "val": "OK",
+     "results": "GOOD",
      "why": [
       "Momentum in top 25% of Engineering & Construction",
-      "Latest results: NEUTRAL",
-      "Valuation: LOW",
+      "Latest results: GOOD",
+      "Valuation: OK",
       "Bias: NEUTRAL"
      ]
     }
    ]
   },
   {
-   "sector": "Metal Fabrication",
+   "sector": "Household & Personal Products",
    "top": [
     {
-     "symbol": "RKFORGE",
-     "name": "Ramkrishna Forgings Ltd.",
-     "sector": "Metal Fabrication",
+     "symbol": "HONASA",
+     "name": "Honasa Consumer Ltd.",
+     "sector": "Household & Personal Products",
      "fno": false,
      "score": 93.0,
      "bias": "UPSIDE",
      "val": "OK",
      "results": "GOOD",
      "why": [
-      "Momentum in top 1% of Metal Fabrication",
+      "Momentum in top 1% of Household & Personal Products",
       "Latest results: GOOD",
       "Valuation: OK",
       "Bias: UPSIDE"
      ]
     },
     {
-     "symbol": "PTCIL",
-     "name": "PTC Industries Ltd.",
-     "sector": "Metal Fabrication",
+     "symbol": "CUPID",
+     "name": "Cupid Ltd.",
+     "sector": "Household & Personal Products",
      "fno": false,
-     "score": 75.0,
+     "score": 73.9,
      "bias": "UPSIDE",
      "val": "HIGH",
      "results": "GOOD",
      "why": [
-      "Momentum in top 20% of Metal Fabrication",
+      "Momentum in top 22% of Household & Personal Products",
       "Latest results: GOOD",
       "Valuation: HIGH",
       "Bias: UPSIDE"
      ]
     },
     {
-     "symbol": "BHARATFORG",
-     "name": "Bharat Forge Ltd.",
-     "sector": "Metal Fabrication",
-     "fno": true,
-     "score": 63.0,
+     "symbol": "EMAMILTD",
+     "name": "Emami Ltd.",
+     "sector": "Household & Personal Products",
+     "fno": false,
+     "score": 73.3,
      "bias": "UPSIDE",
-     "val": "OK",
+     "val": "LOW",
      "results": "NEUTRAL",
      "why": [
-      "Momentum in top 40% of Metal Fabrication",
+      "Momentum in top 33% of Household & Personal Products",
       "Latest results: NEUTRAL",
-      "Valuation: OK",
+      "Valuation: LOW",
       "Bias: UPSIDE"
      ]
     }
    ]
   },
   {
-   "sector": "Oil & Gas Refining & Marketing",
+   "sector": "Information Technology Services",
    "top": [
     {
-     "symbol": "PETRONET",
-     "name": "Petronet LNG Ltd.",
-     "sector": "Oil & Gas Refining & Marketing",
-     "fno": true,
+     "symbol": "LTTS",
+     "name": "L&T Technology Services Ltd.",
+     "sector": "Information Technology Services",
+     "fno": false,
      "score": 93.0,
      "bias": "UPSIDE",
      "val": "OK",
      "results": "GOOD",
      "why": [
-      "Momentum in top 1% of Oil & Gas Refining & Marketing",
+      "Momentum in top 1% of Information Technology Services",
       "Latest results: GOOD",
       "Valuation: OK",
       "Bias: UPSIDE"
      ]
     },
     {
-     "symbol": "IOC",
-     "name": "Indian Oil Corporation Ltd.",
-     "sector": "Oil & Gas Refining & Marketing",
+     "symbol": "TECHM",
+     "name": "Tech Mahindra Ltd.",
+     "sector": "Information Technology Services",
      "fno": true,
-     "score": 88.9,
+     "score": 85.1,
      "bias": "UPSIDE",
-     "val": "LOW",
+     "val": "OK",
      "results": "GOOD",
      "why": [
-      "Momentum in top 22% of Oil & Gas Refining & Marketing",
+      "Momentum in top 16% of Information Technology Services",
       "Latest results: GOOD",
-      "Valuation: LOW",
+      "Valuation: OK",
       "Bias: UPSIDE"
      ]
     },
     {
-     "symbol": "HINDPETRO",
-     "name": "Hindustan Petroleum Corporation Ltd.",
-     "sector": "Oil & Gas Refining & Marketing",
+     "symbol": "COFORGE",
+     "name": "Coforge Ltd.",
+     "sector": "Information Technology Services",
      "fno": true,
-     "score": 69.4,
+     "score": 82.4,
      "bias": "UPSIDE",
      "val": "HIGH",
-     "results": "NEUTRAL",
+     "results": "GOOD",
      "why": [
-      "Momentum in top 11% of Oil & Gas Refining & Marketing",
-      "Latest results: NEUTRAL",
+      "Momentum in top 5% of Information Technology Services",
+      "Latest results: GOOD",
       "Valuation: HIGH",
       "Bias: UPSIDE"
      ]
